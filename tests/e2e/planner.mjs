@@ -40,7 +40,7 @@ page = await r.launch();
 await step("Vorbereitung: Starter-Figuren importieren und Beziehungen hinterlegen", async () => {
   await go("#/settings");
   await page.getByRole("button", { name: "Starter-Figuren importieren" }).click();
-  await page.getByText(/50 Figuren importiert/).waitFor();
+  await page.getByText(/200 Figuren importiert/).waitFor();
   await page.evaluate(async () => {
     const inv = window.__TAURI_INTERNALS__.invoke;
     const id = async (name) => (await inv("db_query", { sql: "SELECT id FROM figures WHERE name = ?", params: [name] }))[0].id;

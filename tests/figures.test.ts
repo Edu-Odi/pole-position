@@ -509,20 +509,27 @@ describe("Suche, Filter und Sortierung", () => {
 });
 
 describe("Beispieldaten", () => {
-  it("importiert die 50 Starter-Figuren als Entwurf, nur einmal", async () => {
+  it("importiert die 200 Starter-Figuren als Entwurf, nur einmal", async () => {
     const { service } = createTestEnv();
     const first = await service.importStarter(starter);
-    expect(first).toEqual({ created: 50, skipped: 0, categoriesCreated: 0 });
+    expect(first).toEqual({ created: 200, skipped: 0, categoriesCreated: 0 });
     const second = await service.importStarter(starter);
-    expect(second).toEqual({ created: 0, skipped: 50, categoriesCreated: 0 });
+    expect(second).toEqual({ created: 0, skipped: 200, categoriesCreated: 0 });
 
     const all = await service.list(filter());
-    expect(all).toHaveLength(50);
+    expect(all).toHaveLength(200);
     expect(all.every((f) => f.contentStatus === "draft" && f.tags.includes("Starter"))).toBe(true);
     const ballerina = all.find((f) => f.name === "Ballerina")!;
     expect(ballerina.primaryCategory?.name).toBe("Flexibility");
     expect(ballerina.difficulty).toBe(3);
     expect((await service.list(filter({ query: "Aysha" }))).map((f) => f.name)).toEqual(["Ayesha"]);
+  });
+
+  it("ergänzt eine bereits importierte Auswahl nur um die neuen Figuren", async () => {
+    const { service } = createTestEnv();
+    await service.importStarter({ figures: starter.figures.slice(0, 50) });
+    expect(await service.importStarter(starter)).toEqual({ created: 150, skipped: 50, categoriesCreated: 0 });
+    expect(await service.count()).toBe(200);
   });
 
   it("lehnt ungültige Starterdaten ab", async () => {

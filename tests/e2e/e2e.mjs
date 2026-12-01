@@ -447,11 +447,11 @@ await step("Medien aufräumen: verwaiste Datei wird gefunden und nach Bestätigu
   expect(!fs.existsSync(stray), "Verwaiste Datei noch vorhanden");
 });
 
-await step("Starter-Figuren importieren (50, Entwurf)", async () => {
+await step("Starter-Figuren importieren (200, Entwurf)", async () => {
   await page.getByRole("button", { name: "Starter-Figuren importieren" }).click();
-  await page.getByText(/50 Figuren importiert/).waitFor();
+  await page.getByText(/200 Figuren importiert/).waitFor();
   await page.getByRole("link", { name: "My Figures" }).click();
-  await page.getByText("53 Figuren").waitFor();
+  await page.getByText("203 Figuren").waitFor();
 });
 
 // Bild für den Neustart-Test
@@ -473,7 +473,7 @@ await launch();
 
 await step("NEUSTART: Figuren, Beziehungen, Favorit, Kategorien und Bild sind wieder da", async () => {
   await go("#/figures");
-  await page.getByText("53 Figuren").waitFor();
+  await page.getByText("203 Figuren").waitFor();
   await page.getByLabel("Figuren durchsuchen").fill("Inside Leg");
   await imgLoaded('img[alt="Illustration Inside Leg Hang"]');
   await page.getByLabel("Figuren durchsuchen").fill("");

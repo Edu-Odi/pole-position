@@ -42,7 +42,7 @@ await step("Dashboard (leer): Kennzahlen 0, Kategorien 10, keine Backup-Warnung"
 await step("Vorbereitung: Starter-Figuren, Bild, Favorit, Kurs mit Ablauf und Beziehung", async () => {
   await go("#/settings");
   await page.getByRole("button", { name: "Starter-Figuren importieren" }).click();
-  await page.getByText(/50 Figuren importiert/).waitFor();
+  await page.getByText(/200 Figuren importiert/).waitFor();
   await go("#/figures");
   await page.getByLabel("Figuren durchsuchen").fill("Ballerina");
   await page.getByRole("link", { name: /Ballerina/ }).first().click();
@@ -79,10 +79,10 @@ await step("Vorbereitung: Starter-Figuren, Bild, Favorit, Kurs mit Ablauf und Be
 
 await step("Dashboard: Zahlen, Schwierigkeitsverteilung, letzte Kurse/Figuren, Favoriten, Backup-Hinweis", async () => {
   await go("#/dashboard");
-  await page.waitForFunction(() => document.querySelector('[data-testid="stat-Figuren"]')?.textContent === "50");
+  await page.waitForFunction(() => document.querySelector('[data-testid="stat-Figuren"]')?.textContent === "200");
   expect((await page.getByTestId("stat-Kurse").innerText()) === "1", "Kurse");
-  expect((await page.getByTestId("level-1").innerText()).includes("13"), `Level 1: ${await page.getByTestId("level-1").innerText()}`);
-  expect((await page.getByTestId("level-5").innerText()).includes("6"), "Level 5");
+  expect((await page.getByTestId("level-1").innerText()).includes("44"), `Level 1: ${await page.getByTestId("level-1").innerText()}`);
+  expect((await page.getByTestId("level-5").innerText()).includes("35"), "Level 5");
   await page.getByRole("link", { name: /Backup-Kurs/ }).first().waitFor();
   const main = await page.locator("main").innerText();
   expect(main.toLowerCase().includes("favoriten") && main.includes("Ballerina"), "Favorit fehlt");
@@ -96,13 +96,13 @@ await step("Dashboard: Zahlen, Schwierigkeitsverteilung, letzte Kurse/Figuren, F
 await step("Backup erstellen (nativer Speichern-Dialog): ZIP mit Manifest, Datenbank und Bildern", async () => {
   await go("#/settings");
   await Promise.all([page.getByRole("button", { name: "Backup erstellen" }).click(), pickFile(BACKUP, "Backup speichern")]);
-  await page.getByText(/Backup erstellt: 50 Figuren, 1 Kurs, 2 Bilddateien/).first().waitFor();
+  await page.getByText(/Backup erstellt: 200 Figuren, 1 Kurs, 2 Bilddateien/).first().waitFor();
   const bytes = fs.readFileSync(BACKUP);
   expect(bytes.subarray(0, 2).toString() === "PK" && bytes.includes("manifest.json") && bytes.includes("pole-position.db") && bytes.includes("media/figure-"), "ZIP-Inhalt");
   expect(fs.existsSync(`${BACKUP}.part`) === false, "Temporäre Datei übrig");
-  await page.getByTestId("last-backup").getByText(/50 Figuren, 1 Kurs/).waitFor();
+  await page.getByTestId("last-backup").getByText(/200 Figuren, 1 Kurs/).waitFor();
   await go("#/dashboard");
-  await page.waitForFunction(() => document.querySelector('[data-testid="stat-Figuren"]')?.textContent === "50");
+  await page.waitForFunction(() => document.querySelector('[data-testid="stat-Figuren"]')?.textContent === "200");
   expect((await page.getByTestId("backup-hint").count()) === 0, "Hinweis sollte verschwinden");
 });
 
@@ -118,7 +118,7 @@ await step("Beschädigtes Backup wird abgelehnt, aktueller Stand bleibt unverän
   await toast("Das Backup kann nicht verwendet werden").waitFor();
   expect((await toast("Das Backup kann nicht verwendet werden").innerText()).includes("beschädigt"), "Meldung nennt die Beschädigung");
   expect((await page.getByRole("alertdialog").count()) === 0, "Es darf kein Bestätigungsdialog erscheinen");
-  expect((await count("figures")) === 50, "Stand verändert");
+  expect((await count("figures")) === 200, "Stand verändert");
 });
 
 await step("Änderungen nach dem Backup vornehmen (Figur löschen, Kurs umbenennen, Bild entfernen)", async () => {
@@ -128,7 +128,7 @@ await step("Änderungen nach dem Backup vornehmen (Figur löschen, Kurs umbenenn
   await q("DELETE FROM figure_media");
   await q("DELETE FROM favorites");
   await q("DELETE FROM figures WHERE name = 'Basic Climb'");
-  expect((await count("figures")) === 49, "Figur gelöscht");
+  expect((await count("figures")) === 199, "Figur gelöscht");
   // Die Änderungen gingen am App-Cache vorbei: neu laden, damit die Oberfläche den echten Stand zeigt
   await page.reload();
   await page.waitForSelector("nav");
@@ -140,12 +140,12 @@ await step("Backup wiederherstellen: Prüfung, Bestätigung, Sicherheits-Backup,
   const dlg = page.getByRole("alertdialog");
   await dlg.getByText("Backup wiederherstellen?").waitFor();
   const text = await dlg.innerText();
-  expect(text.includes("Enthält 50 Figuren, 1 Kurs und 2 Bilddateien") && text.includes("Aktuell vorhanden: 49 Figuren"), `Dialog: ${text}`);
+  expect(text.includes("Enthält 200 Figuren, 1 Kurs und 2 Bilddateien") && text.includes("Aktuell vorhanden: 199 Figuren"), `Dialog: ${text}`);
   expect(text.includes("Sicherheits-Backup"), "Hinweis auf Sicherheits-Backup");
   await dlg.getByRole("button", { name: "Jetzt wiederherstellen" }).click();
   await page.waitForTimeout(2500);
   await page.waitForSelector("nav");
-  expect((await count("figures")) === 50, "Figuren nach Restore");
+  expect((await count("figures")) === 200, "Figuren nach Restore");
   expect((await q("SELECT name FROM workflows"))[0].name === "Backup-Kurs", "Kursname");
   expect((await count("workflow_nodes")) === 3 && (await count("workflow_connections")) === 1, "Kurs-Inhalt");
   expect((await count("favorites")) === 1 && (await count("figure_media")) === 1, "Favorit/Bild");
@@ -164,30 +164,30 @@ await step("Nach der Wiederherstellung funktioniert die App normal (Schreiben, N
   await page.locator("#fig-name").fill("Nach Restore");
   await page.getByRole("button", { name: "Speichern", exact: true }).click();
   await page.getByRole("heading", { name: "Nach Restore", exact: true }).waitFor();
-  expect((await count("figures")) === 51, "Schreiben nach Restore");
+  expect((await count("figures")) === 201, "Schreiben nach Restore");
   await q("DELETE FROM figures WHERE name = 'Nach Restore'");
 });
 
 await step("Figuren exportieren (ZIP mit Bildern) und wieder importieren: vorhandene werden übersprungen", async () => {
   await go("#/settings");
   await Promise.all([page.getByRole("button", { name: "Alle Figuren exportieren" }).click(), pickFile(EXPORT_ZIP, "Figuren exportieren")]);
-  await page.getByText(/50 Figuren exportiert \(mit 1 Bild\)/).first().waitFor();
+  await page.getByText(/200 Figuren exportiert \(mit 1 Bild\)/).first().waitFor();
   const bytes = fs.readFileSync(EXPORT_ZIP);
   expect(bytes.subarray(0, 2).toString() === "PK" && bytes.includes("pole-position-export.json"), "Export-ZIP");
 
   await q("DELETE FROM figures WHERE name = 'Allegra'");
-  expect((await count("figures")) === 49, "Allegra gelöscht");
+  expect((await count("figures")) === 199, "Allegra gelöscht");
   await Promise.all([page.getByRole("button", { name: "Datei importieren …" }).click(), pickFile(EXPORT_ZIP, "Exportdatei auswählen")]);
   const dlg = page.getByRole("dialog");
   await dlg.getByText("Import prüfen").waitFor();
   const text = await dlg.innerText();
-  expect(text.includes("50 Figuren (1 neu, 49 bereits vorhanden)") && text.includes("mit Bildern"), `Vorschau: ${text}`);
+  expect(text.includes("200 Figuren (1 neu, 199 bereits vorhanden)") && text.includes("mit Bildern"), `Vorschau: ${text}`);
   await dlg.getByRole("button", { name: "Importieren" }).click();
   const report = page.getByTestId("import-report");
   await report.getByText("Import abgeschlossen").waitFor();
-  expect((await report.innerText()).includes("Figuren: 1 neu, 49 übersprungen"), `Bericht: ${await report.innerText()}`);
+  expect((await report.innerText()).includes("Figuren: 1 neu, 199 übersprungen"), `Bericht: ${await report.innerText()}`);
   await report.getByRole("button", { name: "Schließen" }).click();
-  expect((await count("figures")) === 50, "Allegra wieder da");
+  expect((await count("figures")) === 200, "Allegra wieder da");
   expect(!fs.existsSync(path.join(r.DATA, "tmp")) || files("tmp").length === 0, "tmp nach Import");
 });
 
@@ -195,7 +195,7 @@ await step("Import: Kopie anlegen und ungültige Datei ablehnen", async () => {
   const idsBefore = (await q("SELECT id FROM figures")).map((f) => f.id);
   await Promise.all([page.getByRole("button", { name: "Datei importieren …" }).click(), pickFile(NOT_EXPORT, "Exportdatei auswählen")]);
   await toast("keine pole-position-Exportdatei").waitFor();
-  expect((await count("figures")) === 50, "Ungültige Datei verändert Daten");
+  expect((await count("figures")) === 200, "Ungültige Datei verändert Daten");
 
   await Promise.all([page.getByRole("button", { name: "Datei importieren …" }).click(), pickFile(EXPORT_ZIP, "Exportdatei auswählen")]);
   const dlg = page.getByRole("dialog");
@@ -203,13 +203,13 @@ await step("Import: Kopie anlegen und ungültige Datei ablehnen", async () => {
   await dlg.getByLabel("Umgang mit vorhandenen Einträgen").click();
   await page.getByRole("option", { name: "Als zusätzliche Kopie anlegen" }).click();
   await dlg.getByRole("button", { name: "Importieren" }).click();
-  await page.getByTestId("import-report").getByText("Figuren: 0 neu, 50 als Kopie, 0 übersprungen").waitFor();
+  await page.getByTestId("import-report").getByText("Figuren: 0 neu, 200 als Kopie, 0 übersprungen").waitFor();
   await page.getByTestId("import-report").getByRole("button", { name: "Schließen" }).click();
-  expect((await count("figures")) === 100, "Kopien");
+  expect((await count("figures")) === 400, "Kopien");
   expect((await count("figure_media")) === 2, "Bilder der Kopien");
   // Aufräumen: nur die neu angelegten Kopien wieder entfernen
   await q(`DELETE FROM figures WHERE id NOT IN (${idsBefore.map(() => "?").join(",")})`, idsBefore);
-  expect((await count("figures")) === 50, "Kopien entfernt");
+  expect((await count("figures")) === 200, "Kopien entfernt");
 });
 
 await step("Kurs exportieren, löschen, wieder importieren", async () => {
@@ -272,7 +272,7 @@ await step("PDF-Druckansicht: Inhalt, Druck-Button, PDF-Erzeugung", async () => 
 await step("Neues Backup nach der Wiederherstellung setzt den Backup-Zeitpunkt", async () => {
   await go("#/settings");
   await Promise.all([page.getByRole("button", { name: "Backup erstellen" }).click(), pickFile(path.join(TMP, "backup-2.zip"), "Backup speichern")]);
-  await page.getByTestId("last-backup").getByText(/50 Figuren, 1 Kurs/).waitFor();
+  await page.getByTestId("last-backup").getByText(/200 Figuren, 1 Kurs/).waitFor();
 });
 
 const lastBackup = await q("SELECT value FROM app_settings WHERE key = 'last_backup'");
@@ -281,9 +281,9 @@ page = await r.launch();
 await step("NEUSTART: Backup-Zeitpunkt, Kurs und Dashboard sind unverändert", async () => {
   expect(lastBackup.length === 1, "Backup-Zeitpunkt gespeichert");
   await go("#/settings");
-  await page.getByTestId("last-backup").getByText(/50 Figuren, 1 Kurs/).waitFor();
+  await page.getByTestId("last-backup").getByText(/200 Figuren, 1 Kurs/).waitFor();
   await go("#/dashboard");
-  await page.waitForFunction(() => document.querySelector('[data-testid="stat-Figuren"]')?.textContent === "50");
+  await page.waitForFunction(() => document.querySelector('[data-testid="stat-Figuren"]')?.textContent === "200");
   expect((await page.getByTestId("stat-Kurse").innerText()) === "1", "Kurse");
 });
 

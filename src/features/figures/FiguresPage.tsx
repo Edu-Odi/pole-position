@@ -38,7 +38,7 @@ function EmptyLibrary() {
     <div className="mx-auto mt-16 max-w-xl rounded-2xl border border-dashed border-border bg-card/50 p-10 text-center">
       <h2 className="text-xl font-semibold">Deine Figurenbibliothek ist noch leer</h2>
       <p className="mt-2 text-sm text-muted-foreground">
-        Lege deine erste Figur an oder starte mit den 50 mitgelieferten Beispiel-Figuren. Diese werden als „Entwurf“ und mit dem Tag „Starter“ gekennzeichnet –
+        Lege deine erste Figur an oder starte mit den 200 mitgelieferten Beispiel-Figuren. Diese werden als „Entwurf“ und mit dem Tag „Starter“ gekennzeichnet –
         bitte prüfe die Inhalte, bevor du sie im Kurs verwendest.
       </p>
       <div className="mt-6 flex justify-center gap-3">
