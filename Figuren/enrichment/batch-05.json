@@ -1,0 +1,338 @@
+{
+  "figures": [
+    {
+      "id": "fig-087",
+      "name": "Side Saddle",
+      "aliases": [],
+      "prerequisites": ["Pole Sit"],
+      "dos": [
+        "Ein Bein in der Kniekehle um die Pole legen und das Knie so eindrehen, dass die Pole an Oberschenkel und Po anliegt",
+        "Das Gewicht aktiv in die Pole hineinsetzen, damit der Kontakt erhalten bleibt",
+        "Mit einer Seite beginnen und die andere Seite danach gleichwertig üben"
+      ],
+      "donts": [
+        "Nicht ohne Hautkontakt an Oberschenkel und Kniekehle üben, sonst rutscht man ab",
+        "Nicht ins Rutschen kommen lassen und dann hektisch mit den Händen nachgreifen"
+      ],
+      "safety_notes": [
+        "Der Körper verlässt den Boden: Crashmat und Spotter einplanen",
+        "Kniekehle und Haut beobachten, bei Schmerzen im Knie die Position verlassen",
+        "Pole sauber und trocken halten, keine Lotion auf den Beinen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-088",
+      "name": "Brass Seat Variation",
+      "aliases": ["Brass Seat", "Brass Sit"],
+      "prerequisites": ["Brass Seat"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Der Körper verlässt den Boden: Crashmat und Spotter einplanen",
+        "Vor dem Training Beine, Hüften und Handgelenke aufwärmen",
+        "Pole sauber und trocken halten, Haut ohne Lotion, bei Schmerzen in der Kniekehle abbrechen"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-089",
+      "name": "Pole Hug",
+      "aliases": [],
+      "prerequisites": ["Pole Stand"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Hände und Pole vor dem Training trocken und frei von Lotion halten",
+        "Vorher Schultern und Nacken aufwärmen"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-090",
+      "name": "Pole Sit Variation",
+      "aliases": ["Pole Sit"],
+      "prerequisites": ["Pole Sit"],
+      "dos": [
+        "Die Pole so weit wie möglich in die Innenseite der Oberschenkel nehmen und fest dagegen drücken",
+        "Ein Fußgelenk über das andere kreuzen und das Gewicht deutlich auf das untere Bein verlagern",
+        "Den Sitz mit der umgekehrten Bewegung wieder kontrolliert verlassen"
+      ],
+      "donts": [
+        "Nicht ohne Hautkontakt an den Oberschenkeln üben (Shorts statt langer Hose, keine Lotion)",
+        "Nicht in der Position bleiben, wenn die Beine abrutschen"
+      ],
+      "safety_notes": [
+        "Der Körper verlässt den Boden: Crashmat und Spotter einplanen",
+        "Pole und Haut trocken und sauber halten",
+        "Eine Variation erst versuchen, wenn der normale Pole Sit sicher sitzt"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-091",
+      "name": "Kneeling Pole Pose",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Knie auf einem weichen Untergrund oder mit Knieschonern belasten, nicht auf hartem Boden rutschen",
+        "Vorher Hüften und Knie aufwärmen"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-092",
+      "name": "Floor Pose",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Vor dem Training den ganzen Körper aufwärmen",
+        "Nur so weit in die Pose gehen, wie es sich angenehm anfühlt, Schmerzgrenzen respektieren"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-093",
+      "name": "Knee Bridge",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Vorher Schultern, Rücken, Hüftbeuger und Knie aufwärmen",
+        "Nicht ins Hohlkreuz hineinhängen und bei Schmerzen im Rücken oder Knie sofort herauskommen"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-094",
+      "name": "Heel Clacks",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [
+        "Aus dem Sitz die Beine zu einer weiten Grätsche öffnen und die Zehenspitzen strecken",
+        "Beinmuskeln anspannen und die Füße in einer fließenden Bewegung zusammenführen, sodass Fersen oder Absätze gleichzeitig aufeinandertreffen",
+        "Zuerst ohne Heels üben, damit die Füße sauber ausgerichtet bleiben"
+      ],
+      "donts": [
+        "Sprunggelenke nicht locker oder abgeknickt lassen, sonst werden sie belastet",
+        "Nicht mit Heels anfangen, bevor die Bewegung ohne Schuhe sicher sitzt"
+      ],
+      "safety_notes": [
+        "Fußgelenke und Waden vorher aufwärmen",
+        "Bei Schmerzen im Sprunggelenk aufhören und die Ausführung überprüfen",
+        "Heels nur tragen, wenn man sicher darin ist, und auf rutschfesten Boden achten"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-095",
+      "name": "Speedbumps",
+      "aliases": ["Booty Bumps"],
+      "prerequisites": [],
+      "dos": [
+        "Auf dem Bauch liegen, Hände auf Brusthöhe in den Boden drücken und die Brust am Boden lassen",
+        "Hüfte mit leichtem Hohlkreuz nach oben schieben, dabei die Knie ein Stück nach vorn gleiten lassen",
+        "Die Bewegung zur Musik takten und rhythmisch wiederholen"
+      ],
+      "donts": [
+        "Nicht wie bei einem Liegestütz die Brust vom Boden abheben",
+        "Nicht die Gesäßmuskeln zu stark anspannen, sonst wirkt die Bewegung steif"
+      ],
+      "safety_notes": [
+        "Unteren und oberen Rücken vorher aufwärmen",
+        "Das Hohlkreuz nur so weit nutzen, wie es sich angenehm anfühlt"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-096",
+      "name": "Cleopatra",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [
+        "Aus dem Sitz mit gestreckten Beinen den äußeren Unterarm aufstützen und über Bein und Pobacke zur Seite lehnen",
+        "Das obere Bein lang und gestreckt anheben, optional an der Pole festhalten",
+        "Das Gewicht sauber von einer Pobacke auf die andere verlagern und dabei die Seite wechseln"
+      ],
+      "donts": [
+        "Nicht über das Steißbein rollen, sondern über eine Pobacke zur anderen gleiten",
+        "Nicht mit stark gebeugtem Bein arbeiten, das Bein bei Bedarf lieber tiefer führen"
+      ],
+      "safety_notes": [
+        "Hüften und Beinrückseite vorher aufwärmen",
+        "Nicht in die Beweglichkeit hineinzwingen, Schmerzgrenze beachten"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-097",
+      "name": "Windmill",
+      "aliases": [],
+      "prerequisites": ["Baseball Grip"],
+      "dos": [
+        "Aus dem Fersensitz auf die äußere Hüfte gleiten und die Pole im Baseball Grip halten",
+        "Das obere Bein gestreckt über die Pole auf die andere Seite schwingen",
+        "Die Einzelschritte langsam üben und erst danach flüssig verbinden"
+      ],
+      "donts": [
+        "Nicht mit gebeugtem oder schlaffem Schwungbein arbeiten, es soll lang bleiben",
+        "Nicht aus dem Schwung unkontrolliert auf den Boden fallen"
+      ],
+      "safety_notes": [
+        "Hüften, Schultern und Beine vorher aufwärmen",
+        "Mit Heels besonders auf rutschfesten Boden achten, anfangs lieber ohne Heels üben",
+        "Genügend Platz um die Pole lassen, damit das Schwungbein nicht anschlägt"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-098",
+      "name": "Shoulder Stand",
+      "aliases": [],
+      "prerequisites": ["Baseball Grip"],
+      "dos": [
+        "Schulter und Ohr der gleichen Seite zum Boden bringen und dabei Raum zwischen Schulter und Ohr schaffen",
+        "Den Blick immer zur Pole richten und den Nacken neutral halten",
+        "Mit dem äußeren Arm fest in den Boden drücken und die Beine kontrolliert anheben"
+      ],
+      "donts": [
+        "Nicht über den Nacken rollen",
+        "Nicht den Kopf zur anderen Seite von der Pole wegdrehen"
+      ],
+      "safety_notes": [
+        "Nacken und Schultern vorher gut aufwärmen",
+        "Beim ersten Üben eine Trainerin oder Spotter dazunehmen, weil die Beine über den Kopf gehen",
+        "Bei Druck oder Schmerzen im Nacken sofort herauskommen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-099",
+      "name": "Handstand Prep",
+      "aliases": [],
+      "prerequisites": ["Floor Plank", "Schulterstabilität"],
+      "dos": [
+        "Hände nah am Fuß der Pole auf den Boden legen und die Hüfte über die Schultern bringen",
+        "Schultern aktiv stabil halten und den Körper in einer langen Linie aufbauen",
+        "Zuerst am Boden oder mit der Pole als Stütze üben, bevor die Beine hochgehen"
+      ],
+      "donts": [
+        "Nicht ohne Kontrolle über die Schultern in die Position kippen",
+        "Nicht mit müden Handgelenken oder Schultern weiterüben"
+      ],
+      "safety_notes": [
+        "Handgelenke, Schultern und Rumpf vorher aufwärmen",
+        "Crashmat und Spotter verwenden, sobald die Beine vom Boden gehen",
+        "Bei Handgelenksschmerzen abbrechen und die Handposition anpassen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-100",
+      "name": "Forearm Stand Prep",
+      "aliases": [],
+      "prerequisites": ["Floor Plank", "Schulterstabilität"],
+      "dos": [
+        "Unterarme parallel auflegen und die Ellbogen genau unter die Schultern setzen, etwa schulterbreit",
+        "Aktiv die Schultern vom Boden wegdrücken und den Blick zwischen die Hände richten",
+        "Die Füße kontrolliert zu den Ellbogen laufen lassen und die Beine nacheinander anheben"
+      ],
+      "donts": [
+        "Ellbogen nicht nach außen rutschen lassen",
+        "Den Kopf nicht auf den Boden ablegen und nicht mit Schwung hochkicken"
+      ],
+      "safety_notes": [
+        "Schultern, Handgelenke und Rumpf vorher aufwärmen",
+        "Zum Üben eine Wand, Crashmat oder einen Spotter nutzen, bis das Gleichgewicht sicher ist",
+        "Bei Druck im Nacken oder Schmerzen in den Schultern abbrechen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-101",
+      "name": "Kneeling Backbend",
+      "aliases": [],
+      "prerequisites": ["Kneeling Pole Pose"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Schultern, Hüftbeuger und Rücken vorher mit sanfteren Rückbeugen aufwärmen",
+        "Die Beuge nicht nur aus dem unteren Rücken holen und bei Schmerzen im Rücken herauskommen",
+        "Knie auf weichem Untergrund oder mit Knieschonern belasten"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-102",
+      "name": "Floor Split",
+      "aliases": [],
+      "prerequisites": ["Floor Pose", "Aufgewärmte Hüftbeuger und Beinrückseite"],
+      "dos": [
+        "Über einen tiefen Ausfallschritt und einen Halb-Spagat langsam in die Position gleiten",
+        "Die Hüften möglichst gerade halten und nur so tief gehen, wie es sauber geht",
+        "Bei Bedarf Blöcke unter die Hände oder ein Kissen unter die Hüfte legen"
+      ],
+      "donts": [
+        "Nicht in den Spagat federn oder fallen lassen",
+        "Hüften nicht verdrehen, nur um tiefer zu kommen"
+      ],
+      "safety_notes": [
+        "Hüftbeuger und Beinrückseite vorher gründlich aufwärmen, nicht kalt dehnen",
+        "Schmerzgrenze respektieren und Beweglichkeit schrittweise aufbauen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-103",
+      "name": "Floor Bridge",
+      "aliases": ["Bridge", "Back Bridge", "Brücke"],
+      "prerequisites": ["Knee Bridge", "Schulterbeweglichkeit"],
+      "dos": [
+        "Aus der Rückenlage die Füße hüftbreit parallel aufstellen und die Handflächen neben den Ohren aufsetzen",
+        "Erst mit den Füßen die Hüfte heben, dann mit den Händen Brust und Kopf hochdrücken",
+        "Den Bogen auf oberen Rücken und Schultern verteilen, nicht nur auf den unteren Rücken"
+      ],
+      "donts": [
+        "Nicht das Gewicht auf dem Kopf abstützen",
+        "Knie und Füße nicht nach außen wegfallen lassen"
+      ],
+      "safety_notes": [
+        "Schultern, Handgelenke und Hüftbeuger vorher aufwärmen",
+        "Zuerst einfachere Rückbeugen oder die Hüftbrücke üben, dann erst die volle Brücke",
+        "Bei Schmerzen im unteren Rücken oder Handgelenk abbrechen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-104",
+      "name": "Leg Extension",
+      "aliases": [],
+      "prerequisites": ["Floor Pose"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Beine und Hüften vorher aufwärmen",
+        "Das Bein nur so weit strecken und anheben, wie es sich kontrolliert anfühlt"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-105",
+      "name": "Floor Roll",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Nie über den Nacken oder die Halswirbelsäule rollen, sondern über Schulter und Rücken",
+        "Auf einer weichen Matte üben und vorher Schultern und Nacken aufwärmen"
+      ],
+      "confidence": "niedrig"
+    }
+  ]
+}

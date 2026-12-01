@@ -1,0 +1,226 @@
+{
+  "figures": [
+    {
+      "id": "fig-125",
+      "name": "Superman Split",
+      "aliases": ["Superman"],
+      "prerequisites": ["Superman"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Gründlich aufwärmen, besonders Hüfte und Beinrückseite", "Crashmat und Spotterin einplanen, solange der Halt noch nicht sicher ist", "Bei Schmerzen im Oberschenkel oder in der Hüfte die Position beenden"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-126",
+      "name": "Superman Prep",
+      "aliases": ["Superman"],
+      "prerequisites": ["Oberschenkel-Grip an der Pole", "Rumpfstabilität"],
+      "dos": [
+        "Zuerst am Boden üben: bauchwärts liegen, Pole im Oberschenkel-Grip, dann den inneren Arm zur Pole zurückführen",
+        "Gesäß und mittleren Rücken aktiv halten, den Ellbogen leicht gebeugt und aktiv lassen",
+        "Den Oberschenkel-Grip während des ganzen Ablaufs halten; bei Rutschen einen Fuß über den anderen Knöchel legen oder die Hüfte leicht zur Seite kippen"
+      ],
+      "donts": ["Den unteren Rücken nicht durchhängen lassen", "Nicht am gestreckten Arm hängen oder ihn überstrecken", "Keinen Haltepunkt loslassen, bevor du sicher am Boden oder wieder an der Pole bist"],
+      "safety_notes": ["Druck auf der Oberschenkel-Innenseite ist anfangs ungewohnt – langsam steigern und die Schmerzgrenze respektieren", "Am Boden beginnen und erst mit Crashmat bzw. Spotterin in die Höhe gehen", "Hände und Haut trocken und ohne Lotion halten"],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-127",
+      "name": "Chopstick",
+      "aliases": ["Chopsticks"],
+      "prerequisites": ["Sicherer Sitz an der Pole", "Spagat-Beweglichkeit"],
+      "dos": [
+        "Aus dem Sitz mit der oberen Hand etwa auf Kopfhöhe nach vorn lehnen und das freie Bein mit der anderen Hand an die Pole holen",
+        "Halt gleichzeitig am Oberschenkel und in der Taille suchen",
+        "Gesäß anspannen, um das Bein seitlich möglichst hoch zu führen; eine Hand erst lösen, wenn du dich sicher fühlst"
+      ],
+      "donts": ["Die Hand nicht zu hoch an die Pole setzen, sonst kommst du nicht weit genug nach vorn", "Das Bein nicht zu nah am Körper greifen – der Hebel mit mehr Abstand bringt mehr Klemmkraft"],
+      "safety_notes": ["Beine und Hüfte vor dem Üben gut aufwärmen und dehnen", "Bare Haut an den Griffstellen, keine Lotion", "Anfangs mit Crashmat oder Spotterin üben und beide Hände an der Pole lassen, bis der Griff sitzt"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-128",
+      "name": "Hercules",
+      "aliases": ["Hip Hold", "Pin Up", "Inverted Teddy"],
+      "prerequisites": ["Basic Invert"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Nur mit sicherem Invert und gutem Aufwärmen von Schultern, Handgelenken und Rumpf üben", "Crashmat und Spotterin bereitstellen, solange der Hüft-Halt nicht verlässlich ist", "Hände und Pole trocken und ohne Lotion"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-129",
+      "name": "Aerial Invert",
+      "aliases": ["Basic Invert"],
+      "prerequisites": ["Basic Invert"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Invertieren nur mit gutem Aufwärmen und Rumpfkontrolle, anfangs mit Spotterin und Crashmat", "Bei Schwindel oder Druck im Kopf die Position verlassen und pausieren", "Hände und Pole trocken und ohne Lotion"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-130",
+      "name": "Open V Invert",
+      "aliases": ["Straddle Invert", "Open V", "V Invert"],
+      "prerequisites": ["Basic Invert", "Rumpfstabilität"],
+      "dos": [
+        "Stufenweise lernen: erst Rumpfkraft am Boden, dann Tuck-Vorübungen an der Pole, dann erst die Beine öffnen",
+        "Arme und Schultern halten den Körper nah an der Pole; die Hüfte wird kontrolliert vom Rumpf angehoben",
+        "Beine erst im Inversionspunkt zum V öffnen"
+      ],
+      "donts": ["Nicht mit Schwung hochkicken", "Nicht üben, solange die Rumpfkontrolle für langsames Anheben fehlt"],
+      "safety_notes": ["Anfangs Spotterin und Crashmat verwenden", "Schultern, Handgelenke und Rumpf vorher aufwärmen", "Bei Schwindel oder Druck im Kopf die Übung beenden"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-131",
+      "name": "Inverted V",
+      "aliases": ["Chopper", "V Invert", "Basic Invert"],
+      "prerequisites": ["Rumpfstabilität", "Schulterstabilität"],
+      "dos": [
+        "Aufrecht starten, Hüfte und Beine nach oben bringen und die Beine seitlich der Pole zum V öffnen",
+        "Arme nah am Körper halten und die Hüfte kontrolliert mit dem Rumpf heben",
+        "Zuerst Tuck-Variante (Knie gebeugt) üben, später die Beine öffnen"
+      ],
+      "donts": ["Nicht ohne ausreichende Rumpfkraft mit Schwung hochziehen", "Nicht zu lange im Invert bleiben, wenn dir schwindelig wird"],
+      "safety_notes": ["Spotterin und Crashmat beim Erlernen", "Gründlich aufwärmen (Schultern, Handgelenke, Rumpf)", "Hände trocken und ohne Lotion"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-132",
+      "name": "Butterfly Handstand",
+      "aliases": ["Butterfly"],
+      "prerequisites": ["Handstand Prep", "Schulterstabilität"],
+      "dos": [
+        "Aus der Vorbeuge oder dem Downward Dog starten, ein Schienbein an der Pole hochgleiten lassen und das andere Bein mit der Wade anlegen",
+        "Arme gestreckt neben den Ohren halten und die Hände näher an die Pole laufen lassen",
+        "Das Bein, das mit der Wade anliegt, hält dich an der Pole; das andere Bein öffnet sich von der Pole weg"
+      ],
+      "donts": ["Arme nicht beugen, sonst rutscht der Kopf zum Boden", "Den Rücken nicht aus dem unteren Rücken überstrecken, sondern aus dem oberen und mittleren Rücken"],
+      "safety_notes": ["Bei müden Armen sofort aus der Position gehen", "Freie Bodenfläche und bei Bedarf Crashmat oder Spotterin", "Schultern und Handgelenke vorher gut aufwärmen"],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-133",
+      "name": "Invert V Hold",
+      "aliases": ["Basic Invert"],
+      "prerequisites": ["Basic Invert"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Nur halten, wenn der Invert sicher und kontrolliert ist; Spotterin und Crashmat für den Anfang", "Bei Schwindel oder Druck im Kopf die Position beenden", "Hände und Pole trocken und ohne Lotion"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-134",
+      "name": "Inverted Crucifix Variation",
+      "aliases": ["Inverted Crucifix"],
+      "prerequisites": ["Inverted Crucifix"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Spotterin und Crashmat verwenden, da der Körper invertiert ist", "Gründlich aufwärmen, vor allem Schultern und Beinmuskulatur", "Nur Varianten üben, bei denen der Beingriff sicher hält; bei Schmerzen abbrechen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-135",
+      "name": "Gemini Variation",
+      "aliases": ["Gemini"],
+      "prerequisites": ["Gemini"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Invertierte Beinhaken immer mit Spotterin und Crashmat lernen", "Knie-Grip erst testen, bevor Hände gelöst werden", "Gründlich aufwärmen; bei Schmerzen in Knie oder Rücken beenden"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-136",
+      "name": "Scorpio Variation",
+      "aliases": ["Scorpio"],
+      "prerequisites": ["Scorpio"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Mit Spotterin und Crashmat üben, da der Körper invertiert ist", "Rücken- und Schulterbereich gut aufwärmen, Rückbeugen nur im schmerzfreien Bereich", "Knie-Grip sicher testen, bevor Hände gelöst werden"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-137",
+      "name": "Cross Knee Layback",
+      "aliases": ["Cross Knee Release"],
+      "prerequisites": ["Sicherer Sitz an der Pole", "Kniekehlen-Grip"],
+      "dos": [
+        "Aus dem Sitz die Knie beugen, die Hände tiefer zur Brust setzen und das Becken zur Pole kippen, sodass die Pole im Bereich der Kniekehle am Oberschenkel anliegt",
+        "Dich mit dem Kopf voran nach hinten lehnen; beim ersten Mal das gekreuzte obere Bein mit der Hand halten",
+        "Im Sitz in das untere Bein setzen, damit der Griff hält; in der Layback-Position die Pole hinter dem Rücken greifen"
+      ],
+      "donts": ["Die Hände nicht vorzeitig lösen, erst wenn du dich fürs Layback entschieden hast", "Die Pole nicht nur an der Wade ruhen lassen – sie gehört an die Kniekehle bzw. den Oberschenkel"],
+      "safety_notes": ["Crashmat und Spotterin einplanen", "Wenn du abbrechen musst: Bewegung an der Pole kontrollieren und das Kinn zur Brust nehmen, um nicht auf den Kopf zu landen", "Oberschenkel fest zusammendrücken, damit zwischen den Beinen wenig Lücke bleibt"],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-138",
+      "name": "Cross Ankle Layback",
+      "aliases": ["Cross Ankle Release"],
+      "prerequisites": ["Cross Ankle Release"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Layback nur mit Spotterin und Crashmat lernen", "Bei Abbruch den Kopf schützen (Kinn zur Brust) und kontrolliert abgleiten", "Gründlich aufwärmen, Knöchel und Haut nicht überlasten"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-139",
+      "name": "Remi",
+      "aliases": ["Remi Sit", "Remi Hold"],
+      "prerequisites": ["Kniekehlen-Grip", "Rumpfstabilität"],
+      "dos": [
+        "Die Pole in die Kniekehle des oberen Beins legen und das andere Bein über den Knöchel einhaken, sodass die Beine dich halten",
+        "Zuerst eine Hand an der Pole lassen und nur lösen, wenn der Beingriff sicher ist",
+        "Oberkörper aufrichten und Rumpf aktiv halten; kontrolliert wieder herunterkommen, bevor die Beine ermüden"
+      ],
+      "donts": ["Nicht mit Lotion oder eingecremten Beinen üben", "Nicht zu hoch gehen, wenn sich der Griff noch unsicher anfühlt"],
+      "safety_notes": ["Haut hinter dem Knie kann anfangs empfindlich sein – langsam steigern, bei Schmerzen abbrechen", "Beine und Hüfte aufwärmen", "Anfangs nicht hoch klettern und für den Ausstieg Crashmat oder Spotterin bereithalten"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-140",
+      "name": "Dangerous Bird",
+      "aliases": [],
+      "prerequisites": ["Inside Leg Hang"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Nur mit sicherem Knee-Hook üben", "Crashmat und Spotterin sind Pflicht, da der Körper über dem Boden hängt", "Gründlich aufwärmen; bei Schmerzen im Knie oder Rücken abbrechen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-141",
+      "name": "Suicide Spin",
+      "aliases": ["Dangerous Bird"],
+      "prerequisites": ["Dangerous Bird", "Sicherer Außenbein-Hook"],
+      "dos": ["Vor dem Spin den Knie-Hook ohne Drehung sicher beherrschen", "Die Drehung gezielt in den Knee Hang hinein einleiten"],
+      "donts": ["Nicht ohne sicheren Außenbein-Hook versuchen"],
+      "safety_notes": ["Crashmat und Spotterin sind Pflicht, da du mit Schwung kopfüber in den Hang gehst", "Gründlich aufwärmen, besonders Schultern, Rumpf und Beine", "Bei Schwindel nach der Drehung Pause machen"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-142",
+      "name": "Knee Hang",
+      "aliases": [],
+      "prerequisites": ["Basic Invert"],
+      "dos": [
+        "Fuß des Hakenbeins aktiv zum Boden ziehen, damit der Kniekehlen-Grip fest bleibt",
+        "Das freie Bein aktiv Richtung Boden strecken (ein gebeugtes Knie ist anfangs in Ordnung) und die Hüfte nach unten ziehen",
+        "Beide Hände zuerst an der Pole lassen und nacheinander lösen, wenn du dich sicher fühlst"
+      ],
+      "donts": ["Nicht mit dem Knöchel statt tief in der Kniekehle haken", "Das freie Bein nicht in der Luft schweben lassen"],
+      "safety_notes": ["Crashmat und Spotterin sind Pflicht, ein unsicherer Haken kann zu plötzlichem Abrutschen führen", "Sicheren Ein- und Ausstieg üben, z. B. Ausstieg über den Crucifix-Handstand oder durch Entfalten in den Straddle", "Anfangs ist der Druck in der Kniekehle ungewohnt; langsam steigern und bei Schmerzen abbrechen"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-143",
+      "name": "Reverse Knee Hang",
+      "aliases": ["Knee Hang"],
+      "prerequisites": ["Knee Hang"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Crashmat und Spotterin verwenden, da du kopfüber am Bein hängst", "Kniekehlen-Grip vorab sicher testen, bevor Hände gelöst werden", "Aufwärmen; bei Schmerzen im Knie oder Rücken beenden"],
+      "confidence": "niedrig"
+    }
+  ]
+}

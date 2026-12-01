@@ -46,9 +46,13 @@ const starterSchema = z.object({
   ),
 });
 
+type StarterFigure = z.infer<typeof starterSchema>["figures"][number];
+
 export interface StarterImportResult {
   created: number;
   skipped: number;
+  /** Bereits vorhandene Figuren, bei denen leere Felder ergänzt wurden. */
+  enriched: number;
   categoriesCreated: number;
 }
 
@@ -276,10 +280,12 @@ export class FigureService {
     let categoriesCreated = 0;
     let created = 0;
     let skipped = 0;
-
+    let enriched = 0;
     for (const f of parsed.data.figures) {
-      if (await this.figures.findIdBySourceKey(f.id)) {
-        skipped++;
+      const existingId = await this.figures.findIdBySourceKey(f.id);
+      if (existingId) {
+        if (await this.fillEmptyFields(existingId, f)) enriched++;
+        else skipped++;
         continue;
       }
       const ids: string[] = [];
@@ -315,6 +321,31 @@ export class FigureService {
       await this.figures.save(validateFigureInput(input), { sourceKey: f.id });
       created++;
     }
-    return { created, skipped, categoriesCreated };
+    return { created, skipped, enriched, categoriesCreated };
+  }
+
+  /** Ergänzt bei einer bereits importierten Figur nur Felder, die leer sind. Vorhandene Eingaben bleiben unverändert. */
+  private async fillEmptyFields(id: string, f: StarterFigure): Promise<boolean> {
+    const input = await this.inputFor(id);
+    if (!input) return false;
+    const fill = <K extends "aliases" | "dos" | "donts" | "safety" | "skills">(key: K, values: string[]) => {
+      // Ältere Starterdaten enthielten Figuren-IDs (z. B. "fig-003") statt Namen als Voraussetzung
+      const placeholder = key === "skills" && input.skills.length > 0 && input.skills.every((s) => /^fig-\d+$/.test(s));
+      if ((input[key].length === 0 || placeholder) && values.length > 0) {
+        input[key] = values as FigureInput[K];
+        return true;
+      }
+      return false;
+    };
+    const changed = [
+      fill("aliases", f.aliases),
+      fill("dos", f.dos),
+      fill("donts", f.donts),
+      fill("safety", f.safety_notes),
+      fill("skills", f.prerequisites),
+    ].some(Boolean);
+    if (!changed) return false;
+    await this.figures.save(validateFigureInput(input));
+    return true;
   }
 }

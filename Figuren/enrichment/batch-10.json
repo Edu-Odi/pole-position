@@ -1,0 +1,376 @@
+{
+  "figures": [
+    {
+      "id": "fig-182",
+      "name": "Elbow Grip Ayesha",
+      "aliases": ["Ayesha"],
+      "prerequisites": ["Ayesha", "Ellbogengriff", "Schulterstabilität"],
+      "dos": [
+        "Das Ellenbogeninnere fest um die Pole legen und Schulter und oberen Rücken aktiv halten",
+        "Po hoch und leicht von der Pole weg halten, damit die Arme Raum haben und das Gleichgewicht stimmt",
+        "Beine langsam und kontrolliert absenken, bis du spürst, wo der Körper im Gleichgewicht ist"
+      ],
+      "donts": [
+        "Nicht schlaff in der Schulter hängen",
+        "Beine nicht ruckartig lösen, bevor der Griff sicher sitzt"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter einplanen, solange der Griff nicht sicher sitzt",
+        "Schultern, Ellbogen und Handgelenke gut aufwärmen",
+        "Bei Kneifen, Druck oder Schmerz im Ellbogen oder in der Schulter sofort abbrechen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-183",
+      "name": "Football Grip",
+      "aliases": [],
+      "prerequisites": ["Basic Invert", "Schulterstabilität"],
+      "dos": [
+        "Aus der Invertierung den oberen Arm mit angewinkeltem Ellbogen an die Pole legen, sodass sie am Unterarm anliegt",
+        "Den unteren Arm so drehen, dass die Pole außen am Unterarm anliegt und die Hand nah am Gesicht ist",
+        "Weitere Kontaktpunkte erst lösen, wenn der Griff sicher sitzt"
+      ],
+      "donts": [
+        "Nicht in den Schultern durchhängen",
+        "Nicht mit nassen oder eingecremten Händen und Armen üben"
+      ],
+      "safety_notes": [
+        "Invertierte Griffe mit Crashmat und Spotter üben",
+        "Schultern, Ellbogen und Handgelenke gründlich aufwärmen",
+        "Bei Schmerzen oder Druckgefühl in Schulter oder Ellbogen abbrechen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-184",
+      "name": "Funky Grip",
+      "aliases": ["Goofy Grip", "Blood Donor Grip", "Funny Grip", "Dinosaur Grip"],
+      "prerequisites": ["Baseball Grip", "Ellbogengriff", "Basic Invert"],
+      "dos": [
+        "Den inneren Arm mit der Außenseite des Ellbogens etwa auf Brusthöhe an die Pole legen und um die Pole wickeln",
+        "Den äußeren Arm quer vor den Körper führen und hinten an der Pole greifen",
+        "Schultern aktiv nach unten und hinten halten, weg vom Nacken"
+      ],
+      "donts": [
+        "Nicht schlaff in den Gelenken hängen",
+        "Bei Zwicken oder Ziehen im Arm nicht weiter üben"
+      ],
+      "safety_notes": [
+        "Der Griff belastet die Schultern stark: Basic Invert und Einarm-Dreh zuerst sicher beherrschen",
+        "Bei Zwicken, Wundheit oder Druckgefühl aufhören und zuerst Schulter und oberen Rücken kräftigen",
+        "Beim Invertieren Crashmat und Spotter verwenden"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-185",
+      "name": "Twisted Grip",
+      "aliases": [],
+      "prerequisites": ["Baseball Grip", "Push-Pull-Methode"],
+      "dos": [
+        "Mit der oberen Hand weit nach oben greifen und die Schulter eindrehen, um die gegenüberliegende Seite der Pole zu fassen",
+        "Handfläche vom Körper weg ausrichten und die Hand höher setzen, wenn Druck auf Schulter oder Ellbogen entsteht",
+        "Schultern und oberen Rücken aktiv halten"
+      ],
+      "donts": [
+        "Nie locker in den Schultern hängen",
+        "Nicht mit eingeschränkter Schulterbeweglichkeit in den Griff zwingen"
+      ],
+      "safety_notes": [
+        "Die Eindrehung der Schulter erfordert gute Beweglichkeit und Kraft: gründlich aufwärmen",
+        "Bei Schmerz oder Druck in Schulter oder Ellbogen abbrechen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-186",
+      "name": "Foot Mount",
+      "aliases": [],
+      "prerequisites": ["Basic Climb"],
+      "dos": [
+        "Den Fuß seitlich drehen und mit dem Fußgewölbe fest an die Pole drücken",
+        "Den Druck im Fußgewölbe halten und den Fuß bei Bewegung nur drehen"
+      ],
+      "donts": [
+        "Nicht den Druck verlieren, während du dich weiter bewegst",
+        "Nicht mit Lotion oder Öl an den Füßen üben"
+      ],
+      "safety_notes": [
+        "Fuß- und Sprunggelenk aufwärmen",
+        "Nur mit sauberer, trockener Haut und gewischter Pole üben",
+        "Bei Schmerz am Fußgewölbe oder Knöchel abbrechen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-187",
+      "name": "Reverse Foot Mount",
+      "aliases": ["Foot Hook"],
+      "prerequisites": ["Foot Mount"],
+      "dos": [
+        "Den Fuß um die Pole führen, Fuß und Zehen anziehen und den Fußrücken gegen die Pole drücken",
+        "Den ganzen Fuß von Ferse bis Zehen um die Pole legen und das Sprunggelenk aktiv gebeugt halten",
+        "Erst belasten, wenn der Fuß sicher fixiert ist"
+      ],
+      "donts": [
+        "Die Pole nicht auf die Sehnen drücken lassen",
+        "Den Fuß nicht lockern, solange du Gewicht abgibst"
+      ],
+      "safety_notes": [
+        "Kann stark auf Fuß und Sprunggelenk drücken und zu Krämpfen oder Taubheit führen: bei Taubheit sofort lösen",
+        "Als Gegengewicht in Figuren erst mit Crashmat und Spotter üben",
+        "Fuß- und Sprunggelenk gut aufwärmen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-188",
+      "name": "Basic Foot Hold",
+      "aliases": [],
+      "prerequisites": ["Pole Sit"],
+      "dos": [
+        "Den Fußballen fest gegen die Pole drücken und möglichst viel vom Fuß in Kontakt halten",
+        "Wenn der Halt unsicher ist, die Ferse leicht seitlich neben die Pole setzen und weiter mit dem Ballen drücken"
+      ],
+      "donts": [
+        "Den Fuß nicht lose oder ohne Druck an der Pole lassen",
+        "Nicht mit Lotion oder Öl am Fuß üben"
+      ],
+      "safety_notes": [
+        "Fuß und Sprunggelenk vorher aufwärmen",
+        "Pole abwischen und mit trockener Haut üben",
+        "Bei Schmerz am Fuß aufhören"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-189",
+      "name": "Cross Knee Hold",
+      "aliases": ["Figure Four Grip"],
+      "prerequisites": ["Pole Sit", "Kneepit Grip"],
+      "dos": [
+        "Aus dem aufrechten Sitz die Beine strecken und das obere Bein über den Oberschenkel des anderen kreuzen, sodass eine \"4\" entsteht",
+        "Die Pole zwischen den Oberschenkeln eng halten, nur nahe den Knien bleibt eine Lücke",
+        "Zehen strecken, damit die Beine aktiv und stabil bleiben"
+      ],
+      "donts": [
+        "Beine nicht locker lassen, sonst verliert der Griff Halt",
+        "Nicht mit Lotion auf den Oberschenkeln üben"
+      ],
+      "safety_notes": [
+        "Beim Zurücklehnen oder Lösen der Hände Crashmat und Spotter nutzen",
+        "Beine und Hüfte aufwärmen",
+        "Haut an der Beinrückseite beobachten, bei Schmerz oder Wundsein pausieren"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-190",
+      "name": "Forearm Grip Shelf",
+      "aliases": ["Forearm Grip"],
+      "prerequisites": ["Basic Invert", "Schulterstabilität"],
+      "dos": [
+        "Den oberen Arm angewinkelt halten und die Pole zwischen Brust und Oberarm klemmen, dann fest greifen",
+        "Mit der anderen Hand die Pole umfassen, Zeigefinger nach unten",
+        "Schultern aktiv halten und den oberen Arm als Ablage für das Körpergewicht nutzen"
+      ],
+      "donts": [
+        "Nicht in die Schulter hängen lassen",
+        "Den Griff nicht lösen, bevor der Körper stabil ist"
+      ],
+      "safety_notes": [
+        "Bei invertierten Figuren Crashmat und Spotter nutzen",
+        "Schultern, Ellbogen und Handgelenke aufwärmen",
+        "Bei Druck, Kneifen oder Schmerz im Arm abbrechen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-191",
+      "name": "Armpit Hold",
+      "aliases": ["Armpit Grip"],
+      "prerequisites": ["Basic Invert", "Schulterstabilität"],
+      "dos": [
+        "Die Pole tief in die Achsel des oberen Arms klemmen und zwischen Arm und seitlicher Brust zusammendrücken",
+        "Schulter und oberen Rücken aktiv halten"
+      ],
+      "donts": [
+        "Nicht ruckartig in den Griff fallen lassen",
+        "Nicht über Schmerz hinweg halten, der Griff kann zwicken"
+      ],
+      "safety_notes": [
+        "Der Griff presst empfindliche Haut zusammen: bei Schmerz oder Hautreizung pausieren",
+        "Schultern aufwärmen und bei Figuren ohne Bodenkontakt Crashmat und Spotter nutzen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-192",
+      "name": "Tabletop Hold",
+      "aliases": ["Tabletop", "Reverse Superman", "Supergirl", "Plank"],
+      "prerequisites": ["Tabletop", "Pole Sit", "Push-Pull-Methode"],
+      "dos": [
+        "Aus dem Pole Sit den Oberkörper nach hinten legen, bis der Körper parallel zum Boden liegt",
+        "Untere Hand im Pistolengriff, damit du dich von der Pole wegdrücken kannst und die Schulter stabil bleibt",
+        "Oberschenkel fest zusammen und Becken leicht kippen, damit der Beinhalt nicht nachlässt"
+      ],
+      "donts": [
+        "Nicht in die untere Schulter lehnen",
+        "Obere Hand erst lösen, wenn Beine und Schulter sicher sind"
+      ],
+      "safety_notes": [
+        "Schultern nah an der Pole vom Ohr weg halten, um Spannung und Überlastung zu vermeiden",
+        "Beim Lösen einer Hand Crashmat und Spotter nutzen",
+        "Bei Schmerz in Schulter, Nacken oder Arm abbrechen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-193",
+      "name": "Remi Hold Variation",
+      "aliases": ["Remi"],
+      "prerequisites": ["Remi", "Kneepit Grip"],
+      "dos": [
+        "Das obere Bein hoch in die Kniekehle an der Pole einhaken und mit der Hand das Gewicht anheben",
+        "Das untere Bein über den ersten Knöchel führen, Füße anziehen, hinter der Pole suchen und dann strecken",
+        "Erst loslassen, wenn Beine fest verankert sind, und langsam das Gewicht übernehmen"
+      ],
+      "donts": [
+        "Nicht ohne sicher sitzenden Beingriff die Hände lösen",
+        "Nicht mit Lotion an den Beinen üben"
+      ],
+      "safety_notes": [
+        "Beim ersten Lösen der Hände Crashmat und Spotter einsetzen",
+        "Kniekehle und Beine aufwärmen, bei Schmerzen in der Kniekehle abbrechen",
+        "Pole abwischen und mit trockener Haut üben"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-194",
+      "name": "Side Saddle Hold",
+      "aliases": ["Side Saddle", "Side Kneepit Grip"],
+      "prerequisites": ["Kneepit Grip"],
+      "dos": [
+        "Das Bein in der Kniekehle um die Pole legen und das Knie so eindrehen, dass die Pole an der Beininnenseite und am Po anliegt",
+        "Das Gewicht in die Pole hineinsetzen, damit der Kontakt erhalten bleibt"
+      ],
+      "donts": [
+        "Nicht ohne Druck im Bein hängen lassen",
+        "Nicht mit Lotion an Beinen oder Po üben"
+      ],
+      "safety_notes": [
+        "Beim Lösen der Hände erst klein anfangen, am besten mit Crashmat",
+        "Haut an Kniekehle und Oberschenkel beobachten, bei Schmerz pausieren",
+        "Hüfte und Beine vorher aufwärmen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-195",
+      "name": "Grip Change",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Hände und Pole trocken halten und keine Lotion verwenden",
+        "Griffwechsel nur mit sicherem Stand oder Halt durchführen, am Anfang nah am Boden üben",
+        "Bei Schmerz in Handgelenk, Ellbogen oder Schulter aufhören"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-196",
+      "name": "Hand Switch",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Hände und Pole trocken halten und keine Lotion verwenden",
+        "Immer nur eine Hand wechseln und die andere sicher an der Pole lassen",
+        "Handgelenke und Schultern vorher aufwärmen"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-197",
+      "name": "Climb Switch",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Nicht schlaff am Ellbogen oder in der Schulter hängen, Schultern aktiv halten",
+        "Hände und Pole trocken halten, am Anfang niedrig klettern",
+        "Beim Abstieg die Bewegung kontrolliert umkehren und erst am Boden loslassen"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-198",
+      "name": "Carousel Entry",
+      "aliases": ["Carousel Spin"],
+      "prerequisites": ["Split Grip", "Push-Pull-Methode"],
+      "dos": [
+        "Obere Hand hoch greifen, untere Hand tiefer im Split Grip, dann mit dem inneren Fuß vor der Pole abstoßen",
+        "Das äußere Bein schwungvoll herumführen und ohne Pause in die Drehung gehen",
+        "Mit der Push-Pull-Methode den Körper von der Pole weghalten und die Knie zusammen hochziehen"
+      ],
+      "donts": [
+        "Nicht in die Pole hineinfallen",
+        "Nicht zu stark mit dem Außenbein schwingen, das belastet den Griff"
+      ],
+      "safety_notes": [
+        "Split Grip muss sicher sitzen, bevor du ihn belastest",
+        "Beim Landen zuerst die Füße abstellen, erst dann die Hände lösen",
+        "Bei Schwindel pausieren und die Drehrichtung wechseln"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-199",
+      "name": "Cradle Entry",
+      "aliases": ["Cradle Spin", "Tuck Spin"],
+      "prerequisites": ["Baseball Grip", "Push-Pull-Methode"],
+      "dos": [
+        "Äußere Hand etwa auf Nasenhöhe, untere Hand mit ausgestrecktem Zeigefinger weiter unten, dann mit dem Außenfuß Schwung holen",
+        "Das innere Bein anheben, die Pole an der Außenseite des Oberschenkels führen und auf den Oberschenkel rollen",
+        "Beide Knie zusammenführen und den Bauchnabel zur Pole ziehen, damit der Körper nah bleibt"
+      ],
+      "donts": [
+        "Nicht ohne Schwung starten",
+        "Den Zeigefinger nicht unangenehm überstrecken, sondern bei Bedarf leicht um die Pole krümmen"
+      ],
+      "safety_notes": [
+        "Der ausgestreckte Zeigefinger der unteren Hand schützt das Handgelenk",
+        "Push-Pull-Methode zuerst üben, bevor du dich in die Drehung gibst",
+        "Beim Landen zuerst Füße abstellen, bei Schwindel pausieren"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-200",
+      "name": "Shoulder Mount Entry",
+      "aliases": ["Shoulder Mount"],
+      "prerequisites": ["Basic Invert", "Cup Grip", "Rumpfkraft"],
+      "dos": [
+        "Einen Schritt vor der Pole stehen, nach hinten lehnen und den Trapezmuskel an die Pole legen",
+        "Beide Hände im Cup Grip nah am Kopf, Ellbogen einrollen, Core anspannen und die Hüfte nach oben in den Straddle bringen",
+        "Hüfte vorn lassen und mit der Hüfte führen, um weniger Weg nach oben zu haben"
+      ],
+      "donts": [
+        "Hände nicht zu hoch greifen, das belastet die Ellbogen",
+        "Nicht locker in den Schultern hängen oder die Bewegung überstürzen"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter einsetzen",
+        "Nacken, Schultern und Handgelenke gründlich aufwärmen",
+        "Kontrolliert und vom Boden aus aufbauen, bei Druck im Nacken oder in der Schulter abbrechen"
+      ],
+      "confidence": "hoch"
+    }
+  ]
+}

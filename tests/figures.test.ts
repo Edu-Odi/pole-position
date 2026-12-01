@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+﻿import { describe, expect, it } from "vitest";
 import path from "node:path";
 import { ValidationError } from "@/domain/schemas";
 import { EMPTY_FILTER, type FigureFilter, type FigureInput } from "@/domain/types";
@@ -512,9 +512,9 @@ describe("Beispieldaten", () => {
   it("importiert die 200 Starter-Figuren als Entwurf, nur einmal", async () => {
     const { service } = createTestEnv();
     const first = await service.importStarter(starter);
-    expect(first).toEqual({ created: 200, skipped: 0, categoriesCreated: 0 });
+    expect(first).toEqual({ created: 200, skipped: 0, enriched: 0, categoriesCreated: 0 });
     const second = await service.importStarter(starter);
-    expect(second).toEqual({ created: 0, skipped: 200, categoriesCreated: 0 });
+    expect(second).toEqual({ created: 0, skipped: 200, enriched: 0, categoriesCreated: 0 });
 
     const all = await service.list(filter());
     expect(all).toHaveLength(200);
@@ -528,8 +528,32 @@ describe("Beispieldaten", () => {
   it("ergänzt eine bereits importierte Auswahl nur um die neuen Figuren", async () => {
     const { service } = createTestEnv();
     await service.importStarter({ figures: starter.figures.slice(0, 50) });
-    expect(await service.importStarter(starter)).toEqual({ created: 150, skipped: 50, categoriesCreated: 0 });
+    expect(await service.importStarter(starter)).toEqual({ created: 150, skipped: 50, enriched: 0, categoriesCreated: 0 });
     expect(await service.count()).toBe(200);
+  });
+
+  it("ergänzt bei vorhandenen Figuren nur leere Felder und überschreibt nichts", async () => {
+    const { service } = createTestEnv();
+    const base = { id: "x-1", name: "Testfigur", level: 2, categories: [] as string[] };
+    await service.importStarter({ figures: [{ ...base, dos: ["Eigener Hinweis"] }] });
+    const result = await service.importStarter({
+      figures: [{ ...base, aliases: ["Alias"], dos: ["Neuer Hinweis"], donts: ["Fehler"], safety_notes: ["Vorsicht"], prerequisites: ["Kraft"] }],
+    });
+    expect(result).toMatchObject({ created: 0, skipped: 0, enriched: 1 });
+    const figure = (await service.list(filter()))[0]!;
+    const input = (await service.inputFor(figure.id))!;
+    expect(input.dos).toEqual(["Eigener Hinweis"]);
+    expect([input.aliases, input.donts, input.safety, input.skills]).toEqual([["Alias"], ["Fehler"], ["Vorsicht"], ["Kraft"]]);
+    expect(await service.importStarter({ figures: [{ ...base, aliases: ["Alias"], donts: ["Fehler"] }] })).toMatchObject({ enriched: 0, skipped: 1 });
+  });
+
+  it("ersetzt alte Figuren-IDs als Voraussetzung durch Namen", async () => {
+    const { service } = createTestEnv();
+    const base = { id: "x-2", name: "Testfigur 2", level: 2, categories: [] as string[] };
+    await service.importStarter({ figures: [{ ...base, prerequisites: ["fig-003"] }] });
+    expect(await service.importStarter({ figures: [{ ...base, prerequisites: ["Fireman Spin"] }] })).toMatchObject({ enriched: 1 });
+    const figure = (await service.list(filter()))[0]!;
+    expect((await service.inputFor(figure.id))!.skills).toEqual(["Fireman Spin"]);
   });
 
   it("lehnt ungültige Starterdaten ab", async () => {

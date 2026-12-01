@@ -63,7 +63,10 @@ export default function SettingsPage() {
     try {
       const r = await service.importStarter(starter);
       await invalidate();
-      notify.success(r.created > 0 ? `${r.created} Figuren importiert (${r.skipped} bereits vorhanden)` : "Alle Starter-Figuren sind bereits vorhanden");
+      const parts = [];
+      if (r.created > 0) parts.push(`${r.created} Figuren importiert (${r.skipped + r.enriched} bereits vorhanden)`);
+      if (r.enriched > 0) parts.push(`bei ${r.enriched} vorhandenen Figuren wurden leere Felder ergänzt`);
+      notify.success(parts.length > 0 ? parts.join(", ") : "Alle Starter-Figuren sind bereits vorhanden");
     } catch (e) {
       notify.error(e, "Import fehlgeschlagen");
     } finally {
@@ -125,7 +128,7 @@ export default function SettingsPage() {
         <div>
           <h2 className="font-semibold">Beispieldaten</h2>
           <p className="text-sm text-muted-foreground">
-            {starter.figures.length} Starter-Figuren (Status „Entwurf“, Tag „Starter“). Bereits importierte Figuren werden nicht doppelt angelegt.
+            {starter.figures.length} Starter-Figuren (Status „Entwurf“, Tag „Starter“). Bereits importierte Figuren werden nicht doppelt angelegt; bei ihnen werden nur leere Felder (Aliasse, Voraussetzungen, Do's, Don'ts, Sicherheit) ergänzt, nie überschrieben.
             Aktuell {count.data ?? 0} Figuren in der Bibliothek.
           </p>
         </div>

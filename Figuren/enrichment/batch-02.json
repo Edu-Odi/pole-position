@@ -1,0 +1,407 @@
+{
+  "figures": [
+    {
+      "id": "fig-030",
+      "name": "Chopper",
+      "aliases": ["V Invert", "Invert"],
+      "prerequisites": ["Basic Invert", "Schulterstabilität", "Rumpfkraft"],
+      "dos": [
+        "Pole eng am Körper halten und Hüfte kontrolliert über den Kopf führen",
+        "Beine zuerst angehockt hochziehen und erst oben langsam zum V öffnen",
+        "Beim Anheben ausatmen und den Rumpf aktiv anspannen"
+      ],
+      "donts": [
+        "Nicht mit Schwung hochkicken, das ist schwer zu kontrollieren",
+        "Arme nicht lang werden lassen, sodass der Körper von der Pole wegdriftet",
+        "Das kontrollierte Absenken nicht auslassen"
+      ],
+      "safety_notes": [
+        "Crashmat unter der Pole und beim Erlernen Trainerin oder Spotter dabeihaben",
+        "Anfangs an der statischen Pole üben",
+        "Schultern, Handgelenke, Rücken und Rumpf vorher aufwärmen; Hände und Pole sauber, keine Lotion"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-031",
+      "name": "Martini Sit",
+      "aliases": ["Martini"],
+      "prerequisites": ["Pole Sit", "Front Hook Spin"],
+      "dos": [
+        "Kniekehle sicher an die Pole haken und den Oberkörper offen halten",
+        "Das freie Bein lang strecken und die Fußspitze spannen",
+        "Beide Seiten üben"
+      ],
+      "donts": [
+        "Nicht mit Creme oder Öl auf der Haut üben, das Knie rutscht sonst",
+        "Nicht in die Position fallen lassen, sondern kontrolliert aufbauen"
+      ],
+      "safety_notes": [
+        "Shorts oder nackte Beine für Hautkontakt, damit das Knie hält",
+        "Bei Figuren mit Bodenverlust Crashmat und Spotter nutzen; bei Knieschmerzen abbrechen",
+        "Hüften und Kniekehlen vorher aufwärmen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-032",
+      "name": "Butterfly",
+      "aliases": [],
+      "prerequisites": ["Basic Invert", "Outside Leg Hang"],
+      "dos": [
+        "Nabel zur Pole ausrichten und Pole mittig zwischen den Augen halten",
+        "Mit dem oberen Arm ziehen und mit dem unteren Arm aktiv wegdrücken",
+        "Etwa eine Armlänge Abstand zur Pole halten und beide Seiten üben"
+      ],
+      "donts": [
+        "Nicht zu nah an der Pole kleben und nicht zu weit weg greifen",
+        "Die Hüfte anfangs nicht zu weit öffnen, erst wenn die Figur sicher sitzt",
+        "Nicht ohne sichere Invert-Kontrolle versuchen"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter, weil du kopfüber hängst",
+        "Schultern, Handgelenke und Rumpf gut aufwärmen",
+        "Hände und Pole trocken und ohne Lotion; bei Kontrollverlust pausieren"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-033",
+      "name": "Extended Butterfly",
+      "aliases": ["Extended Bat"],
+      "prerequisites": ["Butterfly"],
+      "dos": [
+        "Aus dem Butterfly das hintere Bein weit von der Pole wegschieben",
+        "Das vordere Bein zügig strecken und leicht nach außen drehen",
+        "Blick zu einem festen Punkt richten, das hilft beim Gleichgewicht und der Wirbelsäulenlinie"
+      ],
+      "donts": [
+        "Nicht langsam und wackelig vom gebeugten ins gestreckte Bein wechseln",
+        "Den Haltekontakt der Pole nicht verlieren, bevor die Position steht"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter, da kopfüber mit nur wenig Kontakt zur Pole",
+        "Gründlich aufwärmen, besonders Schultern, Hüften und Handgelenke",
+        "Bei Schmerzen in Schulter oder Knie abbrechen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-034",
+      "name": "Caterpillar",
+      "aliases": ["Caterpillar Climb"],
+      "prerequisites": ["Basic Invert"],
+      "dos": [
+        "Beine von Knie bis Fuß fest um die Pole schließen",
+        "Mit den Händen den Körper von der Pole wegdrücken, nach oben schieben und die Hände neu greifen",
+        "In kleinen, kontrollierten Schritten arbeiten und die Körperspannung halten"
+      ],
+      "donts": [
+        "Nicht ruckartig in großen Sprüngen klettern",
+        "Nicht locker aus den Schultern hängen"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter, da du kopfüber bist",
+        "Haut an der Pole für Grip, keine Lotion; Hände und Pole sauber",
+        "Nur in einer Höhe üben, aus der du kontrolliert absteigen kannst"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-035",
+      "name": "Brass Monkey",
+      "aliases": [],
+      "prerequisites": ["Basic Invert", "Pole Sit", "Forearm Grip Shelf"],
+      "dos": [
+        "Knöchel gekreuzt halten, damit das Knie fest in die Pole drückt",
+        "Hüfte nach vorn schieben, das unterstützt den Halt im Knie",
+        "Schultern und Arme aktiv halten und genug Platz zum Boden einplanen"
+      ],
+      "donts": [
+        "Nicht schlaff aus Schulter oder Ellbogen hängen",
+        "Nicht ohne ausreichend Abstand zum Boden einsteigen, sonst droht Kopfkontakt"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter, weil du kopfüber hängst",
+        "Hautkontakt am Bein, keine Lotion; Knie und Schultern aufwärmen",
+        "Bei Rutschen des Griffs sofort kontrolliert abbrechen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-036",
+      "name": "Shoulder Mount",
+      "aliases": ["Shouldermount"],
+      "prerequisites": ["Basic Invert", "Schulterstabilität"],
+      "dos": [
+        "Trapezmuskel an die Pole legen und die Hände dicht am Kopf greifen (Cup Grip)",
+        "Schultern aktiv halten und Rumpf, Hüfte und Gesäß anspannen",
+        "Hüfte nach vorn halten, damit der Weg nach oben kürzer ist"
+      ],
+      "donts": [
+        "Hände nicht zu hoch greifen, das belastet die Ellbogen",
+        "Beim Anlehnen nicht ins Hohlkreuz fallen",
+        "Nicht trotz Schulterschmerzen weitertrainieren"
+      ],
+      "safety_notes": [
+        "Crashmat, Spotter und Trainerin beim Erlernen; Schulter ist im Pole häufig belastet",
+        "Schultern gründlich aufwärmen; bei Beschwerden Training stoppen",
+        "Hände und Pole trocken, keine Lotion"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-037",
+      "name": "Ayesha",
+      "aliases": ["Aysha", "Aisha"],
+      "prerequisites": ["Basic Invert", "Butterfly", "Schulterstabilität"],
+      "dos": [
+        "Körper nah an der Pole halten und den Rumpf spannen, damit die Hüfte nicht durchhängt",
+        "Oberen Arm ziehen, unteren Arm drücken und die Schultern aktiv halten",
+        "Zuerst Griff und Beinform am Boden und im Stand üben"
+      ],
+      "donts": [
+        "Nicht ohne sichere Invert- und Butterfly-Kontrolle versuchen",
+        "Nicht schlaff aus den Gelenken hängen"
+      ],
+      "safety_notes": [
+        "Crashmat und erfahrene Spotter, da nur die Hände Kontakt zur Pole haben",
+        "Schultern, Handgelenke und Rücken gründlich aufwärmen",
+        "Saubere, trockene Hände, keine Lotion; bei Schmerz oder Kontrollverlust stoppen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-038",
+      "name": "Handspring",
+      "aliases": ["Twisted Grip Handspring"],
+      "prerequisites": ["Basic Invert", "Schulterstabilität", "Rumpfkraft"],
+      "dos": [
+        "Mit gestreckten Armen und festem Griff ausleiten, oberer Arm zieht, unterer Arm drückt",
+        "Beim Überkopfgehen zur Decke schauen und das Becken untergeschoben halten, kein Hohlkreuz",
+        "Beine zuerst angehockt zusammen hochbringen"
+      ],
+      "donts": [
+        "Nicht im Spiegel nach dir schauen, das stört das Gleichgewicht",
+        "Nicht mit zu überstreckten Armen oder lockerem Griff starten"
+      ],
+      "safety_notes": [
+        "Crashmat und geschulte Spotter sind Pflicht, da der Körper frei kopfüber ist",
+        "Saubere trockene Hände und Pole, keine Lotion oder Öl",
+        "Schultern und Handgelenke aufwärmen; bei Schmerz oder Kontrollverlust aufhören"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-039",
+      "name": "Iron X",
+      "aliases": ["Iron-X"],
+      "prerequisites": ["Ayesha", "Schulterstabilität"],
+      "dos": [
+        "Schritt für Schritt aufbauen, zum Beispiel über stabile Ayesha und Seitstütz-Training",
+        "Rumpf aktiv halten, damit das Becken nicht verdreht",
+        "Zuerst mit Standard-Griff (nicht Twisted Grip) üben"
+      ],
+      "donts": [
+        "Keine Schmerzen in der Schulter erzwingen",
+        "Nicht ohne gründliches Aufwärmen oder ohne Fortschrittsstufen versuchen",
+        "Rumpf nicht schwach lassen, sonst wird die Figur instabil"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter, da der Körper waagerecht gehalten wird",
+        "Schultern gründlich aufwärmen; bei Schmerz sofort stoppen",
+        "Hände trocken und sauber, keine Lotion"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-040",
+      "name": "Jade Split",
+      "aliases": ["Jade", "Split Hip Hold"],
+      "prerequisites": ["Straddle Invert", "Outside Leg Hang"],
+      "dos": [
+        "Zuerst den Split und die Seitbeuge am Boden üben, dann im Stand, dann in der Luft",
+        "Hinteres Bein aktiv halten und Taille sowie Seitenrumpf zum Halten der Kurve nutzen",
+        "Beine nackt bzw. in Shorts, damit mehrere Hautkontakte halten"
+      ],
+      "donts": [
+        "Keine Lotion oder Öl vor dem Training",
+        "Nicht in den Split zwingen, wenn die Hüfte noch nicht offen genug ist"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter, da du kopfüber bist",
+        "Hüften, Hamstrings und Rücken vorher aufwärmen",
+        "Etwas Druck auf der Haut ist normal; bei Schmerz abbrechen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-041",
+      "name": "Allegra",
+      "aliases": [],
+      "prerequisites": ["Inside Leg Hang", "Straddle Invert", "Rückbeugen-Beweglichkeit"],
+      "dos": [
+        "Split und Rückbeuge zuerst am Boden und im Stand üben, dann in die Luft gehen",
+        "Wirbelsäule aktiv strecken und Körper um die Pole formen, nicht rund machen",
+        "Seitneigung des Oberkörpers nutzen, um den Split zu öffnen"
+      ],
+      "donts": [
+        "Nicht in die Rückbeuge zwingen, wenn Schulter und Brustwirbelsäule noch nicht beweglich genug sind",
+        "Nicht passiv durchhängen, die Figur braucht aktive Spannung in Rücken und Rumpf"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter, da du kopfüber bist",
+        "Rücken, Schultern und Hüften vorher gut aufwärmen",
+        "Hautkontakt ohne Lotion; Druck der Pole an der Seite ist anfangs normal, Schmerzgrenze beachten"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-042",
+      "name": "Ballerina",
+      "aliases": ["Ballerina Spin"],
+      "prerequisites": [],
+      "dos": [
+        "Ein Bein bleibt vor der Pole, das andere Bein nach hinten beugen",
+        "Hüfte hinter der Pole und Schultern davor halten, Körper stabil",
+        "Oberkörper offen und leicht gedreht, Arme weich öffnen"
+      ],
+      "donts": [
+        "Rücken und Schultern nicht über die eigene Beweglichkeit hinaus überstrecken",
+        "Nicht zu viel Schwung auf der Drehpole nehmen"
+      ],
+      "safety_notes": [
+        "Schultern und Rücken aufwärmen",
+        "Haut ohne Lotion für Grip; bei Schwindel pausieren",
+        "Bei Schmerz in Schulter oder Rücken die Form verkleinern oder abbrechen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-043",
+      "name": "Bird of Paradise",
+      "aliases": ["BOP"],
+      "prerequisites": ["Basic Invert", "Schulterbeweglichkeit", "Beinflexibilität"],
+      "dos": [
+        "Wie eine Feder zusammenrollen und kompakt bleiben, statt sich in die Länge zu ziehen",
+        "Zuerst die Ferse greifen, dann das Bein hinter die Schulter führen",
+        "Aktive Beweglichkeit der Schulter und des gegriffenen Beins vorab trainieren"
+      ],
+      "donts": [
+        "Nicht in der Figur strecken, statt sich einzurollen",
+        "Nicht mit zu wenig Schulter- oder Beinbeweglichkeit erzwingen"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter, da du kopfüber bist",
+        "Schultern, Nacken, Hüften und Hamstrings gründlich aufwärmen",
+        "Bei Schmerz in Schulter, Nacken oder Knie sofort abbrechen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-044",
+      "name": "Janeiro",
+      "aliases": [],
+      "prerequisites": ["Cross Knee Release", "Rückbeugen-Beweglichkeit", "Griffkraft"],
+      "dos": [
+        "Zuerst am Boden üben: innere Schulter vor die Pole und Oberarm als Ablage nutzen",
+        "Mit der unteren Hand die Pole wegdrücken und den Rücken aktiv wölben",
+        "Das äußere Bein zur Unterstützung an die Pole bringen"
+      ],
+      "donts": [
+        "Nicht ohne starken Einhandgriff und beweglichen Rücken versuchen",
+        "Auf der Drehpole nicht gegen die Drehrichtung arbeiten"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter, da der Körper den Boden verlässt und kopfüber ist",
+        "Schultern, Handgelenke und Rücken aufwärmen",
+        "Bei Rückenschmerzen oder Griffverlust sofort abbrechen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-045",
+      "name": "Russian Split",
+      "aliases": ["Russian Splits"],
+      "prerequisites": ["Floor Split"],
+      "dos": [
+        "Fußsohle mit gebeugtem Knöchel auf die Pole setzen und aktiv gegen die Pole drücken",
+        "Becken gerade halten und nicht für mehr Spagat öffnen",
+        "Muskeln auch bei Dehnung aktiv halten"
+      ],
+      "donts": [
+        "Nicht passiv von der Schwerkraft ziehen lassen",
+        "Nicht maximale Weite anstreben, bevor die Position kontrolliert ist",
+        "Elektrisierende Gefühle hinter dem Bein nicht als Dehnung erzwingen"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter, Aufwärmen von Hüften und Beinrückseite",
+        "Nur in Schmerzgrenzen dehnen; bei Nervenreizungen abbrechen",
+        "Hände und Pole trocken und sauber"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-046",
+      "name": "Fan Kick",
+      "aliases": ["Fan Kicks"],
+      "prerequisites": ["Fireman Spin"],
+      "dos": [
+        "Das Bein in einem weiten, runden Bogen schwingen lassen",
+        "Zuerst die Bewegung am Boden, dann im Stand an der Pole üben",
+        "Lieber einen kleineren kontrollierten Kick als einen großen wilden"
+      ],
+      "donts": [
+        "Nicht mit zu viel Tempo und Höhe starten, bevor die Bahn sicher sitzt",
+        "Nicht ohne Kontrolle in die Beine schleudern"
+      ],
+      "safety_notes": [
+        "Hüften und Beinrückseiten aufwärmen",
+        "Genügend Platz um die Pole lassen und rutschfest stehen",
+        "Bei Schmerz in Hüfte oder Hamstrings die Kickhöhe verringern"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-047",
+      "name": "Floor Plank",
+      "aliases": ["Plank"],
+      "prerequisites": [],
+      "dos": [
+        "Hände oder Ellbogen unter den Schultern, Nacken in Verlängerung der Wirbelsäule",
+        "Bauch und Gesäß anspannen, damit der Körper eine Linie bildet",
+        "Ruhig weiteratmen"
+      ],
+      "donts": [
+        "Das Becken nicht durchhängen lassen",
+        "Das Gesäß nicht hochschieben",
+        "Nicht weiterhalten, wenn die Form zusammenbricht"
+      ],
+      "safety_notes": [
+        "Handgelenke vorher aufwärmen; bei Handgelenkschmerz auf Unterarmplank wechseln",
+        "Bei Schmerz im unteren Rücken oder in den Schultern beenden"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-048",
+      "name": "Leg Circles",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [
+        "Mit der inneren Hand am Boden abstützen und die äußere Hand auf Gesichtshöhe an die Pole legen",
+        "Das obere Bein gestreckt in einem Kreis führen und den Körper dabei weich über die Hüfte rollen",
+        "Tempo bei Bedarf der Musik anpassen"
+      ],
+      "donts": [
+        "Nicht ruckartig kreisen oder die Hüfte verdrehen",
+        "Nicht mit durchgestrecktem Handgelenk abstützen, wenn es schmerzt"
+      ],
+      "safety_notes": [
+        "Handgelenke, Hüften und unteren Rücken aufwärmen",
+        "Nur in schmerzfreiem Bewegungsradius arbeiten und rutschfeste Unterlage nutzen"
+      ],
+      "confidence": "mittel"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "figures": [
+    {
+      "id": "fig-144",
+      "name": "Inside Leg Hang Variation",
+      "aliases": ["Inside Leg Hang"],
+      "prerequisites": ["Inside Leg Hang"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Vor dem Training gut aufwärmen, besonders Hüfte, Schultern und Rücken", "Bei Hängepositionen mit Knie-Griff zu Beginn Crashmat und Spotterin nutzen", "Hautkontakt ist wichtig: keine Lotion oder Öl an Beinen und Händen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-145",
+      "name": "Outside Leg Hang Variation",
+      "aliases": ["Outside Leg Hang"],
+      "prerequisites": ["Outside Leg Hang"],
+      "dos": ["Das hängende Bein mit der Kniekehle fest an der Pole einhaken und den Fuß Richtung Boden ziehen", "Das freie Bein nach unten Richtung Boden strecken, das stabilisiert den Griff", "Den Arm an der Innenseite aktiv gegen die Pole drücken, um sicherer zu hängen"],
+      "donts": ["Das freie Bein nicht passiv hängen lassen", "Nicht ohne feste Kniegriff-Spannung die Hände lösen"],
+      "safety_notes": ["Crashmat und Spotterin einsetzen, wenn du Hände löst oder neue Varianten testest", "Gut aufwärmen, besonders Hüftbeuger, Bauch und Schultern", "Bei Druckschmerz in der Kniekehle oder Schwindel die Position sicher beenden"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-146",
+      "name": "Open Scorpio",
+      "aliases": ["Scorpio"],
+      "prerequisites": ["Scorpio"],
+      "dos": ["Den Outside-Leg-Hang zuerst sicher halten, bevor der Fuß gegriffen wird", "Rückbeuge aktiv aus Rücken und Gesäß aufbauen und das Bein langsam heranführen"],
+      "donts": ["Nicht ruckartig in die Rückbeuge ziehen", "Nicht ohne Aufwärmen von Rücken, Hüfte und Schultern üben"],
+      "safety_notes": ["Crashmat und Spotterin verwenden, solange der Halt nicht ganz sicher ist", "Rückbeugen langsam aufbauen und bei Schmerzen im Rücken oder Knie abbrechen", "Pole und Haut trocken und frei von Lotion halten"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-147",
+      "name": "Open Gemini",
+      "aliases": ["Gemini"],
+      "prerequisites": ["Gemini"],
+      "dos": ["Griff hinter dem Knie, am Bauch und in der Achsel stabil halten, wenn Arme gelöst werden", "Brust öffnen und die freie Beinlinie bewusst lang halten"],
+      "donts": ["Hände nicht lösen, bevor der Halt sicher ist", "Das nicht greifende Bein nicht hängen lassen"],
+      "safety_notes": ["Crashmat und Spotterin nutzen, wenn du Hände löst", "Gründlich aufwärmen, vor allem Schultern, Hüfte und Bauch", "Keine Lotion oder Öl, damit der Hautgriff hält"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-148",
+      "name": "Allegra Variation",
+      "aliases": ["Allegra"],
+      "prerequisites": ["Allegra"],
+      "dos": ["Aktiv in die Wirbelsäule strecken und den Körper um die Pole formen, statt rund zu werden", "Den Haken des Beins fest halten (Hüftrotation), Arm kann anfangs als Cup Grip sicherer sein", "Beinspagat aktiv halten und leicht zur Seite lehnen, das öffnet die Form"],
+      "donts": ["Nicht mit rundem Rücken in die Pole sinken", "Nicht in die Form ziehen, ohne dass Hüfte und Rücken warm sind"],
+      "safety_notes": ["Crashmat und Spotterin einsetzen, besonders beim Erlernen neuer Varianten", "Druck an der Seite ist anfangs normal, bei stechendem Schmerz abbrechen", "Bare Haut an Beinen und Körper, keine Lotion"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-149",
+      "name": "Jade Variation",
+      "aliases": ["Jade Split", "Split Hip Hold"],
+      "prerequisites": ["Jade Split", "Outside Leg Hang"],
+      "dos": ["Vorher den Spagat und die Seitbeuge am Boden üben", "Hinteres Bein aktiv arbeiten lassen und die Seite des Körpers zum Halten der Kurve nutzen", "Den Schritt in die Luft erst gehen, wenn Boden- und Stehvariante vertraut sind"],
+      "donts": ["Nicht ohne sicheren Straddle und Outside Leg Hang einsteigen", "Nicht in den Spagat zwingen, sondern im eigenen Bewegungsumfang bleiben"],
+      "safety_notes": ["Crashmat und Spotterin verwenden", "Hüfte, Hamstrings und Seitenkörper vorher gründlich aufwärmen", "Kurze Shorts, keine Lotion; Hautdruck ist anfangs normal, bei Schmerz stoppen"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-150",
+      "name": "Janeiro Variation",
+      "aliases": ["Janeiro"],
+      "prerequisites": ["Janeiro"],
+      "dos": ["Bauch und Flanken vorher gründlich aufwärmen, die Seitbeuge ist intensiv", "Oberarm im Flag-Grip waagerecht halten und fest gegen die Pole drücken", "Hüfte zur Gegenseite der Pole bringen und Beine leicht strecken, das verlagert den Schwerpunkt"],
+      "donts": ["Ellbogen nicht Richtung Decke ziehen, das verkleinert die Auflagefläche", "Nicht ohne Spotterin in die Position rutschen"],
+      "safety_notes": ["Crashmat und Spotterin nutzen, am Anfang Hüfte zur Pole schieben lassen", "Extreme Seitbeuge nur im eigenen Tempo, bei Schmerzen im Rücken abbrechen", "Pole und Haut trocken und ohne Lotion"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-151",
+      "name": "Bird of Paradise Variation",
+      "aliases": ["Bird of Paradise"],
+      "prerequisites": ["Bird of Paradise"],
+      "dos": ["Ellbogen eng halten und kompakt eindrehen, statt sich lang zu strecken", "Zuerst die Ferse greifen, dann das Bein hinter die Schulter führen", "Aktive Schulter- und Beinbeweglichkeit vorher gezielt trainieren"],
+      "donts": ["Ellbogen nicht zu hoch platzieren", "Nicht mit Kraft in die Position ziehen, wenn Schulter oder Hüfte nicht beweglich genug sind"],
+      "safety_notes": ["Crashmat und Spotterin einsetzen, Figur ist sehr anspruchsvoll", "Schultern, Nacken und Hüfte gründlich aufwärmen", "Bei Schmerzen in Nacken oder Schulter sofort sicher aus der Position gehen"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-152",
+      "name": "Extended Butterfly Variation",
+      "aliases": ["Extended Butterfly"],
+      "prerequisites": ["Extended Butterfly"],
+      "dos": ["Obere Hand zieht, untere Hand drückt die Pole weg", "Blick nach oben auf einen Punkt richten, das hilft bei Balance und Rückenlinie", "Das freie Bein aktiv von der Pole wegschieben und das gestreckte Bein leicht nach außen drehen"],
+      "donts": ["Nicht zu nah an der Pole kleben", "Nicht zögerlich vom gebeugten ins gestreckte Bein wechseln"],
+      "safety_notes": ["Crashmat und Spotterin nutzen, wenn du das Bein löst", "Waden und Kniekehlen müssen gut gegriffen haben, Haut frei von Lotion", "Schultern und Rücken vorher aufwärmen"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-153",
+      "name": "Reverse Extended Butterfly",
+      "aliases": ["Extended Butterfly"],
+      "prerequisites": ["Extended Butterfly"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Crashmat und Spotterin einsetzen, da du kopfüber hängst und Hände lösen kannst", "Vorher gründlich aufwärmen, besonders Schultern, Rücken und Beine", "Keine Lotion an Haut oder Pole, bei Schmerzen sofort beenden"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-154",
+      "name": "Bow and Arrow Variation",
+      "aliases": ["Bow and Arrow"],
+      "prerequisites": ["Bow and Arrow"],
+      "dos": ["Mit festem Kniegriff die Hände unter dem Gesäß platzieren und die Arme gestreckt halten", "Erst bei sicherem Halt das hintere Bein nach vorn strecken und den Rücken kontrolliert wölben", "Zum Ausstieg beide Beine wieder an der Pole ablegen und aufrichten"],
+      "donts": ["Nicht den Fuß lösen, bevor der Kniegriff sicher sitzt", "Arme nicht gebeugt lassen und damit Gewicht verlieren"],
+      "safety_notes": ["Crashmat und Spotterin nutzen, vor allem bei Griffwechseln", "Rücken und Schultern vorher aufwärmen", "Bei Druckschmerz in der Kniekehle pausieren, Haut ohne Lotion"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-155",
+      "name": "Ayesha Variation",
+      "aliases": ["Ayesha"],
+      "prerequisites": ["Ayesha"],
+      "dos": ["Obere Hand zieht, untere Hand drückt kräftig in die Pole", "Hüfte weit von der Pole weg bringen und den Kopf nah halten, so entsteht ein stabiles Dreieck", "Mit Spotterin den Balancepunkt in Ruhe finden"],
+      "donts": ["Die Arme nicht passiv hängen lassen", "Nicht ohne ausreichende Schulterbeweglichkeit in die volle Form gehen"],
+      "safety_notes": ["Crashmat und Spotterin einsetzen, nur kontrolliert üben", "Schultern gründlich aufwärmen, bei Schulterschmerz stoppen", "Pole und Hände trocken, keine Lotion"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-156",
+      "name": "Elbow Ayesha",
+      "aliases": ["Ayesha"],
+      "prerequisites": ["Ayesha"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Crashmat und Spotterin einsetzen, da du kopfüber auf Schulter und Arm trägst", "Schultern, Handgelenke und Ellbogen gründlich aufwärmen", "Bei Schmerzen im Ellbogen oder in der Schulter sofort abbrechen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-157",
+      "name": "Forearm Grip Ayesha",
+      "aliases": ["Ayesha"],
+      "prerequisites": ["Ayesha"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Crashmat und Spotterin einsetzen, da du kopfüber hängst", "Schultern, Handgelenke und Unterarme gründlich aufwärmen", "Bei Schmerzen im Arm oder in der Schulter sofort sicher aus der Position gehen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-158",
+      "name": "Split Grip Ayesha",
+      "aliases": ["Ayesha"],
+      "prerequisites": ["Ayesha"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Crashmat und Spotterin einsetzen, da du kopfüber hängst", "Schultern und Handgelenke gründlich aufwärmen", "Hände trocken halten, keine Lotion; bei Schmerzen abbrechen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-159",
+      "name": "Shoulder Mount Ayesha",
+      "aliases": ["Shoulder Mount", "Ayesha"],
+      "prerequisites": ["Shoulder Mount", "Ayesha"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Crashmat und Spotterin einsetzen, da du kopfüber und mit Schulterlast arbeitest", "Schultern und Nacken gründlich aufwärmen", "Bei Schulter- oder Nackenschmerzen sofort abbrechen und sicher absteigen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-160",
+      "name": "Deadlift",
+      "aliases": [],
+      "prerequisites": ["Shoulder Mount"],
+      "dos": ["Beine gestreckt nach oben führen und die Bewegung aus Oberkörper und Rumpf kontrollieren", "Beim Absenken langsam bleiben, ggf. kurz den Fuß am Boden antippen", "Die Schulter bewusst gegen die Pole drücken"],
+      "donts": ["Nicht mit Schwung hochwerfen", "Nicht mit hochgezogenen Schultern arbeiten"],
+      "safety_notes": ["Crashmat und Spotterin einsetzen, da du kopfüber gehst", "Schultern, Rumpf und Nacken vorher gründlich aufwärmen", "Bei Schulter- oder Nackenschmerzen sofort stoppen"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-161",
+      "name": "Deadlift to Ayesha",
+      "aliases": ["Deadlift", "Ayesha"],
+      "prerequisites": ["Deadlift", "Ayesha"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Crashmat und Spotterin einsetzen, da du kopfüber gehst und Gewicht auf den Armen trägst", "Schultern, Handgelenke und Rumpf gründlich aufwärmen", "Bei Schmerzen im Schulter- oder Nackenbereich sofort abbrechen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-162",
+      "name": "Hands-Free Ayesha",
+      "aliases": ["Ayesha"],
+      "prerequisites": ["Ayesha"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Crashmat und Spotterin zwingend einsetzen, wenig Kontaktpunkte und Absturzrisiko", "Gründlich aufwärmen, besonders Schultern und Rumpf", "Nur üben, wenn die Standard-Ayesha sicher kontrolliert wird; bei Schmerzen sofort abbrechen"],
+      "confidence": "niedrig"
+    }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "figures": [
+    {
+      "id": "fig-068",
+      "name": "Pole Stand",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Vor dem Training aufwärmen und Hände sowie Pole trocken und frei von Lotion halten", "Bei Schmerzen oder Unwohlsein die Übung abbrechen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-069",
+      "name": "Pole Lean",
+      "aliases": [],
+      "prerequisites": ["Pole Stand"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Vor dem Training aufwärmen und Hände sowie Pole trocken und frei von Lotion halten", "Nur so weit lehnen, wie du dich sicher mit der Hand an der Pole halten kannst"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-070",
+      "name": "Dip Turn",
+      "aliases": ["Dip Spin"],
+      "prerequisites": ["Step Around"],
+      "dos": [
+        "Beide Hände in Baseball-Griff an die Pole, die vordere Hand hoch, die zweite quer vor der Brust",
+        "Das Außenbein seitlich weit ausstrecken und mit diesem Bein die Drehung um die Pole anführen",
+        "Brust offen und Schultern aktiv halten, in tiefer Position bleiben und am Ende aufrichten"
+      ],
+      "donts": ["Nicht mit eingefallener Brust und eingerollten Schultern drehen, das nimmt Schwung", "Das Außenbein nicht nur halbherzig ausstrecken"],
+      "safety_notes": ["Hände und Pole trocken und frei von Lotion halten", "Auf rotierender Pole kann die Drehung schneller werden, daher kontrolliert starten", "Bei Schwindel pausieren und die Drehrichtung wechseln"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-071",
+      "name": "Step Through",
+      "aliases": [],
+      "prerequisites": ["Step Around"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Vor dem Training aufwärmen und Hände sowie Pole trocken und frei von Lotion halten", "Bei Schwindel nach mehreren Durchgängen pausieren und die Richtung wechseln"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-072",
+      "name": "Body Spiral",
+      "aliases": [],
+      "prerequisites": ["Body Wave"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Vor dem Training aufwärmen, besonders Rücken, Hüfte und Schultern", "Nur im schmerzfreien Bewegungsbereich arbeiten"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-073",
+      "name": "Pirouette Variation",
+      "aliases": ["Pirouette"],
+      "prerequisites": ["Pirouette"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Bei Schwindel aufhören und hinsetzen", "Nicht zu viele Drehungen am Stück, Richtung wechseln"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-074",
+      "name": "Fireman Entry",
+      "aliases": ["Fireman Spin Entry"],
+      "prerequisites": ["Step Around", "Baseball Grip"],
+      "dos": [
+        "Innere Hand hoch im Baseball-Griff, äußere Hand quer vor der Brust an die Pole",
+        "Mit dem inneren Fuß einen Schritt nach vorn machen und das Außenbein in einem weiten Bogen schwingen, dabei mit der Hüfte führen",
+        "Erst bei festem Griff beide Füße hochnehmen, Knöchel an der Pole kreuzen und die Knie zusammenbringen"
+      ],
+      "donts": ["Nicht mit der Schulter des oberen Arms in die Pole hängen", "Nicht ohne Schwung aus dem Stand starten", "Beide Füße nicht anheben, bevor der Griff sicher sitzt"],
+      "safety_notes": ["Hände und Pole trocken und frei von Lotion halten", "Schultern nach unten und hinten ziehen, damit die Brust nicht einfällt", "Auf rotierender Pole kontrolliert starten, da sie schnell drehen kann; bei Schwindel pausieren"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-075",
+      "name": "Spin Exit",
+      "aliases": [],
+      "prerequisites": ["Fireman Spin"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Beim Absetzen die Hände an der Pole lassen, bis beide Füße sicher am Boden stehen", "Bei Schwindel nach der Drehung kurz stehen bleiben oder hinsetzen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-076",
+      "name": "Slide Down",
+      "aliases": [],
+      "prerequisites": ["Basic Climb"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Langsam und kontrolliert absteigen, nicht abrutschen lassen", "Saubere, trockene Hände und freie Haut an der Pole, keine Lotion oder Öl", "Bei Moves, bei denen der Körper den Boden verlässt, Crashmat und Spotter einplanen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-077",
+      "name": "Pole Sit Entry",
+      "aliases": ["Pole Sit"],
+      "prerequisites": ["Baseball Grip", "Thigh Grip"],
+      "dos": [
+        "Pole im Baseball-Griff halten und die Pole möglichst weit in die Oberschenkelinnenseite nehmen",
+        "Beine nach vorn strecken, einen Knöchel über den anderen kreuzen und das Gewicht deutlich auf das untere Bein verlagern",
+        "Kurze Hosen tragen, damit die Haut an den Oberschenkeln greift"
+      ],
+      "donts": ["Nicht mit Lotion oder Öl auf der Haut üben", "Die Hände nicht lösen, solange der Sitz nicht stabil ist"],
+      "safety_notes": ["Crashmat und Spotter einplanen, sobald die Füße den Boden verlassen", "Hände und Pole trocken halten, vor dem Training aufwärmen", "Bei Schmerzen oder starkem Rutschen abbrechen"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-078",
+      "name": "Pole Sit Exit",
+      "aliases": ["Pole Sit"],
+      "prerequisites": ["Pole Sit"],
+      "dos": ["Den Einstieg in umgekehrter Reihenfolge ausführen und dabei kontrolliert bleiben", "Die Hände an der Pole lassen, bis beide Füße sicher stehen"],
+      "donts": ["Nicht aus dem Sitz abrutschen oder abspringen"],
+      "safety_notes": ["Crashmat und Spotter einplanen, solange du noch nicht sicher aussteigst", "Pole und Hände trocken halten, keine Lotion", "Bei Schmerzen oder Unsicherheit abbrechen"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-079",
+      "name": "Climb Transition",
+      "aliases": ["Basic Climb"],
+      "prerequisites": ["Basic Climb"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Crashmat und Spotter einplanen, sobald der Körper den Boden verlässt", "Schultern aktiv und weg von den Ohren halten, nicht locker im Ellbogen oder in der Schulter hängen", "Hände erst lösen, wenn du sicher am Boden stehst"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-080",
+      "name": "Figurehead",
+      "aliases": [],
+      "prerequisites": ["Basic Climb", "Pole Sit"],
+      "dos": [
+        "Die Form zuerst am Boden und im Stand an der Pole kennenlernen, bevor du sie in die Luft nimmst",
+        "Den Körper lang und ruhig halten und an gestreckten Linien sowie Fußspitzen arbeiten",
+        "Kurze Hosen tragen, damit die Haut Kontakt zur Pole hat"
+      ],
+      "donts": ["Nicht mit Lotion oder Öl auf der Haut üben", "Die Figur nicht versuchen, bevor Klettern, Sits und Knie-Halte sicher sitzen"],
+      "safety_notes": ["Crashmat und Spotter einplanen, da der Körper den Boden verlässt", "Vor dem Training aufwärmen", "Auf rotierender Pole langsam anfangen"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-081",
+      "name": "Jasmine",
+      "aliases": ["Apprentice", "Outside Knee Hook", "Chest Man"],
+      "prerequisites": ["Pole Sit", "Kneepit Grip", "Split Grip"],
+      "dos": [
+        "Innenbein etwas über Hüfthöhe mit der Kniekehle an die Pole haken und den Fuß zum Gesäß ziehen",
+        "Hände im Split Grip mit gleichem Abstand zum Becken, nicht zum Knie, platzieren und nach dem Push-Pull-Prinzip arbeiten",
+        "Brust öffnen, Schultern zurück, Blick nach vorn und alle Schritte langsam und kontrolliert ausführen"
+      ],
+      "donts": ["Nicht mit eingefallener Brust und hängendem Blick in die untere Schulter sinken", "Bei nachlassendem Knie-Halt zuerst Schweiß, Lotion oder rutschige Pole als Ursache prüfen, statt zu zwingen"],
+      "safety_notes": ["Crashmat und Spotter einplanen, da der Körper den Boden verlässt", "Push-Pull-Technik zuerst sicher beherrschen, damit die Schultern geschützt sind", "Vor dem Training aufwärmen und bei Schmerzen in Knie oder Schulter abbrechen"],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-082",
+      "name": "Cupid",
+      "aliases": [],
+      "prerequisites": ["Basic Invert", "Outside Leg Hang"],
+      "dos": [
+        "Die Figur als umgedrehten Knie-Halt verstehen: oberes Knie hakt an der Pole, das andere Bein drückt gegen sie",
+        "Den Halt erst im Stand und am Boden vorbereiten, bevor du die Position umgekehrt probierst",
+        "Hüfte und Rumpf aktiv halten, damit die Form stabil bleibt"
+      ],
+      "donts": ["Nicht ohne sicheren Invert und Vertrauen in Beinhalt versuchen", "Nicht weitermachen, wenn es hinter dem Knie scharf schmerzt statt nur ungewohnt zu drücken"],
+      "safety_notes": ["Crashmat und Spotter einplanen, da die Figur invertiert ist", "Vor dem Training gründlich aufwärmen", "Kurze Hosen tragen und keine Lotion verwenden, sonst rutscht der Knie-Halt"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-083",
+      "name": "Apprentice",
+      "aliases": ["Jasmine", "Outside Knee Hook"],
+      "prerequisites": ["Pole Sit", "Kneepit Grip", "Split Grip"],
+      "dos": [
+        "Innenbein mit der Kniekehle etwas über Hüfthöhe an die Pole haken und den Fuß zum Gesäß ziehen",
+        "Hände im Split Grip mit gleichem Abstand zum Becken platzieren und aktiv drücken und ziehen",
+        "Brust offen halten und alle Schritte langsam ausführen"
+      ],
+      "donts": ["Nicht mit eingefallener Brust und hängenden Schultern halten", "Bei rutschendem Knie nicht zwingen, sondern erst Haut, Schweiß und Pole prüfen"],
+      "safety_notes": ["Crashmat und Spotter einplanen, da der Körper den Boden verlässt", "Push-Pull-Technik zuerst sicher beherrschen", "Bei Schmerzen in Knie oder Schulter abbrechen"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-084",
+      "name": "Scissor Sit",
+      "aliases": ["Split Sit", "V Sit"],
+      "prerequisites": ["Pole Sit"],
+      "dos": [
+        "Aus einem stabilen Pole Sit die Beine langsam auseinander öffnen und den Druck der Pole an den Beinen halten",
+        "Becken gekippt halten und die Brust aufrichten",
+        "Wenn das Öffnen schwerfällt: aus dem Sit mit gebeugten Knien starten, oberes Knie hoch, unteres runter, dann strecken"
+      ],
+      "donts": ["Die Pole nie ganz loslassen, immer mindestens eine Hand an der Pole lassen", "Nicht das Becken aufrichten und so den Kontakt zur Pole verlieren"],
+      "safety_notes": ["Crashmat und Spotter einplanen, da der Körper den Boden verlässt", "Hüfte und Beine vor dem Training aufwärmen und nur im schmerzfreien Bereich dehnen", "Hände und Haut trocken, keine Lotion"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-085",
+      "name": "Tabletop",
+      "aliases": ["Reverse Superman", "Supergirl"],
+      "prerequisites": ["Pole Sit", "Push-Pull-Technik", "Pistol Grip"],
+      "dos": [
+        "Aus dem Pole Sit den Oberkörper zurücklehnen, bis der Körper waagerecht liegt",
+        "Untere Hand im Pistol Grip von der Pole weg drücken, um die Schulter zu stabilisieren",
+        "Oberschenkel fest zusammen und Becken gekippt halten, Schultern weg von den Ohren"
+      ],
+      "donts": ["Nicht in die untere Schulter hineinsinken", "Den Beingriff nicht lockern, sonst rutscht du ab"],
+      "safety_notes": ["Crashmat und Spotter einplanen, da der Körper den Boden verlässt", "Bei Schmerzen in Schulter, Nacken oder Arm abbrechen und zuerst Schulterkraft aufbauen", "Hände und Haut trocken, vorher gründlich aufwärmen"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-086",
+      "name": "Jamilla",
+      "aliases": [],
+      "prerequisites": ["Jasmine", "Pistol Grip", "Push-Pull-Technik"],
+      "dos": [
+        "Äußere Hand auf Schulterhöhe vor dir an die Pole, innere Hand im Pistol Grip seitlich daneben",
+        "Das innere Bein auf Hüfthöhe bringen und mit der Außenseite des Oberschenkels gegen die Pole drücken",
+        "Mit der unteren Hand drücken, mit der oberen ziehen und kontrolliert über den Oberschenkel nach oben abrollen"
+      ],
+      "donts": ["Nicht ohne sauberes Push-Pull und stabile Schultern üben"],
+      "safety_notes": ["Crashmat und Spotter sind Pflicht, da die Figur invertiert und der Körper vom Boden gelöst ist", "Vor dem Training gründlich aufwärmen, besonders Schultern und Handgelenke", "Bei Schmerzen in Schulter oder Handgelenk abbrechen"],
+      "confidence": "mittel"
+    }
+  ]
+}

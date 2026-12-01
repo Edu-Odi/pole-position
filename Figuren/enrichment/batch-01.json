@@ -1,0 +1,369 @@
+{
+  "figures": [
+    {
+      "id": "fig-011",
+      "name": "Upright Crucifix",
+      "aliases": ["Crucifix", "Aufrechtes Kreuz"],
+      "prerequisites": ["Basic Climb", "Pole Sit"],
+      "dos": [
+        "Die Beine halten die Pole fest: Knie zusammenpressen und Haut direkt an der Pole haben",
+        "Oberkörper aufrecht und Schultern tief halten, die Bauchmuskeln aktiv lassen",
+        "Zuerst tief über dem Boden üben und die Hände erst einzeln für kurze Zeit lösen"
+      ],
+      "donts": [
+        "Nicht hoch hinaufgehen, bevor der Beingriff sicher hält",
+        "Nicht ins Hohlkreuz fallen und die Schultern nicht hochziehen"
+      ],
+      "safety_notes": [
+        "Crashmat unter der Pole und eine Trainerin als Spotter einplanen",
+        "Keine Lotion oder Creme auf der Haut, Pole und Hände trocken halten",
+        "Vorher Schultern, Handgelenke und Hüfte aufwärmen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-012",
+      "name": "Wrist Seat",
+      "aliases": ["Wrist Sit"],
+      "prerequisites": ["Pole Sit"],
+      "dos": [
+        "Aus dem Pole Sit mit gekreuzten Oberschenkeln starten und den Oberkörper zur Seite des unteren Beins neigen",
+        "Arme lang machen, aber die Ellenbogen nicht komplett durchdrücken",
+        "Die Auflage am Gesäß (Gesäßfalte) spüren, nicht im Schritt"
+      ],
+      "donts": [
+        "Nicht mit dem Druck mittig im Schritt sitzen",
+        "Nicht in die Position hineinfallen: kontrolliert zurück in den Sitz gehen"
+      ],
+      "safety_notes": [
+        "Handgelenke gut aufwärmen, bei Schmerzen im Handgelenk die Position anpassen oder abbrechen",
+        "Mit Crashmat und Spotter üben, solange die Position noch neu ist"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-013",
+      "name": "Layout",
+      "aliases": ["Pole Layout", "Seat Layout", "Plank"],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Die Figur nur mit Crashmat und Spotter üben, da der Körper den Boden verlässt",
+        "Vorher Schultern, Handgelenke und Rumpf aufwärmen; bei Schmerzen abbrechen"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-014",
+      "name": "Brass Seat",
+      "aliases": ["Brass Sit"],
+      "prerequisites": ["Sicherer Climb"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Gut aufwärmen, die Figur gilt für Anfängerinnen als anspruchsvoll",
+        "Crashmat und Spotter einplanen und beide Seiten gleichmäßig üben",
+        "Keine Lotion, Haut an der Pole, bei Schmerzen in den Beinen aufhören"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-015",
+      "name": "Secretary Sit",
+      "aliases": ["Secretary", "Pretty Sit"],
+      "prerequisites": ["Pole Sit"],
+      "dos": [
+        "Die innere Kniekehle auf Hüfthöhe seitlich neben dem Körper an die Pole legen, das Knie nicht nach vorn drehen",
+        "Fuß anspitzen und Richtung Po ziehen, damit der Beingriff fest wird",
+        "Mit beiden Händen kräftig nach unten ziehen und die Brust anheben, das hilft beim Gleichgewicht"
+      ],
+      "donts": [
+        "Den Körper nicht vom Boden nehmen, bevor Beingriff und Handgriff getestet sind",
+        "Das Knie nicht zu hoch ansetzen"
+      ],
+      "safety_notes": [
+        "Kniekehle und Haut beobachten, bei Knieschmerzen abbrechen",
+        "Crashmat und Spotter einplanen, solange du die Position noch nicht sicher hältst",
+        "Pole und Haut trocken und frei von Creme halten"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-016",
+      "name": "Body Wave",
+      "aliases": ["Wave", "Body Roll"],
+      "prerequisites": [],
+      "dos": [
+        "Die Welle nacheinander durch Brust, Bauch und Hüfte laufen lassen",
+        "Zuerst auf dem Boden oder im Stand üben und dann an der Pole mit Händen als Stütze",
+        "Zur Musik bewegen und das Tempo nach Gefühl anpassen"
+      ],
+      "donts": [
+        "Nicht alles gleichzeitig bewegen, sonst geht die Wellenform verloren",
+        "Nicht perfekt aussehen wollen: dein eigener Stil ist richtig"
+      ],
+      "safety_notes": [
+        "Rücken und Hüfte vorher aufwärmen",
+        "Beim Üben in tiefer Position die Knie und den Rücken nicht überlasten, bei Schmerzen Bewegung kleiner machen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-017",
+      "name": "Body Roll",
+      "aliases": ["Basic Body Roll", "Body Wave"],
+      "prerequisites": [],
+      "dos": [
+        "Mit beiden Händen an der Pole auf Zehenspitzen im breiten Stand beginnen",
+        "Hintern nach hinten schieben, Brust zur Pole rollen, dann Becken einrollen und in die Hocke sinken",
+        "Die Bewegung fließend wiederholen und im Rhythmus bleiben"
+      ],
+      "donts": [
+        "Griff nicht verkrampfen, die Hände sollen bequem bleiben",
+        "Nicht zu schnell werden, sonst fehlt der Fluss"
+      ],
+      "safety_notes": [
+        "Wirbelsäule, Hüfte und Handgelenke vorher aufwärmen",
+        "Auf rutschfesten Stand und trockene Hände achten"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-018",
+      "name": "Step Around",
+      "aliases": ["Dip Spin", "Momentum Turn"],
+      "prerequisites": ["Pole Walk"],
+      "dos": [
+        "Mit einem großen Schritt um die Pole Schwung holen",
+        "Die Hand fest an der Pole lassen, bis der Schwung nachlässt",
+        "Zuerst an der statischen Pole üben"
+      ],
+      "donts": [
+        "Nicht ohne Schwung starten, sonst bleibt man an der Pole hängen",
+        "Nicht gegen die Pole lehnen oder daran reißen"
+      ],
+      "safety_notes": [
+        "Bei Schwindel nach mehreren Drehungen kurz pausieren und die Richtung wechseln",
+        "Pole und Hände trocken halten und feste Standposition wählen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-019",
+      "name": "Skater",
+      "aliases": ["Skater Pose"],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Vorher aufwärmen und bei Schmerzen in Knie oder Hüfte abbrechen",
+        "Beim Verlassen des Bodens Crashmat und Spotter einplanen"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-020",
+      "name": "Corkscrew",
+      "aliases": ["Corkscrew Spin"],
+      "prerequisites": ["Unterarm-Griff (Forearm/Anchor Grip)", "Schulterstabilität"],
+      "dos": [
+        "Den inneren Unterarm fest an die Pole legen und die äußere Hand über dem Kopf greifen, so bleibt Platz für den Kopf",
+        "Mit dem inneren Fuß Schwung holen und mit dem äußeren Arm nach unten ziehen",
+        "Das äußere Knie kräftig zum äußeren Ellenbogen hochziehen und die Hüfte mit anheben"
+      ],
+      "donts": [
+        "Den Unterarm nicht von der Pole abrutschen lassen: Körper zur Pole ausrichten",
+        "Das gebeugte Bein nicht tief hängen lassen"
+      ],
+      "safety_notes": [
+        "Die Figur verlangt Kraft: vorher Schultern und Handgelenke aufwärmen",
+        "Bei Anfängerinnen mit Spotter und Crashmat üben, an der Drehpole nur sanft starten",
+        "Haut an der Pole, keine Lotion"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-021",
+      "name": "Superman",
+      "aliases": [],
+      "prerequisites": ["Superman Prep"],
+      "dos": [
+        "Die Pole mit den Oberschenkeln klemmen und den Griff vor dem Abheben prüfen",
+        "Knie eng zusammenhalten und Bauch sowie Rücken aktiv halten, für eine gerade Linie",
+        "Zum Ausstieg kontrolliert in den Ausgangsgriff zurückkehren"
+      ],
+      "donts": [
+        "Die Füße nicht abheben, bevor Beingriff und Handgriff sicher sind",
+        "Nicht abrupt aus der Position fallen lassen"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter, da der Körper horizontal in der Luft liegt",
+        "Schultern und Handgelenke aufwärmen, bei Schulterschmerzen abbrechen",
+        "Keine Lotion, trockene Haut"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-022",
+      "name": "Teddy",
+      "aliases": [],
+      "prerequisites": ["Armpit Grip (Achselgriff)", "Waist Pocket Hold"],
+      "dos": [
+        "Mit der breiten Beinvariante anfangen, da die Hände einen Teil des Beingewichts tragen",
+        "Den äußeren Arm höher als die Stirn halten, das hilft bei Balance",
+        "Zwischen den Schritten prüfen, ob der Achselgriff sicher sitzt, und ruhig weiteratmen"
+      ],
+      "donts": [
+        "Nicht weiterüben, wenn der Achselgriff stark schmerzt",
+        "Nicht zu oft am Stück wiederholen"
+      ],
+      "safety_notes": [
+        "Der Achselgriff kann anfangs sehr unangenehm sein und blaue Flecken verursachen: in Maßen üben und Pausen machen",
+        "Mit Spotter üben und für einen sicheren Ausstieg zuerst die äußere Hand zurück an die Pole bringen",
+        "Hüfte und Beuger vorher aufwärmen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-023",
+      "name": "Basic Invert",
+      "aliases": ["Invert"],
+      "prerequisites": ["Core-Kraft", "Schulterstabilität"],
+      "dos": [
+        "Zuerst Core-Kraft aufbauen (Hollow Body, Knieheben, Tuck-Halte) und am Boden üben",
+        "Pole nah am Körper halten, Ellenbogen leicht gebeugt, das Becken kippt über Kopf",
+        "Langsam und kontrolliert hoch- und wieder runterkommen, dann gesichert abstellen"
+      ],
+      "donts": [
+        "Nicht hochspringen oder hochkicken, Kontrolle geht vor Schwung",
+        "Nicht zu tief mit den Beinen einhaken"
+      ],
+      "safety_notes": [
+        "Crashmat unter der Pole und eine Trainerin oder Spotter bei den ersten Versuchen",
+        "Zuerst an der statischen Pole üben und vorher Schultern, Handgelenke, Rücken und Rumpf aufwärmen",
+        "Nach dem Absteigen kurz stehen bleiben, bei Schwindel pausieren"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-024",
+      "name": "Straddle Invert",
+      "aliases": ["Straddle", "V Invert"],
+      "prerequisites": ["Basic Invert"],
+      "dos": [
+        "Kräftigen Rumpf, Schultern und Griff mitbringen und die Hüfte kontrolliert über Kopf heben",
+        "Beine gezielt öffnen, bis eine breite V-Form entsteht",
+        "Mit Flexibilität in Hüfte und Beinrückseite vorbereiten"
+      ],
+      "donts": [
+        "Nicht ins Hohlkreuz kippen",
+        "Nicht ohne Kontrolle in die Beinöffnung werfen"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter, bei Anfängerinnen nur mit Trainerin üben",
+        "Gründlich aufwärmen, auch Hüften und Beinrückseiten",
+        "Schmerzgrenze respektieren, Haut ohne Lotion"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-025",
+      "name": "Inverted Crucifix",
+      "aliases": ["Inverted Cross", "Inverted Position"],
+      "prerequisites": ["Basic Invert", "Upright Crucifix"],
+      "dos": [
+        "Zuerst den aufrechten Crucifix sicher beherrschen, damit die Beine vertrauen",
+        "Knie fest zusammendrücken und den Beingriff an Wade und Schienbein halten",
+        "Anfangs tief über dem Boden beginnen und für den Ausstieg einen kontrollierten Weg nehmen"
+      ],
+      "donts": [
+        "Nicht die Hände lösen, bevor der Beingriff sicher ist",
+        "Nicht ohne Mat oder Hilfe üben"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter sind Pflicht, da der Kopf unten hängt",
+        "Haut an der Pole, kein Lotion, vorher gründlich aufwärmen",
+        "Bei Schwindel oder Druck im Kopf sofort absteigen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-026",
+      "name": "Inside Leg Hang",
+      "aliases": ["ILH"],
+      "prerequisites": ["Basic Invert"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Crashmat und Spotter, da der Kopf unten hängt",
+        "Gründlich aufwärmen und Position langsam einnehmen, bei Schmerzen in Schulter, Rippen oder Taille abbrechen",
+        "Keine Lotion und trockene Haut"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-027",
+      "name": "Outside Leg Hang",
+      "aliases": ["Gemini", "OLH"],
+      "prerequisites": ["Straddle Invert"],
+      "dos": [
+        "Aus dem Straddle den äußeren Oberschenkel mit der Kniekehle fest einhaken und dort kräftig drücken",
+        "Das innere Bein beugen und vom Pole weg führen",
+        "Den äußeren Arm erst lösen, wenn der Beingriff sicher ist"
+      ],
+      "donts": [
+        "Den Haken nicht locker lassen",
+        "Hände nicht lösen, bevor der Haken wirklich hält"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter, da der Kopf unten hängt",
+        "Kniekehle beobachten und bei Schmerzen im Knie abbrechen",
+        "Gründlich aufwärmen, keine Lotion"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-028",
+      "name": "Cross Knee Release",
+      "aliases": ["Cross Knee Layback", "Basic Layback", "Hang Back"],
+      "prerequisites": ["Basic Climb", "Pole Sit"],
+      "dos": [
+        "Die Pole in die Kniekehle des gebeugten Beins legen und den Fuß zum Po ziehen",
+        "Bauchmuskeln anspannen, wenn die Hände gelöst werden, und kontrolliert zurücklehnen",
+        "Wiederkommen mit Rumpfkraft und nicht mit Schwung"
+      ],
+      "donts": [
+        "Hände nicht lösen, bevor der Beingriff sicher ist",
+        "Nicht aufgeben, wenn der Griff am Anfang eng und kneifend wirkt"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter, da man sich nach hinten lehnt",
+        "Kniekehlen und Haut schonen, bei Knieschmerzen abbrechen",
+        "Keine Lotion, trockene Haut"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-029",
+      "name": "Cross Ankle Release",
+      "aliases": ["Cross Ankle Layback", "Hangback", "CAR"],
+      "prerequisites": ["Basic Climb", "Pole Sit"],
+      "dos": [
+        "Aus dem Pole Sit die Beine gestreckt vor den Körper führen und die Knöchel überkreuzen",
+        "Mit den Oberschenkeln fest klemmen, bevor die Hände gelöst werden",
+        "Dann kontrolliert so weit zurücklehnen, wie es sich sicher anfühlt"
+      ],
+      "donts": [
+        "Hände nicht lösen, bevor der Griff sicher ist",
+        "Nicht ruckartig zurückfallen lassen"
+      ],
+      "safety_notes": [
+        "Crashmat und Spotter, da der Oberkörper nach hinten hängt",
+        "Vorher aufwärmen, bei Schmerzen in den Knöcheln oder im Rücken abbrechen",
+        "Keine Lotion, trockene Haut"
+      ],
+      "confidence": "mittel"
+    }
+  ]
+}

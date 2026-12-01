@@ -1,0 +1,257 @@
+{
+  "figures": [
+    {
+      "id": "fig-106",
+      "name": "Shoulder Slide",
+      "aliases": [],
+      "prerequisites": ["Shoulder Roll"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Vorher Schultern, Nacken und Handgelenke aufwärmen", "Auf einer rutschfesten, weichen Matte üben und bei Schmerzen in der Schulter abbrechen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-107",
+      "name": "Leg Wave",
+      "aliases": [],
+      "prerequisites": ["Leg Circles"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Hüfte und Beine vorher aufwärmen", "Bewegungen nur so groß ausführen, wie sie sich kontrolliert und schmerzfrei anfühlen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-108",
+      "name": "Hip Circle",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Vorher Hüfte und unteren Rücken aufwärmen", "Bei Schmerzen im Rücken oder in den Knien die Bewegung verkleinern oder beenden"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-109",
+      "name": "Side Bend",
+      "aliases": [],
+      "prerequisites": ["Floor Pose"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Rumpf und Wirbelsäule vorher aufwärmen", "Nur so weit in die Seitbeuge gehen, wie es schmerzfrei bleibt, und nicht federn"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-110",
+      "name": "Pike Stretch",
+      "aliases": ["Pike", "Sitzende Vorbeuge mit gestreckten Beinen"],
+      "prerequisites": [],
+      "dos": [
+        "Die Beugung aus der Hüfte starten und den Rücken lang halten",
+        "Bei verkürzten Beinrückseiten die Knie leicht beugen oder auf einer gefalteten Decke sitzen",
+        "Langsam ausatmen und mit jeder Ausatmung nur ein kleines Stück tiefer gehen"
+      ],
+      "donts": [
+        "Nicht aus dem unteren Rücken einrollen, nur um die Füße zu erreichen",
+        "Nicht wippen oder federn"
+      ],
+      "safety_notes": ["Beine vorher aufwärmen und nur bis zu einem deutlichen, aber angenehmen Dehngefühl gehen", "Bei stechendem Schmerz, besonders in der Kniekehle, die Position sofort lösen"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-111",
+      "name": "Seated Forward Fold",
+      "aliases": ["Seated Forward Bend", "Paschimottanasana", "Sitzende Vorbeuge"],
+      "prerequisites": [],
+      "dos": [
+        "Auf den Sitzbeinhöckern aufrichten und die Vorbeuge aus der Hüfte beginnen",
+        "Bei straffen Beinrückseiten die Knie beugen oder eine Decke unterlegen, damit sich das Becken nach vorn kippen kann",
+        "Den Nacken lang lassen und ruhig weiteratmen"
+      ],
+      "donts": [
+        "Nicht mit dem Kopf voran nach unten ziehen oder den Rücken stark runden",
+        "Nicht wippen und nicht mit den Armen in die Dehnung zerren"
+      ],
+      "safety_notes": ["Muskulatur vorher leicht aufwärmen", "Bei Schmerzen im Rücken oder hinter dem Knie etwas aus der Dehnung zurückgehen"],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-112",
+      "name": "Straddle Stretch",
+      "aliases": ["Middle Split Prep", "Seated Straddle Stretch", "Grätschsitz"],
+      "prerequisites": [],
+      "dos": [
+        "Knie und Zehen nach oben zeigen lassen und nur so weit öffnen, wie die Beine gestreckt bleiben",
+        "Sich aus der Hüfte mit langem Rücken nach vorn lehnen, die Hände wandern dabei nach vorn",
+        "Gleichmäßig atmen und die Position ruhig halten"
+      ],
+      "donts": [
+        "Die Beine nicht weiter öffnen, als man sie mit nach oben zeigenden Knien halten kann",
+        "Nicht wippen und den Rücken nicht stark runden"
+      ],
+      "safety_notes": ["Hüfte und Beine vorher aufwärmen", "Beine am Ende langsam zusammenführen statt zusammenschnappen zu lassen", "Bei Schmerz in Leiste oder Knie die Öffnung verkleinern"],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-113",
+      "name": "Frog Stretch",
+      "aliases": ["Frog Pose", "Frosch-Dehnung"],
+      "prerequisites": [],
+      "dos": [
+        "Die Knie nur so weit öffnen, dass die Dehnung angenehm bleibt, und die Knie mit den Knöcheln auf einer Linie halten",
+        "Eine Decke unter die Knie legen und langsam nach hinten in die Position sinken",
+        "Ruhig atmen und nur kurz halten, wenn die Position neu ist"
+      ],
+      "donts": [
+        "Nicht zu schnell zu weit öffnen, das belastet die Leiste",
+        "Nicht ins Hohlkreuz fallen und nicht wippen"
+      ],
+      "safety_notes": ["Hüfte vorher aufwärmen und die Position langsam verlassen", "Bei Knieschmerzen oder Druck im Gelenk die Stellung enger machen oder beenden"],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-114",
+      "name": "Lunge Stretch",
+      "aliases": ["Low Lunge", "Ausfallschritt-Dehnung"],
+      "prerequisites": [],
+      "dos": [
+        "Den Fuß weit genug nach vorn setzen, sodass die Ferse am Boden bleibt und das Knie über dem Fuß steht",
+        "Das Becken leicht nach unten kippen und den Oberkörper aufrecht halten",
+        "Das hintere Knie bei Bedarf auf eine Decke legen"
+      ],
+      "donts": [
+        "Nicht ins Hohlkreuz kippen, statt die Hüfte zu dehnen",
+        "Das vordere Knie nicht weit über die Zehen schieben"
+      ],
+      "safety_notes": ["Vorher aufwärmen", "Bei Knieschmerzen die Schrittlänge anpassen oder Polster verwenden"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-115",
+      "name": "Bridge Prep",
+      "aliases": [],
+      "prerequisites": ["Knee Bridge"],
+      "dos": [
+        "Die Füße parallel hüftbreit aufstellen und die Knie über den Füßen halten",
+        "Den Kopf in Verlängerung der Wirbelsäule lassen und nur einen leichten Bogen aufbauen",
+        "Gleichmäßig atmen und die Wirbelsäule beim Absenken Wirbel für Wirbel ablegen"
+      ],
+      "donts": [
+        "Nicht übermäßig ins Hohlkreuz gehen",
+        "Den Kopf nicht zur Seite drehen, solange das Gewicht auf Schultern und Nacken liegt"
+      ],
+      "safety_notes": ["Rücken, Schultern und Handgelenke vorher aufwärmen", "Bei Schmerzen im unteren Rücken die Höhe verringern und beenden, wenn sie bleiben"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-116",
+      "name": "Basic Headstand",
+      "aliases": ["Kopfstand", "Sirsasana"],
+      "prerequisites": ["Floor Plank", "Schulterstabilität"],
+      "dos": [
+        "Das Gewicht überwiegend über Arme und Schultern tragen und den Kopf nur leicht aufsetzen",
+        "Beine kontrolliert und ohne Schwung nach oben führen",
+        "Zu Beginn an der Wand üben und den Abstieg langsam ausführen"
+      ],
+      "donts": [
+        "Nicht mit Schwung nach oben kicken",
+        "Das Gewicht nicht auf den Nacken legen und nicht bei Nackenschmerzen weiterüben"
+      ],
+      "safety_notes": ["Auf einer Matte üben, am Anfang an der Wand oder mit Spotter", "Schultern und Nacken vorher aufwärmen und bei Nackenschmerzen sofort herunterkommen"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-117",
+      "name": "Knee Slide",
+      "aliases": [],
+      "prerequisites": ["Kneeling Pole Pose"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Knie vorher aufwärmen und auf Knieschoner oder eine weiche Matte achten", "Bei Hautreibung oder Knieschmerzen pausieren"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-118",
+      "name": "Kneeling Flow",
+      "aliases": [],
+      "prerequisites": ["Kneeling Pole Pose"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Knie vorher aufwärmen und auf Knieschoner oder eine weiche Matte achten", "Bei Hautreibung oder Knieschmerzen pausieren"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-119",
+      "name": "Scorpio",
+      "aliases": ["Scorpion", "Flatline"],
+      "prerequisites": ["Basic Invert", "Inside Leg Hang"],
+      "dos": [
+        "Zuerst an einer statischen Pole üben und die Form stabil halten, bevor es dynamischer wird",
+        "Den Fuß des Hakenbeins aktiv Richtung Boden ziehen, damit die Kniekehle fest an der Pole bleibt",
+        "Das freie Bein und den Körper lang strecken und die Hände anfangs zur Sicherheit an der Pole lassen"
+      ],
+      "donts": [
+        "Nicht mit Lotion oder Öl auf der Haut üben",
+        "Die Hände nicht lösen, solange der Beinhaken nicht sicher sitzt"
+      ],
+      "safety_notes": ["Mit Crashmat und Spotter üben, ein unsicherer Haken kann zum Absturz führen", "Beweglichkeit und Beinkraft sind wichtig, bei Rutschen oder Schmerzen in der Kniekehle sofort aussteigen"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-120",
+      "name": "Gemini",
+      "aliases": [],
+      "prerequisites": ["Basic Invert", "Outside Leg Hang"],
+      "dos": [
+        "Die Kniekehle hoch an der Pole einhaken und dabei den Fuß Richtung Boden ziehen",
+        "Das freie Bein aktiv Richtung Boden strecken und nicht schweben lassen",
+        "Die Hände zunächst an der Pole lassen und erst nacheinander lösen, wenn der Haken sicher ist"
+      ],
+      "donts": [
+        "Nicht mit dem Knöchel statt mit der Kniekehle haken",
+        "Das Knie nicht direkt neben den Händen einhaken, sondern höher an der Pole landen"
+      ],
+      "safety_notes": ["Mit Crashmat und Spotter üben, ein sich öffnender Haken führt zu einem plötzlichen Absturz", "Keine Lotion verwenden, Haut an der Kniekehle beobachten und bei starkem Schmerz aussteigen"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-121",
+      "name": "Cocoon",
+      "aliases": [],
+      "prerequisites": ["Basic Invert", "Inside Leg Hang"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Mit Crashmat und Spotter üben, da der Körper invertiert ist", "Rücken, Schultern und Hüfte vorher gründlich aufwärmen und bei Schmerzen aussteigen", "Keine Lotion verwenden, damit der Beinhaken nicht rutscht"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-122",
+      "name": "Starfish",
+      "aliases": [],
+      "prerequisites": ["Basic Invert"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Fortgeschrittene Figur, nur mit Crashmat und Spotter beziehungsweise unter Anleitung üben", "Schultern, Handgelenke und Rumpf vorher aufwärmen und keine Lotion verwenden"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-123",
+      "name": "Bow and Arrow",
+      "aliases": [],
+      "prerequisites": ["Scorpio"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Mit Crashmat und Spotter üben, da der Körper invertiert ist und der Beinhaken halten muss", "Rücken und Schultern vorher aufwärmen, keine Lotion verwenden und bei Schmerzen abbrechen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-124",
+      "name": "Butterfly Split",
+      "aliases": ["Butterfly"],
+      "prerequisites": ["Butterfly"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Mit Crashmat und Spotter üben, da der Körper invertiert ist", "Hüfte und Beinrückseiten vorher aufwärmen und die Beinöffnung nur schmerzfrei vergrößern", "Keine Lotion verwenden, damit das Hakenbein nicht rutscht"],
+      "confidence": "niedrig"
+    }
+  ]
+}

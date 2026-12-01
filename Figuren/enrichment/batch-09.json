@@ -1,0 +1,334 @@
+{
+  "figures": [
+    {
+      "id": "fig-163",
+      "name": "Iron X Variation",
+      "aliases": ["Iron X"],
+      "prerequisites": ["Iron X"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Schultern, Arme und Rumpf gründlich aufwärmen",
+        "Bei Schmerz in der Schulter sofort abbrechen und nicht weiter erzwingen",
+        "Crashmat und Spotter einplanen, solange die Figur nicht sicher kontrolliert wird"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-164",
+      "name": "Iron X Split",
+      "aliases": ["Iron X"],
+      "prerequisites": ["Iron X"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Schultern, Arme, Rumpf und Hüften gründlich aufwärmen",
+        "Beinöffnung nur so weit nutzen, wie sie ohne Schmerz und aktiv kontrolliert möglich ist",
+        "Crashmat und Spotter einplanen, solange die Figur nicht sicher kontrolliert wird"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-165",
+      "name": "Flag",
+      "aliases": [],
+      "prerequisites": ["Schulterstabilität", "Seitliche Rumpfkraft (Side Plank)"],
+      "dos": [
+        "Obere Hand drückt von sich weg, untere Hand zieht zur Pole, wie eine Klemme",
+        "Beide Arme vor dem Abheben strecken und Hüfte, Schultern und Füße in einer Linie halten",
+        "In Stufen aufbauen: erst Tuck, dann Grätsche, erst später gestreckte Beine"
+      ],
+      "donts": [
+        "Nicht mit Schwung hochkicken, wenn die Position nicht gehalten werden kann",
+        "Hände nicht zu nah beieinander greifen, das nimmt Hebel und belastet die Schultern",
+        "Beine nicht zu früh schließen, bevor die Grätsche stabil ist"
+      ],
+      "safety_notes": [
+        "Schultern, Handgelenke und Rumpf gründlich aufwärmen",
+        "Pole und Hände trocken halten, keine Lotion",
+        "Crashmat und Spotter nutzen, bei Schmerz in der Schulter abbrechen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-166",
+      "name": "Passe Flag",
+      "aliases": ["Flag"],
+      "prerequisites": ["Flag"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Schultern, Handgelenke und Rumpf gründlich aufwärmen",
+        "Crashmat und Spotter nutzen, bei Schmerz in der Schulter abbrechen"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-167",
+      "name": "Human Flag",
+      "aliases": ["Flag"],
+      "prerequisites": ["Flag"],
+      "dos": [
+        "Obere Hand drückt, untere Hand zieht, beide Arme bleiben gestreckt",
+        "Körper in einer Ebene halten: Hüfte weder einknicken noch verdrehen, Rumpf und Gesäß anspannen",
+        "Mit der Grätsche beginnen und die Beine nur in kleinen Schritten schließen"
+      ],
+      "donts": [
+        "Nicht mit abgeknicktem unteren Arm halten, der gebeugte Ellbogen lässt die Figur meist scheitern",
+        "Nicht immer stärker kicken, Schwung ersetzt keine Haltekraft",
+        "Nicht auf rutschiger Pole üben"
+      ],
+      "safety_notes": [
+        "Schultern, Handgelenke und Rumpf gründlich aufwärmen",
+        "Crashmat und Spotter nutzen, bei Schulterschmerz abbrechen",
+        "Nach Trainingstagen mit Schulterbelastung ausreichend Pause lassen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-168",
+      "name": "Machine Gun",
+      "aliases": [],
+      "prerequisites": ["Schulterstabilität", "Beweglichkeit im Spagat"],
+      "dos": [
+        "Form und Beinöffnung zuerst am Boden vorbereiten, dann am Pole im Stand, erst danach in der Luft",
+        "Zuerst an der statischen Pole halten, bis die Position sicher sitzt, danach erst im Spin versuchen"
+      ],
+      "donts": [
+        "Beinöffnung nicht mit Gewalt erzwingen, wenn Hüfte und Beinrückseite noch nicht bereit sind"
+      ],
+      "safety_notes": [
+        "Griff, Schultern, Core und Hüften gründlich aufwärmen",
+        "Pole und Hände trocken halten, keine Lotion",
+        "Crashmat und Spotter einplanen, bei Schmerz abbrechen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-169",
+      "name": "Phoenix",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Gründlich aufwärmen und nur mit Anleitung der Trainerin lernen, da der Name nicht eindeutig ist",
+        "Pole und Hände trocken halten, keine Lotion",
+        "Bei Schwindel pausieren und bei Schmerz abbrechen"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-170",
+      "name": "Phoenix Variation",
+      "aliases": ["Phoenix"],
+      "prerequisites": ["Phoenix"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Gründlich aufwärmen und nur mit Anleitung der Trainerin lernen, da die Variation nicht eindeutig ist",
+        "Pole und Hände trocken halten, keine Lotion",
+        "Bei Schwindel pausieren und bei Schmerz abbrechen"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-171",
+      "name": "Spatchcock",
+      "aliases": [],
+      "prerequisites": ["Basic Invert", "Beweglichkeit im Grätschsitz (Pancake)"],
+      "dos": [
+        "Die Form zuerst am Boden üben und aktiv halten, bevor sie in die Luft geht",
+        "Kontaktpunkte an beiden Knöcheln und am oberen Rücken setzen, der Rumpf liegt mindestens im rechten Winkel zur Pole",
+        "Mit einem sicheren Beingriff und ruhigem Gefühl in Inversionen beginnen"
+      ],
+      "donts": [
+        "Nicht am Ende deiner passiven Beweglichkeit starten, ein Rest Spielraum gehört dazu",
+        "Pole nicht an Nacken oder oberen Schultern ansetzen"
+      ],
+      "safety_notes": [
+        "Hüften, Beinrückseiten und Schultern gründlich aufwärmen",
+        "Crashmat und Spotter einplanen, die Figur nur mit sicherem Beingriff und Inversionsgefühl versuchen",
+        "Haut trocken und ohne Lotion, bei Schmerz in Hüfte oder Rücken abbrechen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-172",
+      "name": "Russian Layback",
+      "aliases": [],
+      "prerequisites": ["Basic Invert", "Cross Knee Release"],
+      "dos": [
+        "Das Beinmuster zuerst niedrig über dem Boden, etwa aus dem Unterarmstand, üben",
+        "Den oberen Fuß mit gebeugtem Fußgelenk fest an die Pole drücken",
+        "Zum Lösen den Oberkörper kontrolliert aufrichten, beide Hände eng über den oberen Fuß greifen und erst dann Fuß lösen"
+      ],
+      "donts": [
+        "Nicht gleich hoch an der Pole beginnen, der Kontakt des oberen Fußes braucht Gewöhnung",
+        "Nicht ohne Kontrolle in die Rückbeuge fallen lassen"
+      ],
+      "safety_notes": [
+        "Beine, Schultern und Rücken gründlich aufwärmen",
+        "Crashmat und Spotter einplanen, Haut ohne Lotion",
+        "Druck an Haut und Knien ist anfangs normal, bei Schmerz aber abbrechen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-173",
+      "name": "Russian Split Variation",
+      "aliases": ["Russian Split"],
+      "prerequisites": ["Russian Split"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Hüften und Beinrückseiten gründlich aufwärmen",
+        "Beweglichkeit nicht erzwingen, ein Rest Spielraum gehört dazu",
+        "Crashmat und Spotter einplanen, bei Schmerz oder Nervenziehen abbrechen"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-174",
+      "name": "Scissor Split",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Hüften und Beinrückseiten gründlich aufwärmen",
+        "Beweglichkeit nicht erzwingen, bei Schmerz abbrechen",
+        "Bei Inversion Crashmat und Spotter einplanen"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-175",
+      "name": "Middle Split",
+      "aliases": ["Middle Splits", "Side Split"],
+      "prerequisites": ["Straddle Stretch"],
+      "dos": [
+        "Knie und Zehen nach oben ausrichten, nicht nach innen rollen lassen",
+        "Aus der Hüfte nach vorn kippen und den Rücken lang halten",
+        "Ruhig halten und atmen statt zu wippen"
+      ],
+      "donts": [
+        "Nicht wippen oder federn",
+        "Nicht von anderen in den Spagat drücken lassen",
+        "Rücken nicht einrunden, um tiefer zu kommen"
+      ],
+      "safety_notes": [
+        "Hüften, Adduktoren und Beinrückseiten vor dem Dehnen aufwärmen",
+        "Nur bis zu einem gut erträglichen Dehnungsgefühl gehen, bei stechendem Schmerz zurückgehen",
+        "Beweglichkeit schrittweise über Wochen aufbauen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-176",
+      "name": "Front Split",
+      "aliases": ["Front Splits", "Längsspagat"],
+      "prerequisites": ["Seated Forward Fold"],
+      "dos": [
+        "Hüften gerade nach vorn ausgerichtet halten",
+        "Kontrolliert absenken, Blöcke oder Hände als Stütze nutzen",
+        "Hüftbeuger des hinteren Beins mitdehnen, nicht nur die Beinrückseite"
+      ],
+      "donts": [
+        "Nicht kalt in den Spagat sinken",
+        "Hüfte nicht seitlich aufklappen, um tiefer zu kommen",
+        "Nicht federn oder die Tiefe erzwingen"
+      ],
+      "safety_notes": [
+        "Hüften, Beinrückseiten und Hüftbeuger vor dem Dehnen aufwärmen",
+        "Bei stechendem Schmerz, besonders hinter dem Knie, sofort zurückgehen",
+        "Beweglichkeit schrittweise über Wochen aufbauen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-177",
+      "name": "Oversplit",
+      "aliases": ["Oversplits"],
+      "prerequisites": ["Front Split"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Hüften und Beinrückseiten gründlich aufwärmen",
+        "Nur mit stabilem Front Split und aktiver Kontrolle üben, nie am Ende der passiven Beweglichkeit starten",
+        "Bei Schmerz sofort zurückgehen und nicht erzwingen"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-178",
+      "name": "Pike",
+      "aliases": [],
+      "prerequisites": ["Pike Stretch"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Beinrückseiten und Rücken vor dem Dehnen aufwärmen",
+        "Dehnung nur bis zu einem gut erträglichen Gefühl, nicht federn",
+        "Bei stechendem Schmerz zurückgehen"
+      ],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-179",
+      "name": "Inverted Pike",
+      "aliases": ["Pike"],
+      "prerequisites": ["Basic Invert", "Pike"],
+      "dos": [
+        "Erst mit ruhigem Invert mit gebeugten Beinen beginnen, dann die Beine schrittweise strecken",
+        "Aus Core und Schultern anheben, ohne zu schwingen",
+        "Pike-Form und Rumpfkraft zuerst am Boden und im Stand vorbereiten"
+      ],
+      "donts": [
+        "Nicht mit Schwung hochschwingen",
+        "Nicht frustriert sein, wenn die Beine anfangs noch abknicken"
+      ],
+      "safety_notes": [
+        "Schultern, Rumpf und Handgelenke aufwärmen",
+        "Crashmat unter der Pole nutzen und bei Bedarf Spotter dazuholen",
+        "Hände trocken und ohne Lotion, bei Schwindel pausieren"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-180",
+      "name": "Backbend",
+      "aliases": ["Back Bend", "Rückbeuge"],
+      "prerequisites": ["Floor Bridge"],
+      "dos": [
+        "Vor dem Zurücklehnen den Rumpf aktivieren und die Beuge auch aus dem Brustkorb statt nur aus dem unteren Rücken führen",
+        "Mit der Brust führen und den Blick mit zurückführen",
+        "Mit einer Hand an der Pole als Stütze beginnen, beim Aufrichten die Hand zum Hochziehen nutzen"
+      ],
+      "donts": [
+        "Nicht nur aus der Lendenwirbelsäule abknicken",
+        "Nicht in eine tiefe Rückbeuge zwingen, wenn Schultern oder Brustkorb noch nicht beweglich genug sind"
+      ],
+      "safety_notes": [
+        "Schultern, Brustkorb, Hüftbeuger und Rumpf aufwärmen",
+        "Bei Schmerz im unteren Rücken sofort aus der Position gehen",
+        "Beweglichkeit schrittweise aufbauen, nichts erzwingen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-181",
+      "name": "Elbow Grip Jade",
+      "aliases": ["Jade Split"],
+      "prerequisites": ["Jade Split"],
+      "dos": [],
+      "donts": [],
+      "safety_notes": [
+        "Hüften, Beinrückseiten, Schultern und Rumpf gründlich aufwärmen",
+        "Crashmat und Spotter einplanen, Haut ohne Lotion und Hände trocken",
+        "Hautdruck ist anfangs normal, bei Schmerz oder Nervenziehen abbrechen"
+      ],
+      "confidence": "niedrig"
+    }
+  ]
+}

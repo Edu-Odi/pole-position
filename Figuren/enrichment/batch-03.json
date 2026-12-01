@@ -1,0 +1,306 @@
+{
+  "figures": [
+    {
+      "id": "fig-049",
+      "name": "Back Slide",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Vorher Rücken, Schultern und Hüfte aufwärmen", "Auf rutschfestem, sauberem Boden mit genug Platz üben und bei Schmerzen im Rücken abbrechen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-050",
+      "name": "Shoulder Roll",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Vorher Nacken, Schultern und Rücken aufwärmen", "Langsam auf weichem Untergrund beginnen und mit genug Platz um dich herum üben", "Bei Schmerzen oder Druck auf dem Nacken sofort abbrechen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-051",
+      "name": "Rockstar Spin",
+      "aliases": ["Rockstar"],
+      "prerequisites": ["Fireman Spin", "Half-Bracket-Griff"],
+      "dos": [
+        "Mit der Push-Pull-Technik arbeiten: oben ziehen, unten wegdrücken, damit der Körper Abstand zur Pole hält",
+        "Das Außenbein in einem weiten Bogen schwingen, um Schwung zu holen",
+        "Das Hakenbein bis in die Zehen strecken, das Knie aber nicht überstrecken; das freie Bein vorne in der Luft halten"
+      ],
+      "donts": [
+        "Das freie vordere Bein nicht an der Pole abstreifen lassen, das bremst den Spin",
+        "Das Knie des Hakenbeins nicht zur Decke zeigen lassen, sonst rutscht die Pole ins Bein"
+      ],
+      "safety_notes": [
+        "Nie locker in der Schulter hängen, Schultern aktiv nach unten halten",
+        "Hände und Haut trocken und ohne Lotion halten",
+        "Erst beide Füße am Boden abstellen, dann die Hände lösen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-052",
+      "name": "Wide Fireman Spin",
+      "aliases": [],
+      "prerequisites": ["Fireman Spin", "Half-Bracket-Griff"],
+      "dos": [
+        "Im Half-Bracket-Griff mit Push-Pull die Brust von der Pole fernhalten",
+        "Schritt und Beinschwung als eine fließende Bewegung ausführen, die Hüfte darf dabei führen",
+        "Die Knie weit öffnen; die Knöchel kreuzen sich an der Pole zu einem X"
+      ],
+      "donts": [
+        "Nicht in den oberen Arm oder die Schulter hängen",
+        "Den Schwung nicht in einzelne Schritte zerlegen, sonst fehlt die Drehkraft"
+      ],
+      "safety_notes": [
+        "Den Griff prüfen, bevor beide Füße gleichzeitig vom Boden gehen",
+        "Vorher Schultern und Hüfte aufwärmen, Hände trocken halten"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-053",
+      "name": "Sunwheel",
+      "aliases": [],
+      "prerequisites": ["Fireman Spin", "Half-Bracket-Griff"],
+      "dos": [
+        "Mit dem Innenbein einen Schritt machen und das Außenbein weit schwingen, um Schwung zu holen",
+        "Beide Knie anwinkeln und von der Pole wegbringen: das vordere Bein vorne, das hintere seitlich nach hinten",
+        "Push-Pull-Technik für Abstand zur Pole nutzen"
+      ],
+      "donts": [
+        "Die Brust nicht in die Pole einsinken lassen",
+        "Nicht zu zaghaft starten, ohne Schwung bleibt der Spin hängen"
+      ],
+      "safety_notes": [
+        "Hüftbeuger, Gesäß und unteren Rücken vorher aufwärmen, die Beinhaltung braucht Beweglichkeit und Kraft",
+        "Vor dem Loslassen beide Füße auf dem Boden abstellen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-054",
+      "name": "Reverse Sunwheel",
+      "aliases": ["Reverse Attitude Spin"],
+      "prerequisites": ["Back Hook Spin", "Sunwheel"],
+      "dos": [
+        "Mit etwas Abstand zur Pole starten und das Außenbein gestreckt führen, um Rückwärtsschwung zu holen",
+        "Das Gewicht kontrolliert nach hinten fallen lassen und erst dann beide Beine angewinkelt von der Pole wegnehmen",
+        "Die Beinhaltung vorher im Sitzen am Boden üben (beide Knie etwa 90 Grad gebeugt)"
+      ],
+      "donts": [
+        "Die Schultern nicht nachgeben lassen, sonst kippt der Körper zur Pole",
+        "Nicht ohne Vorbereitung der Beinposition und Hüftbeweglichkeit forcieren"
+      ],
+      "safety_notes": [
+        "Füße zuerst auf dem Boden abstellen, dann die Hände lösen",
+        "Das Rückwärtsfallen zuerst mit Trainerin oder Spotter üben und Schultern aktiv halten"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-055",
+      "name": "Attitude Spin",
+      "aliases": [],
+      "prerequisites": ["Front Hook Spin", "Half-Bracket-Griff"],
+      "dos": [
+        "Das Außenbein in einem großen Bogen schwingen und mit der Knöchelrückseite an der Pole einhaken",
+        "Das andere Bein hinter dem Körper in etwa 90 Grad gebeugt halten",
+        "Push-Pull aktiv nutzen, der dritte Kontaktpunkt am Bein hilft, den Abstand zu halten"
+      ],
+      "donts": [
+        "Die Pole nicht zur Wade oder in die Kniekehle rutschen lassen",
+        "Nicht in der Schulter hängen"
+      ],
+      "safety_notes": [
+        "Gesäß und unteren Rücken aufwärmen, die Beinposition fordert Kraft und Beweglichkeit",
+        "Haut und Pole trocken halten, keine Lotion"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-056",
+      "name": "Knee Spin",
+      "aliases": [],
+      "prerequisites": ["Half-Bracket-Griff"],
+      "dos": [
+        "Mit Schritt und weitem Außenbeinschwung ohne Pause Schwung aufbauen",
+        "Beide Knie auf gegenüberliegenden Seiten an die Pole bringen, Füße Richtung Gesäß ziehen",
+        "Push-Pull nutzen: oben ziehen, unten drücken"
+      ],
+      "donts": [
+        "Nicht zwischen den Bewegungen zögern, besonders an der statischen Pole geht sonst der Schwung verloren",
+        "Nicht in den Griff einsacken"
+      ],
+      "safety_notes": [
+        "Vor dem Loslassen immer beide Füße am Boden abstellen",
+        "Auf Schmerzen an den Knien achten und bei Druckschmerz abbrechen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-057",
+      "name": "Secretary Spin",
+      "aliases": ["Ladysit Spin", "Pretty Spin"],
+      "prerequisites": ["Secretary Sit", "Kniekehlen-Griff"],
+      "dos": [
+        "Die Pole etwa auf Hüfthöhe in die Kniekehle nehmen, die Ferse Richtung Gesäß ziehen",
+        "Innenhand weit oben, Außenhand direkt darunter greifen",
+        "Mit dem Außenbein abstoßen und es über das andere Bein legen; nah an der Pole bleiben für mehr Tempo"
+      ],
+      "donts": [
+        "Das Knie nicht zu hoch oder schräg nach vorne ansetzen",
+        "Nicht mit Lotion oder schwitziger Kniekehle üben"
+      ],
+      "safety_notes": [
+        "Hand- und Kniegriff testen, bevor du den Körper ganz abhebst",
+        "Nie locker in den Schultern hängen, aktiv nach unten ziehen",
+        "Beide Füße am Boden abstellen, bevor die Hände loslassen"
+      ],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-058",
+      "name": "Ballerina Spin",
+      "aliases": ["Dancer Spin", "Pretzel Spin"],
+      "prerequisites": ["Twisted Grip", "Push-Pull-Technik"],
+      "dos": [
+        "Das Innenbein um die Pole legen und einen Spalt zur Kniekehle lassen, die Hand greift durch diesen Spalt",
+        "Hüfte hinter der Pole, Schultern davor; Bauch und Push-Pull-Muskulatur dauerhaft aktiv halten",
+        "Das Außenbein kontrolliert abstoßen und strecken oder anwinkeln; auf einer Spinning Pole wirkt der Spin am besten"
+      ],
+      "donts": [
+        "Nicht in die Pole kollabieren, wenn das Bein gestreckt wird",
+        "Nicht locker in der unteren Schulter hängen und die obere nicht überdehnen"
+      ],
+      "safety_notes": [
+        "Schultern, Rücken und Hüfte gründlich aufwärmen",
+        "Rücken und Schultern nicht über die eigene Beweglichkeit hinaus verdrehen, bei Schmerzen abbrechen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-059",
+      "name": "Pencil Spin",
+      "aliases": [],
+      "prerequisites": ["Pole Walk", "Griffkraft"],
+      "dos": [
+        "Den Körper lang und gerade halten, Beine zusammen, Fußspitzen gestreckt",
+        "Mit einem kleinen Absprung und Zug der Arme abheben; eine Spinning Pole trägt die Drehung",
+        "Die Haltung zuerst am Boden und im Stand üben, bevor du abhebst"
+      ],
+      "donts": [
+        "Beine nicht beugen oder auseinanderfallen lassen",
+        "Nicht mit Lotion oder öligen Händen trainieren"
+      ],
+      "safety_notes": [
+        "Unterarme und Hände vorher aufwärmen und trocken halten",
+        "Bei Schwindel pausieren und kontrolliert absetzen, bevor du loslässt"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-060",
+      "name": "Half-Bracket Spin",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Im Half-Bracket-Griff immer mit Push-Pull arbeiten und nicht locker in der Schulter hängen", "Vorher Schultern aufwärmen, Hände trocken halten"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-061",
+      "name": "Showgirl Spin",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Vorher Schultern und Hüfte aufwärmen, Hände trocken halten, keine Lotion", "Vor dem Loslassen beide Füße am Boden abstellen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-062",
+      "name": "Drama Queen",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Vorher aufwärmen, Haut und Pole trocken halten, keine Lotion", "Neue Positionen zuerst nah am Boden oder mit Spotter üben und immer mit sicherem Halt an der Pole bleiben"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-063",
+      "name": "Chair Spin Variation",
+      "aliases": ["Chair Spin"],
+      "prerequisites": ["Chair Spin"],
+      "dos": [
+        "Im Half-Bracket-Griff auf die Zehenspitzen gehen und mit Push-Pull die Schultern aktiv halten",
+        "Mit Schritt und weitem Außenbeinschwung Tempo holen, die Knie beim Abheben führen",
+        "Neue Beinführungen erst langsam und mit dem Grundspin im Rücken testen"
+      ],
+      "donts": [
+        "Die Brust nicht einfallen lassen",
+        "Nicht in Schulter oder Ellbogen hängen"
+      ],
+      "safety_notes": [
+        "Hände erst lösen, wenn beide Füße fest am Boden stehen",
+        "Bei zu wenig Schwung Pole und Hände abwischen, statt mit Kraft zu erzwingen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-064",
+      "name": "Carousel Variation",
+      "aliases": ["Carousel Spin"],
+      "prerequisites": ["Carousel Spin", "Push-Pull-Technik"],
+      "dos": [
+        "Mit Schritt und Außenbeinschwung ohne Pausen durchgehend Schwung aufbauen",
+        "Mit Push-Pull den Körper von der Pole weghalten, die Knie zusammen hochziehen",
+        "Neue Arm- oder Beinführungen erst langsam und mit dem Grundspin im Rücken testen"
+      ],
+      "donts": [
+        "Den Beinschwung nicht zu kräftig machen, sonst sackt der Körper in die Pole",
+        "Nicht in den unteren Arm einsinken"
+      ],
+      "safety_notes": [
+        "Vor dem Abheben den Split-Griff prüfen",
+        "Vor dem Loslassen mit beiden Händen die Füße zuerst absetzen"
+      ],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-065",
+      "name": "Teddy Spin",
+      "aliases": ["Teddy"],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Vorher aufwärmen, Haut und Pole trocken halten", "Bei Griffen in Achsel oder Körper vorsichtig steigern und bei Schmerzen abbrechen"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-066",
+      "name": "Knee Hook Spin",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Kniekehle und Haut beobachten, bei Schmerzen im Knie abbrechen", "Keine Lotion, Hände und Haut trocken halten"],
+      "confidence": "niedrig"
+    },
+    {
+      "id": "fig-067",
+      "name": "Back Arch Spin",
+      "aliases": [],
+      "prerequisites": [],
+      "dos": [],
+      "donts": [],
+      "safety_notes": ["Rücken, Schultern und Hüfte vorher gut aufwärmen", "Rückbeugen nur so weit, wie es sich angenehm anfühlt, bei Schmerzen abbrechen", "Hände trocken halten und vor dem Loslassen beide Füße am Boden abstellen"],
+      "confidence": "niedrig"
+    }
+  ]
+}

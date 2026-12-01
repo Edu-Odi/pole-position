@@ -1,0 +1,136 @@
+{
+  "version": "0.1-stichprobe",
+  "hinweis": "Entwürfe in eigenen Worten nach öffentlichen Anleitungen. Nicht von einer Trainerin geprüft. Nicht importiert.",
+  "quellen": {
+    "HPD": "https://homepoledance.com/pole-dancing-moves/",
+    "PE": "https://thepoleedit.com/blogs/news/12-essentials-beginner-pole-moves-step-by-step-technique-guide",
+    "PP": "https://poleplace.com/de/pole-spins-anfaenger/",
+    "PPD-Climb": "https://polepedia.com/moves/basic-pole-climb/",
+    "PPD-Cradle": "https://polepedia.com/moves/cradle-spin/",
+    "WH": "https://www.wikihow.com/Learn-Pole-Dancing"
+  },
+  "figures": [
+    {
+      "id": "fig-001",
+      "name": "Pole Walk",
+      "aliases": ["Walk Around", "Gehrunde"],
+      "prerequisites": [],
+      "dos": ["Eine Hand fest an der Pole lassen und in gleichmäßigem Tempo um die Pole gehen", "Aufrecht bleiben und den Blick auf einen festen Punkt richten"],
+      "donts": ["Nicht an der Pole ziehen oder sich dagegen lehnen", "Nicht mit Lotion oder Öl auf den Händen üben"],
+      "safety_notes": ["Pole vor dem Training abwischen, damit nichts rutscht"],
+      "sources": ["HPD"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-002",
+      "name": "Pirouette",
+      "aliases": ["Pivot Turn", "Drehung im Stand"],
+      "prerequisites": ["Pole Walk"],
+      "dos": ["Auf dem Standbein drehen und den Oberkörper aufrecht halten", "Blick auf einen festen Punkt richten (Spotting)"],
+      "donts": ["Nicht mehrere Drehungen hintereinander ohne Pause, wenn dir schwindelig wird"],
+      "safety_notes": ["Bei Schwindel aufhören und hinsetzen"],
+      "sources": ["PP"],
+      "confidence": "niedrig – es gibt kaum Quellen speziell für diese Figur; Angaben allgemein zu Drehungen"
+    },
+    {
+      "id": "fig-003",
+      "name": "Fireman Spin",
+      "aliases": ["Fireman", "Feuerwehr-Spin"],
+      "prerequisites": ["Pole Walk"],
+      "dos": [
+        "Echten Schritt um die Pole machen und den Spin aus der Bewegung starten",
+        "Obere Hand hoch, oberen Arm lang halten, unteren Arm von der Pole wegdrücken",
+        "Knie gebeugt und eng, Beine nah an der Pole, weich landen"
+      ],
+      "donts": ["Hände nicht direkt aneinander legen, sonst fehlt der Rahmen", "Nicht aus dem Stand ohne Schwung starten"],
+      "safety_notes": ["Hände und Pole müssen trocken und frei von Lotion sein", "Nur wenige Spins am Stück, Richtung wechseln, bei Übelkeit pausieren"],
+      "sources": ["PE", "PP", "HPD"],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-004",
+      "name": "Front Hook Spin",
+      "aliases": ["Front Hook", "Vorderer Hook"],
+      "prerequisites": ["Fireman Spin"],
+      "dos": ["Mit dem Außenfuß einen Schritt machen und die Kniekehle vorn an der Pole einhaken", "Das gehakte Bein während der Drehung gegen die Pole drücken"],
+      "donts": ["Nicht ohne Schwung starten", "Nicht mit zu rutschiger Haut oder Creme an der Kniekehle üben"],
+      "safety_notes": ["Kniekehle und Haut beobachten, bei Schmerzen im Knie abbrechen"],
+      "sources": ["PE", "HPD"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-005",
+      "name": "Back Hook Spin",
+      "aliases": ["Back Hook", "Hinterer Hook"],
+      "prerequisites": ["Front Hook Spin"],
+      "dos": ["Das hakende Bein hinter der Pole führen und die Haltung während der Drehung beibehalten", "Körper nah an der Pole halten"],
+      "donts": ["Nicht ohne Schwung starten", "Nicht vom Haken lösen, solange die Drehung noch läuft"],
+      "safety_notes": ["Kniegelenk nicht verdrehen, bei Schmerzen abbrechen"],
+      "sources": ["PE", "HPD"],
+      "confidence": "mittel"
+    },
+    {
+      "id": "fig-006",
+      "name": "Chair Spin",
+      "aliases": ["Chair", "Stuhl-Spin"],
+      "prerequisites": ["Fireman Spin"],
+      "dos": ["Knie wie auf einem unsichtbaren Stuhl vor dem Körper anziehen", "Oberen Arm lang halten, unteren Arm drücken"],
+      "donts": ["Nicht mit gebeugtem oberen Arm hängen, das ermüdet schnell", "Hände nicht eng zusammenlegen"],
+      "safety_notes": ["Schwindel ernst nehmen und Pausen einplanen"],
+      "sources": ["PE", "PP"],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-007",
+      "name": "Carousel Spin",
+      "aliases": ["Carousel", "Karussell"],
+      "prerequisites": ["Chair Spin"],
+      "dos": ["Mit Schwung starten und den Körper gestreckt halten", "Auf trockene Hände und saubere Pole achten"],
+      "donts": ["Nicht zu viel Schwung auf einer Drehpole nehmen", "Nicht ohne Kontrolle im Spin loslassen"],
+      "safety_notes": ["An der Drehpole sanft starten und nah an der Pole bleiben"],
+      "sources": ["PP"],
+      "confidence": "niedrig – Technik der Figur in den Quellen nur kurz beschrieben"
+    },
+    {
+      "id": "fig-008",
+      "name": "Cradle Spin",
+      "aliases": ["Cradle", "Wiegen-Spin"],
+      "prerequisites": ["Chair Spin"],
+      "dos": [
+        "Mit dem Außenfuß einen Schritt machen und aus der Bewegung in die Hocke-Haltung rollen",
+        "Bauchnabel leicht zur Pole ziehen, damit der Körper nah bleibt",
+        "Zeigefinger der unteren Hand entlang der Pole ausstrecken (schützt das Handgelenk)"
+      ],
+      "donts": ["Nicht ohne Schwung starten, besonders an der statischen Pole", "Kein Schmerz in Finger oder Handgelenk erzwingen: Haltung anpassen"],
+      "safety_notes": ["Finger und Handgelenke vorher aufwärmen", "Wenn sich die Fingerhaltung schlecht anfühlt, Position ändern statt weiterzumachen"],
+      "sources": ["PPD-Cradle"],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-009",
+      "name": "Basic Climb",
+      "aliases": ["Pole Climb", "Klettern"],
+      "prerequisites": ["Pole Walk"],
+      "dos": [
+        "Mit der unteren Hand drücken, mit der oberen ziehen",
+        "Schultern aktiv nach unten, weg von den Ohren halten",
+        "Haut an der Pole haben (kein Stoff, keine Lotion), Pole vorher reinigen"
+      ],
+      "donts": ["Nie locker aus Ellenbogen oder Schulter hängen", "Hände nie lösen, bevor du wieder fest auf dem Boden stehst"],
+      "safety_notes": ["Sobald der Körper den Boden verlässt: Crashmat und geschulte Hilfe empfohlen", "Ohne Haut-Kontakt rutscht man ab"],
+      "sources": ["PPD-Climb", "PE", "WH"],
+      "confidence": "hoch"
+    },
+    {
+      "id": "fig-010",
+      "name": "Pole Sit",
+      "aliases": ["Pole Seat", "Sitz an der Pole"],
+      "prerequisites": ["Basic Climb"],
+      "dos": ["Innenschenkel fest gegen die Pole drücken, so entsteht die Reibung", "Mit der unteren Hand stützen und Körper nah an der Pole halten"],
+      "donts": ["Nicht ohne Bodenkontakt und Hilfe ausprobieren, wenn du die Haltung noch nicht kontrollierst", "Nicht aus der Haltung lösen, wenn die Beine abrutschen"],
+      "safety_notes": ["Crashmat und Spotter für Figuren mit Bodenkontaktverlust", "Pole und Haut trocken und frei von Creme halten"],
+      "sources": ["PE", "PPD-Climb"],
+      "confidence": "mittel"
+    }
+  ]
+}
