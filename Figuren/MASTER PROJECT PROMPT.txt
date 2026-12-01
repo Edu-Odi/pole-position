@@ -1,0 +1,723 @@
+MASTER PROJECT PROMPT – pole-position
+1. Projekt und Zielsetzung
+Du bist ein erfahrener Softwarearchitekt, Full-Stack-Entwickler und UI/UX-Designer.
+
+Entwickle eine hochwertige lokale Desktop-Anwendung namens pole-position.
+
+pole-position ist eine digitale Pole-Dance-Figurenbibliothek und ein intelligenter Kursplaner.
+
+Die Anwendung soll Pole-Dance-Trainerinnen dabei unterstützen:
+
+Pole-Dance-Figuren zentral zu verwalten.
+Figuren mit Illustrationen, Beschreibungen und technischen Informationen zu dokumentieren.
+Beziehungen zwischen Figuren zu definieren.
+Kursabläufe aus vorhandenen Figuren zu erstellen.
+Passende Folgefiguren vorgeschlagen zu bekommen.
+Kurse visuell zu planen und dauerhaft zu speichern.
+Das Produkt soll sich wie eine Mischung aus einer hochwertigen Sammelkartensammlung und einem professionellen Kursplanungstool anfühlen.
+
+Der Name lautet:
+
+pole-position
+
+Claim: Your Pole Dance Course Planner.
+
+2. Betriebsmodell und Architektur
+2.1 Local First
+Die Anwendung ist zunächst ausschließlich für den lokalen Betrieb auf einem Windows-PC konzipiert.
+
+Anforderungen:
+
+Kein Benutzerkonto erforderlich.
+Keine Cloud erforderlich.
+Keine zentrale Serverinfrastruktur erforderlich.
+SQLite als lokale Datenbank.
+Bilder und Medien lokal speichern.
+Alle wesentlichen Funktionen müssen offline funktionieren.
+Daten müssen dauerhaft erhalten bleiben.
+Die Anwendung soll später als Windows-EXE bereitgestellt werden.
+
+Optional soll die Benutzeroberfläche während der Entwicklung und später auch über einen lokalen Browserzugriff erreichbar sein können.
+
+Es soll aber keine zwingende Internetabhängigkeit geben.
+
+2.2 Technologie-Stack
+Verwende:
+
+React
+TypeScript
+Vite
+Tailwind CSS
+shadcn/ui
+React Flow (@xyflow/react)
+Tauri 2
+Rust für die Desktop-Integration
+SQLite
+Drizzle ORM oder eine vergleichbare typisierte Datenzugriffslösung
+Wähle eine Architektur, die Tauri und SQLite sauber integriert.
+
+Die Geschäftslogik darf nicht von der Benutzeroberfläche abhängig sein.
+
+Trenne folgende Schichten:
+
+UI / Frontend
+Geschäftslogik
+Datenzugriff
+Lokale Dateiverwaltung
+Desktop-Integration
+Nutze für lokale Dateipfade und Datenbankzugriffe geeignete Tauri-Schnittstellen.
+
+Dokumentiere die Architektur.
+
+3. Design und Branding
+Entwickle ein hochwertiges visuelles Design.
+
+3.1 Designrichtung
+Die Anwendung soll modern, feminin, sportlich und hochwertig wirken.
+
+Farbpalette:
+
+Schwarz
+Anthrazit
+Dunkelviolett
+Lila
+Magenta
+Pink
+Verwende dezente Farbverläufe und hochwertige Akzente.
+
+Das Design soll an eine Mischung aus Premium-Fitness-App und hochwertigem Sammelkartenspiel erinnern.
+
+Vermeide:
+
+Übertrieben verspielte Gestaltung
+Zu viele unterschiedliche Farben
+Unübersichtliche Oberflächen
+Zu starke Animationen
+3.2 Dark Mode
+Dark Mode ist der Standard.
+
+Die Anwendung soll ein konsistentes Designsystem besitzen.
+
+Definiere:
+
+Primärfarben
+Sekundärfarben
+Hintergrundfarben
+Kartenfarben
+Schwierigkeitsfarben
+Statusfarben
+Typografie
+Abstände
+Radien
+Schatten
+3.3 Navigation
+Die Hauptnavigation umfasst:
+
+Dashboard
+My Figures
+Course Planner
+Categories
+Settings
+Die Navigation soll übersichtlich und intuitiv sein.
+
+4. Figurenverwaltung – My Figures
+Die Figurenbibliothek ist das Herzstück der Anwendung.
+
+Alle Pole-Dance-Figuren werden als digitale Sammelkarten dargestellt.
+
+4.1 Figurenkarten
+Jede Figur besitzt eine eigene Karte.
+
+Die Karte enthält:
+
+Name
+Individuelle Illustration
+Schwierigkeitsgrad
+Kategorie
+Weitere Kategorien
+Kurze Beschreibung
+Favoritenstatus
+Die Karten sollen hochwertig gestaltet sein und einen Wiedererkennungswert besitzen.
+
+4.2 Schwierigkeitsgrad
+Jede Figur besitzt einen Schwierigkeitsgrad von 1 bis 5.
+
+Farbzuordnung:
+
+Level 1: Grün
+Level 2: Hellgrün
+Level 3: Gelb
+Level 4: Orange
+Level 5: Rot
+Die Farbe soll deutlich, aber stilvoll in das Kartendesign integriert werden.
+
+Der Schwierigkeitsgrad muss individuell bearbeitbar sein.
+
+4.3 Illustrationen
+Jede Figur soll eine individuelle Illustration erhalten.
+
+Die Illustrationen sollen:
+
+Einen einheitlichen künstlerischen Stil besitzen.
+Die jeweilige Pole-Dance-Figur möglichst korrekt darstellen.
+Eine stilisierte, hochwertige Optik besitzen.
+Auf den Sammelkarten gut erkennbar sein.
+Auch in kleinen Darstellungen funktionieren.
+Standardmäßig soll ein passender Illustrationsplatzhalter verwendet werden.
+
+Es muss möglich sein:
+
+Eine Illustration hochzuladen.
+Eine Illustration zu ersetzen.
+Eine Illustration zu entfernen.
+Eine eigene Illustration als Standard zu definieren.
+Optional soll eine KI-Bildgenerierung integriert werden können.
+
+Wichtig:
+
+Die Anwendung muss auch ohne KI-Bildgenerierung vollständig funktionieren.
+
+Eine externe Bildgenerierung darf nur auf ausdrückliche Benutzeraktion erfolgen.
+
+Die generierten Bilder müssen anschließend lokal gespeichert werden.
+
+Verwende keine verpflichtenden Cloud-Dienste.
+
+4.4 Detailansicht einer Figur
+Beim Öffnen einer Karte erscheint eine umfangreiche Detailansicht.
+
+Folgende Felder müssen vorhanden sein:
+
+Allgemeine Informationen
+Name
+Beschreibung
+Schwierigkeitsgrad
+Hauptkategorie
+Weitere Kategorien
+Tags
+Favoritenstatus
+Technische Informationen
+Benötigte Voraussetzungen
+Benötigte Griffarten
+Benötigte körperliche Fähigkeiten
+Benötigte Beweglichkeit
+Benötigte Kraft
+Ausführung
+Do's
+Don'ts
+Sicherheitshinweise
+Typische Fehler
+Tipps zur Ausführung
+Do's und Don'ts sollen als separate Listen gepflegt werden können.
+
+Medien
+Illustration
+Eigenes Bild
+Video-Link
+Weitere externe Links
+Video-Links können beispielsweise auf YouTube oder Vimeo verweisen.
+
+Videos müssen nicht heruntergeladen werden.
+
+Figurenbeziehungen
+Eine Figur kann mit anderen Figuren verknüpft werden.
+
+Folgende Beziehungen sollen unterstützt werden:
+
+Empfohlene Vorgänger
+Empfohlene Folgefiguren
+Nicht empfohlene Folgefiguren
+Alternative Figuren
+Voraussetzungen
+Kombinationsmöglichkeiten
+Jede Beziehung kann eine eigene Beschreibung und Begründung erhalten.
+
+Die Beziehungen sollen manuell durch die Benutzerin gepflegt werden können.
+
+5. Kategorien
+Eine Figur kann mehreren Kategorien angehören.
+
+Initiale Kategorien:
+
+Flow
+Spins
+Static
+Acrobatics
+Inverts
+Strength
+Flexibility
+Floorwork
+Transitions
+Combos
+Jede Kategorie erhält:
+
+Namen
+Beschreibung
+Farbe
+Optionales Icon
+Kategorien müssen bearbeitbar und erweiterbar sein.
+
+Eine Figur darf gleichzeitig mehreren Kategorien angehören.
+
+6. Smart Suggestions – Intelligente Figurenempfehlungen
+Dies ist eine wichtige Kernfunktion von pole-position.
+
+Die Anwendung soll beim Planen eines Kurses passende Folgefiguren vorschlagen.
+
+6.1 Grundprinzip
+Wenn eine Figur zu einem Workflow hinzugefügt oder ausgewählt wird, soll die Anwendung mögliche Folgefiguren anzeigen.
+
+Beispiel:
+
+Ausgewählte Figur: Jasmine.
+
+Mögliche Empfehlungen:
+
+Ballerina
+Leg Hang
+Weitere passende Figuren aus der eigenen Bibliothek.
+Die Vorschläge müssen ausschließlich auf tatsächlich vorhandenen Figuren basieren.
+
+Es dürfen keine nicht existierenden Figuren erfunden werden.
+
+6.2 Bewertungslogik
+Berücksichtige folgende Informationen:
+
+Hinterlegte Figurenbeziehungen
+Schwierigkeitsgrad
+Kurslevel
+Kategorien
+Tags
+Voraussetzungen
+Übergangsarten
+Bereits verwendete Figuren
+6.3 Empfehlungsstufen
+Unterteile die Ergebnisse in:
+
+Empfohlen
+Möglicherweise passend
+Voraussetzungen überprüfen
+Nicht empfohlen
+Die Bewertung muss nachvollziehbar sein.
+
+Zeige für jede Empfehlung eine kurze Begründung.
+
+Beispielsweise:
+
+Gleiche Bewegungskategorie
+Explizit als Folgefigur hinterlegt
+Passendes Kurslevel
+Benötigte Voraussetzungen vorhanden
+Fehlende Informationen
+Eine nicht bewertete Verbindung darf nicht als empfohlene Verbindung dargestellt werden.
+
+Die Empfehlungslogik soll zunächst regelbasiert und vollständig lokal funktionieren.
+
+Keine verpflichtende externe KI-API verwenden.
+
+Die Architektur soll später um einen optionalen KI-Assistenten erweitert werden können.
+
+6.4 Interaktion
+Die Benutzerin soll eine vorgeschlagene Figur direkt in den Workflow übernehmen können.
+
+Sie kann Vorschläge ignorieren oder als Favorit markieren.
+
+Die Empfehlung selbst darf die bestehende Figurenbibliothek nicht verändern.
+
+7. Course Planner
+Der Kursplaner ist der zweite große Kernbereich.
+
+Es gibt zwei unterschiedliche Darstellungsmodi.
+
+Beide Modi greifen auf dasselbe Workflow-Datenmodell zu.
+
+7.1 Workflow-Grunddaten
+Jeder Workflow besitzt:
+
+Name
+Beschreibung
+Kurslevel
+Geschätzte Gesamtdauer
+Zielsetzung
+Notizen
+Erstellungsdatum
+Änderungsdatum
+Kurslevel:
+
+Beginner
+Beginner / Intermediate
+Intermediate
+Intermediate / Advanced
+Advanced
+Mixed Level
+7.2 Modus A: Linear Planner
+Dieser Modus dient der einfachen Kursplanung.
+
+Der Kurs wird als vertikale oder horizontale Abfolge von Karten dargestellt.
+
+Funktionen:
+
+Figuren hinzufügen
+Figuren entfernen
+Reihenfolge ändern
+Dauer pro Figur festlegen
+Abschnitte erstellen
+Notizen hinzufügen
+Gesamtdauer berechnen
+Beispiel:
+
+Warm-up
+
+Basic Spin
+Body Waves
+Technik
+
+Jasmine
+Leg Hang
+Combo
+
+Figure A
+Figure B
+Figure C
+Cool-down
+
+Stretching
+Die Karten sollen per Drag & Drop sortiert werden können.
+
+Die Gesamtdauer wird automatisch berechnet.
+
+7.3 Modus B: Visual Flow
+Dieser Modus basiert auf React Flow.
+
+Er bietet eine freie Arbeitsfläche.
+
+Die Benutzerin kann:
+
+Figuren als Nodes hinzufügen.
+Nodes frei positionieren.
+Figuren miteinander verbinden.
+Mehrere Folgefiguren definieren.
+Alternative Wege erstellen.
+Verzweigungen abbilden.
+Verbindungen löschen und ändern.
+Detailinformationen öffnen.
+Die Nodes zeigen:
+
+Figurenname
+Illustration
+Schwierigkeitsgrad
+Kategorie
+Verbindungen sollen je nach hinterlegter Bewertung unterschiedlich aussehen.
+
+Farben:
+
+Grün: Empfohlener Übergang
+Gelb: Bedingt möglich
+Rot: Nicht empfohlen
+Grau: Noch nicht bewertet
+Die freie Anordnung der Nodes muss gespeichert werden.
+
+7.4 Gemeinsames Datenmodell
+Beide Modi müssen dieselben Figuren und Workflow-Daten verwenden.
+
+Änderungen in einem Modus müssen im anderen Modus sichtbar sein.
+
+Ein Workflow darf nicht dupliziert werden, nur weil zwischen den Ansichten gewechselt wird.
+
+Der lineare Modus soll eine definierte Reihenfolge darstellen.
+
+Der Visual-Flow-Modus darf Verzweigungen und alternative Wege darstellen.
+
+Beim Wechsel zwischen den Modi muss die Anwendung transparent mit Strukturen umgehen, die sich nicht verlustfrei in der jeweils anderen Darstellung abbilden lassen.
+
+Niemals Daten stillschweigend löschen.
+
+8. Kursabschnitte
+Ein Workflow kann in mehrere Abschnitte unterteilt werden.
+
+Beispiele:
+
+Warm-up
+Spins
+Strength
+Inverts
+Combos
+Floorwork
+Cool-down
+Jeder Abschnitt besitzt:
+
+Namen
+Beschreibung
+Geschätzte Dauer
+Zugeordnete Figuren
+Notizen
+Abschnitte können erstellt, bearbeitet, verschoben und gelöscht werden.
+
+Die Gesamtdauer des Workflows wird automatisch berechnet.
+
+9. Workflow-Verbindungen
+Jede Verbindung zwischen zwei Figuren kann individuell bewertet werden.
+
+Mögliche Bewertungen:
+
+Empfohlen
+Möglich
+Nicht empfohlen
+Ungeprüft
+Zusätzlich können hinterlegt werden:
+
+Beschreibung des Übergangs
+Voraussetzungen
+Technische Hinweise
+Alternative Übergänge
+Die Verbindungsinformationen sollen sowohl in der Figurenverwaltung als auch im Workflow-Editor sichtbar sein.
+
+Wichtig:
+
+Die App ist ein Planungstool und kein Sicherheitssystem.
+
+Sie darf keine eigenständigen Sicherheitsgarantien aussprechen.
+
+Die Bewertung und Freigabe von Figurenkombinationen bleibt Aufgabe der Trainerin.
+
+10. Dashboard
+Erstelle ein modernes Dashboard.
+
+Es soll folgende Informationen zeigen:
+
+Anzahl gespeicherter Figuren
+Anzahl gespeicherter Workflows
+Anzahl der Kategorien
+Zuletzt bearbeitete Workflows
+Zuletzt bearbeitete Figuren
+Favoriten
+Schnellzugriff auf neuen Workflow
+Schnellzugriff auf neue Figur
+Optional können Statistiken über die Schwierigkeitsverteilung der Figuren angezeigt werden.
+
+Das Dashboard soll übersichtlich bleiben.
+
+11. Suche und Filter
+Die Figurenbibliothek benötigt:
+
+Volltextsuche
+Filter nach Schwierigkeitsgrad
+Filter nach Kategorien
+Filter nach Tags
+Favoritenfilter
+Sortierung nach Name
+Sortierung nach Schwierigkeitsgrad
+Sortierung nach Änderungsdatum
+Die Darstellung muss zwischen Karten- und Listenansicht wechseln können.
+
+Auch der Workflow-Bereich benötigt eine Suche und Filtermöglichkeiten.
+
+12. SQLite-Datenmodell
+Entwickle ein relationales Datenmodell.
+
+Mindestens folgende Tabellen sollen berücksichtigt werden:
+
+figures
+categories
+figure_categories
+tags
+figure_tags
+figure_relations
+workflows
+workflow_sections
+workflow_nodes
+workflow_connections
+favorites
+Ergänze bei Bedarf weitere Tabellen.
+
+Berücksichtige:
+
+Primärschlüssel
+Fremdschlüssel
+Indizes
+Zeitstempel
+Datenvalidierung
+Cascade-Regeln
+Migrationskonzept
+Figurenbeziehungen müssen relational gespeichert werden.
+
+Workflow-Nodes müssen unabhängig von der Reihenfolge ihrer Anzeige identifizierbar sein.
+
+Speichere die Positionen der Nodes für den Visual-Flow-Modus.
+
+Speichere die Reihenfolge der Figuren für den Linear-Planner.
+
+Bilder und Videos sollen nicht als große Binärdaten in SQLite gespeichert werden.
+
+Verwende lokale Dateipfade für Medien.
+
+13. Lokale Dateiverwaltung
+Verwende einen zentralen Anwendungsdatenordner.
+
+Dort sollen gespeichert werden:
+
+SQLite-Datenbank
+Illustrationen
+Hochgeladene Bilder
+Vorschaubilder
+Lokale Konfiguration
+Backups
+Die Dateistruktur muss nachvollziehbar sein.
+
+Die Anwendung darf keine Dateien außerhalb ihres vorgesehenen Datenordners ohne ausdrückliche Benutzeraktion verändern.
+
+Verhindere ungültige Dateipfade und doppelte Dateinamen.
+
+14. Backup und Datenexport
+Die Anwendung muss lokale Backups unterstützen.
+
+Funktionen:
+
+Backup erstellen
+Backup wiederherstellen
+Figuren exportieren
+Figuren importieren
+Workflows exportieren
+PDF-Druckansicht
+Bei einem vollständigen Backup sollen Datenbank und zugehörige Medien berücksichtigt werden.
+
+Die Wiederherstellung muss Datenintegrität sicherstellen.
+
+15. Bedienbarkeit und UX
+Die Anwendung wird von einer Person zur Kursplanung verwendet.
+
+Die wichtigsten Aufgaben müssen schnell erreichbar sein.
+
+Besonders wichtig:
+
+Figuren schnell anlegen.
+Figuren schnell bearbeiten.
+Figuren einfach finden.
+Kursabläufe schnell erstellen.
+Figuren per Drag & Drop einfügen.
+Empfehlungen direkt übernehmen.
+Workflows schnell speichern und wieder öffnen.
+Verwende sinnvolle Bestätigungsdialoge bei destruktiven Aktionen.
+
+Zeige verständliche Fehlermeldungen.
+
+Vermeide unnötige Klicks.
+
+16. Qualitätssicherung
+Achte auf:
+
+Saubere TypeScript-Typisierung
+Modulare Komponenten
+Wiederverwendbare UI-Elemente
+Verständliche Architektur
+Fehlerbehandlung
+Datenvalidierung
+Sichere lokale Datenbankzugriffe
+Performance
+Persistente Speicherung
+Automatisierte Tests
+Erstelle Tests insbesondere für:
+
+Figurenverwaltung
+Figurenbeziehungen
+Empfehlungslogik
+Workflow-Speicherung
+Workflow-Verbindungen
+Wechsel zwischen Linear Planner und Visual Flow
+Backup und Wiederherstellung
+Keine Kernfunktion darf nur optisch simuliert sein.
+
+17. Entwicklungsphasen
+Arbeite in folgenden Phasen.
+
+Phase 1 – Konzeption
+Erstelle:
+
+Architekturübersicht
+Projektstruktur
+Datenbankmodell
+Navigationskonzept
+UI-Konzept
+Datenfluss
+Technische Risiken
+Stelle offene Fragen.
+
+Warte auf meine Freigabe.
+
+Phase 2 – Technisches Grundgerüst
+Implementiere:
+
+React
+TypeScript
+Vite
+Tailwind
+Tauri 2
+SQLite
+Datenzugriffsschicht
+Navigation
+Designsystem
+Phase 3 – Figurenverwaltung
+Implementiere alle Funktionen der Figurenbibliothek.
+
+Achte auf funktionierende Datenpersistenz und Medienverwaltung.
+
+Phase 4 – Figurenbeziehungen und Smart Suggestions
+Implementiere:
+
+Figurenverknüpfungen
+Empfehlungslogik
+Begründungen
+Filterung
+Übernahme von Vorschlägen in Workflows
+Phase 5 – Course Planner
+Implementiere:
+
+Linear Planner
+Visual Flow
+Drag & Drop
+Nodes
+Verbindungen
+Abschnitte
+Zeitberechnung
+Speichern und Laden
+Phase 6 – Export und Backup
+Implementiere:
+
+PDF
+Import und Export
+Backup
+Wiederherstellung
+Phase 7 – Desktop-Build
+Erstelle eine funktionsfähige Windows-EXE mit Tauri 2.
+
+Teste die Anwendung als installierbares lokales Programm.
+
+Stelle sicher, dass alle Daten nach einem Neustart erhalten bleiben.
+
+18. Deine erste Aufgabe
+Beginne ausschließlich mit Phase 1.
+
+Entwickle ein vollständiges technisches Konzept.
+
+Beantworte insbesondere:
+
+Welche Projektstruktur empfiehlst du?
+Wie sieht das relationale Datenbankmodell aus?
+Wie funktionieren die beiden Workflow-Modi technisch gemeinsam?
+Wie sollte die Empfehlungslogik aufgebaut sein?
+Wie wird die lokale Medienverwaltung umgesetzt?
+Wie funktioniert die Integration von Tauri und SQLite?
+Wie können optionale KI-Illustrationen integriert werden?
+Welche Risiken und technischen Herausforderungen gibt es?
+Zeige außerdem erste UI-Wireframes oder beschreibe die wichtigsten Screens konkret.
+
+Stelle anschließend nur die wirklich notwendigen Rückfragen.
+
+Warte auf meine Freigabe, bevor du mit der Programmierung beginnst.
+
+Abschließende Leitlinie
+Entwickle pole-position als tatsächlich nutzbares Softwareprodukt.
+
+Priorisiere Funktionalität, Datenintegrität und eine intuitive Bedienung vor unnötigen visuellen Effekten.
+
+Die App soll langfristig wachsen können, ohne dass die Grundarchitektur neu entwickelt werden muss.

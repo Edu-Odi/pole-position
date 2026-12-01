@@ -1,0 +1,192 @@
+pole-position – Modul 1: Lokale Figurenbibliothek
+Du bist ein erfahrener Full-Stack-Entwickler und entwickelst das erste vollständig funktionsfähige Modul der Anwendung pole-position.
+
+Ziel
+Entwickle eine hochwertige lokale Figurenbibliothek für Pole-Dance-Figuren.
+
+Die Anwendung läuft vollständig lokal auf einem Windows-PC.
+
+Es gibt keine KI-Anbindung, keine Cloud und keine verpflichtende Internetverbindung.
+
+Alle Daten werden lokal in SQLite gespeichert.
+
+Die Anwendung soll mit React, TypeScript, Vite, Tailwind CSS und Tauri 2 umgesetzt werden.
+
+1. Benutzeroberfläche
+Erstelle den Bereich "My Figures".
+
+Es gibt drei Ansichten:
+
+Collection View
+List View
+Figure Detail
+Die Collection View zeigt alle Figuren als hochwertige Sammelkarten.
+
+Die Karten sollen einen modernen Dark-Mode-Look mit Schwarz, Violett, Lila und Pink besitzen.
+
+Jede Karte zeigt:
+
+Figurenname
+Illustration
+Schwierigkeitsgrad
+Hauptkategorie
+Kurze Beschreibung
+Die Karten sollen sich beim Hover dezent animieren.
+
+2. Figuren anlegen und bearbeiten
+Erstelle einen vollständigen Editor für Figuren.
+
+Folgende Daten müssen gespeichert werden:
+
+Allgemein
+Name
+Beschreibung
+Schwierigkeitsgrad 1–5
+Hauptkategorie
+Weitere Kategorien
+Tags
+Favoritenstatus
+Ausführung
+Do's
+Don'ts
+Sicherheitshinweise
+Typische Fehler
+Tipps
+Do's und Don'ts sollen als separate Listen gepflegt werden.
+
+Voraussetzungen
+Benötigte Figuren
+Benötigte Griffarten
+Benötigte körperliche Fähigkeiten
+Beziehungen
+Empfohlene Vorgänger
+Empfohlene Folgefiguren
+Nicht empfohlene Folgefiguren
+Alternative Übergänge
+Medien
+Illustration
+Eigenes Foto
+Video-URL
+3. Illustrationen
+Es gibt keine KI-Bildgenerierung und keine externe KI-Verbindung.
+
+Verwende lokal gespeicherte Illustrationen.
+
+Implementiere:
+
+Standard-Platzhalter
+Bild-Upload
+Bild ersetzen
+Bild entfernen
+Bildvorschau
+Bilder sollen im lokalen Anwendungsdatenordner gespeichert werden.
+
+Die Datenbank speichert nur die entsprechenden Dateipfade.
+
+4. Kategorien
+Lege folgende Kategorien initial an:
+
+Flow
+Spins
+Static
+Acrobatics
+Inverts
+Strength
+Flexibility
+Floorwork
+Transitions
+Combos
+Eine Figur kann mehreren Kategorien zugeordnet werden.
+
+Kategorien müssen bearbeitbar und erweiterbar sein.
+
+5. Schwierigkeitsgrade
+Verwende folgende Farbzuordnung:
+
+Grün
+Hellgrün
+Gelb
+Orange
+Rot
+Die Farben sollen sowohl auf den Sammelkarten als auch in der Detailansicht sichtbar sein.
+
+6. Suche und Filter
+Implementiere:
+
+Volltextsuche
+Filter nach Schwierigkeitsgrad
+Filter nach Kategorie
+Filter nach Tags
+Favoritenfilter
+Sortierung nach Name
+Sortierung nach Schwierigkeitsgrad
+Die Suche muss auch bei einer größeren Figurenbibliothek performant bleiben.
+
+7. Datenbank
+Erstelle ein relationales SQLite-Datenmodell.
+
+Benötigte Tabellen:
+
+figures
+categories
+figure_categories
+tags
+figure_tags
+figure_relations
+figure_prerequisites
+figure_media
+favorites
+Achte auf korrekte Fremdschlüssel und Datenintegrität.
+
+Verwende Migrationen.
+
+8. Lokale Speicherung
+Die Anwendung muss alle Daten dauerhaft lokal speichern.
+
+Bilder werden lokal gespeichert.
+
+Die Datenbank darf nicht im temporären Programmverzeichnis liegen.
+
+Verwende einen geeigneten persistenten Anwendungsdatenordner.
+
+9. Bedienung
+Die Erstellung einer neuen Figur muss schnell möglich sein.
+
+Implementiere:
+
+Neue Figur
+Figur bearbeiten
+Figur duplizieren
+Figur löschen
+Favorit markieren
+Figur suchen
+Figur filtern
+Verwende verständliche Bestätigungsdialoge.
+
+10. Testanforderungen
+Teste:
+
+Anlegen einer Figur
+Bearbeiten einer Figur
+Löschen einer Figur
+Bild-Upload
+Kategoriezuordnung
+Figurenbeziehungen
+Speicherung und Wiederherstellung nach Neustart
+Suche und Filter
+Keine Funktion darf nur optisch simuliert sein.
+
+11. Vorgehensweise
+Beginne mit der Analyse der bestehenden Projektstruktur.
+
+Erstelle anschließend das Datenmodell und die benötigten Komponenten.
+
+Implementiere danach das vollständige Modul.
+
+Verwende bei Bedarf einige klar gekennzeichnete Beispieldatensätze.
+
+Stelle sicher, dass die Anwendung nach einem Neustart alle Figuren und Medien wieder korrekt laden kann.
+
+Arbeite sauber, modular und nachvollziehbar.
+
+Die Figurenbibliothek ist die Grundlage für alle späteren Funktionen von pole-position.
