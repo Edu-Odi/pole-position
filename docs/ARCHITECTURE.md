@@ -113,7 +113,10 @@ Schwierigkeitsgrad, Änderungsdatum. Ein Test mit 2 000 Figuren prüft die Antwo
 * **Export/Import** (`transfer.rs`: `export_write`, `export_read`, `tmp_clear`; Logik in `exportService.ts`): Figuren
   oder einzelne Kurse als JSON (`pole-position-export`) oder ZIP mit Bildern. Beim Import werden vorhandene Einträge
   übersprungen oder als Kopie angelegt, nie überschrieben; nicht auffindbare Figuren erscheinen im Bericht.
-* **PDF**: Druckansicht eines Kurses (`Drucken / PDF`), die den Windows-Druckdialog öffnet („Als PDF speichern“).
+* **PDF**: Druckansicht eines Kurses (`Drucken / PDF`), die den Windows-Druckdialog öffnet („Als PDF speichern“, A4).
+  Zwei Ausgaben: *Trainerin (ausführlich)* mit Bild, Do's, Don'ts, Sicherheitshinweisen, Voraussetzungen, Übergangsbewertungen
+  und Zeitstrahl der Abschnitte (Figuren mit Status „Entwurf“ sind als „ungeprüft“ markiert) sowie *Teilnehmer (kompakt)* ohne interne Bewertungen.
+  Zum Testen nur dieses Teils: `$env:E2E_ONLY = "Vorbereitung|PDF-Druckansicht"; node tests/e2e/transfer.mjs`.
 
 ## Tests
 

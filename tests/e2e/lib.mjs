@@ -59,6 +59,7 @@ export function createRunner({ dataDirName, port }) {
   }
 
   async function step(name, fn) {
+    if (process.env.E2E_ONLY && !new RegExp(process.env.E2E_ONLY).test(name)) return;
     const t0 = Date.now();
     try {
       await fn();

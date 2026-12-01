@@ -247,10 +247,23 @@ await step("PDF-Druckansicht: Inhalt, Druck-Button, PDF-Erzeugung", async () => 
   await page.getByRole("link", { name: "Drucken / PDF" }).click();
   const sheet = page.getByTestId("print-sheet");
   await sheet.waitFor();
-  const text = await sheet.innerText();
-  expect(text.includes("Backup-Kurs") && text.includes("Gesamtdauer") && text.includes("Fireman Spin") && text.includes("Ballerina") && text.includes("Empfohlen") && text.includes("Planungshilfe"), `Druckansicht: ${text.slice(0, 300)}`);
+  await page.getByTestId("print-card").first().waitFor();
+  const text = (await sheet.innerText()).toLowerCase();
+  const has = (...parts) => parts.every((p) => text.includes(p.toLowerCase()));
+  expect(has("Backup-Kurs", "Gesamtdauer", "Fireman Spin", "Ballerina", "Empfohlen", "Planungshilfe", "Technik"), `Druckansicht: ${text.slice(0, 300)}`);
+  expect(has("Do's", "Don'ts", "Sicherheit", "Voraussetzungen", "ungeprüft"), "Do's, Don'ts, Sicherheit fehlen");
+  expect((await page.locator('[data-testid="print-card"]').count()) === 3, "3 Karten");
   expect((await page.locator("aside, nav").count()) === 0, "Navigation gehört nicht in die Druckansicht");
-  await page.screenshot({ path: path.join(TMP, "transfer-print.png") });
+  await page.waitForFunction(() => [...document.querySelectorAll('[data-testid="print-card"] img')].every((i) => i.complete && i.naturalWidth > 0) || document.querySelectorAll('[data-testid="print-card"] img').length === 0);
+  await page.screenshot({ path: path.join(TMP, "transfer-print.png"), fullPage: true });
+
+  await page.getByRole("button", { name: "Teilnehmer (kompakt)" }).click();
+  await page.waitForFunction(() => document.querySelector('[data-testid="print-sheet"]')?.getAttribute("data-variant") === "participant");
+  const compact = (await sheet.innerText()).toLowerCase();
+  expect(compact.includes("fireman spin") && compact.includes("kursablauf") && !compact.includes("do's") && !compact.includes("⚠") && !compact.includes("ungeprüft") && !compact.includes("empfohlen"), `Teilnehmer-Ausgabe: ${compact.slice(0, 300)}`);
+  await page.screenshot({ path: path.join(TMP, "transfer-print-compact.png"), fullPage: true });
+  await page.getByRole("button", { name: "Trainerin (ausführlich)" }).click();
+  await page.waitForFunction(() => document.querySelector('[data-testid="print-sheet"]')?.getAttribute("data-variant") === "trainer");
 
   await page.evaluate(() => {
     window.__printCalls = 0;

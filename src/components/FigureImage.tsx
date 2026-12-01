@@ -74,13 +74,15 @@ interface FigureImageProps {
   size?: "thumb" | "full";
   /** Eigenes Standardbild berücksichtigen (nur bei fehlendem Bild). */
   useDefault?: boolean;
+  /** Bild sofort laden (für Druckansichten). */
+  eager?: boolean;
 }
 
-export function FigureImage({ path, type, level, alt, className, size = "thumb", useDefault = true }: FigureImageProps) {
+export function FigureImage({ path, type, level, alt, className, size = "thumb", useDefault = true, eager = false }: FigureImageProps) {
   const { media } = useServices();
   const defaultImage = useDefaultIllustration();
   const fallback = useDefault ? (size === "full" ? defaultImage.data?.relPath : defaultImage.data?.thumbPath) : null;
   const rel = path ?? fallback ?? null;
   if (!rel) return <PlaceholderIllustration type={type} level={level} className={className} />;
-  return <img src={media.urlFor(rel)} alt={alt} loading="lazy" draggable={false} className={cn("block", className)} />;
+  return <img src={media.urlFor(rel)} alt={alt} loading={eager ? "eager" : "lazy"} draggable={false} className={cn("block", className)} />;
 }
