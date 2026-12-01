@@ -84,5 +84,5 @@ export function FigureImage({ path, type, level, alt, className, size = "thumb",
   const fallback = useDefault ? (size === "full" ? defaultImage.data?.relPath : defaultImage.data?.thumbPath) : null;
   const rel = path ?? fallback ?? null;
   if (!rel) return <PlaceholderIllustration type={type} level={level} className={className} />;
-  return <img src={media.urlFor(rel)} alt={alt} loading={eager ? "eager" : "lazy"} draggable={false} className={cn("block", className)} />;
+  return <img src={media.urlFor(rel)} alt={alt} loading={eager ? "eager" : "lazy"} draggable={false}   className={cn("block object-top", className)} />;
 }

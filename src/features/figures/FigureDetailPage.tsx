@@ -129,7 +129,7 @@ export default function FigureDetailPage() {
                   type={figure.figureType}
                   level={figure.difficulty}
                   alt={`Illustration ${figure.name}`}
-                  className="size-full object-cover"
+                  className="size-full object-contain"
                 />
                 <div className="absolute inset-x-0 bottom-0 h-1.5" style={{ backgroundColor: color }} />
                 <FavoriteButton
