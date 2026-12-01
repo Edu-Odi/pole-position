@@ -1,0 +1,58 @@
+Create a premium illustration for a pole-dance mobile app.
+
+Use the attached reference image ONLY as a visual reference for the overall aesthetic, lighting, rendering quality and mood. Do NOT copy the exact composition or pose from the reference.
+
+CHARACTER:
+The same recurring adult female pole dancer throughout the entire collection. Athletic but natural proportions, long dark wavy brown hair, warm medium skin tone, subtle tattoos on arms and hips, small hoop earrings, fitted matte-black pole-dance outfit.
+
+VISUAL STYLE:
+Premium semi-realistic digital illustration, elegant feminine athletic character, painterly digital brushwork, warm golden backlight, soft atmospheric glow, subtle rim lighting around the hair and body, cinematic depth, rich skin and hair rendering, sophisticated color grading, polished high-end mobile-app artwork.
+
+The visual feeling should be elegant, warm, slightly dreamy and cinematic while remaining clearly instructional and athletic.
+
+PRESENTATION:
+Non-erotic fitness/editorial presentation. The body position is the subject of the illustration, not sexualization.
+
+COMPOSITION:
+Vertical 4:5 portrait composition.
+Show the complete body whenever possible.
+The pole must be clearly visible.
+Keep enough empty space around the body so no hands, feet, hair or pole contact points are cropped.
+Simple warm-neutral studio background with subtle atmospheric depth.
+Soft floor shadow where appropriate.
+
+ACCURACY:
+The pole-dance technique and body position are more important than dramatic beauty.
+Make the named move immediately recognizable.
+Correct anatomy, realistic joints, believable hand grips, leg hooks and points of contact.
+Clearly show which parts of the body are touching the pole.
+
+FORMAT & FRAMING:
+Create the illustration in a vertical portrait format with an aspect ratio of approximately 0.822:1.
+
+The composition is intended for a narrow vertical mobile-app card.
+
+Keep the entire dancer inside the frame.
+Do not crop the head, hands, feet, legs or pole contact points.
+Leave a small but intentional breathing margin around the character.
+
+The dancer should occupy approximately 75–85% of the image height.
+Keep the main body and the pole centered within the card's safe area.
+
+IMPORTANT:
+Compose the image for a rounded-rectangle app card.
+Do not place important visual information directly against the edges or corners.
+
+
+DO NOT:
+No text.
+No labels.
+No UI.
+No watermark.
+No signature.
+No extra people.
+No duplicated limbs.
+No extra fingers.
+No distorted hands or feet.
+No impossible joints.
+No unnecessary props.
